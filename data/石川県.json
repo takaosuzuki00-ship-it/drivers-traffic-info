@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-29T18:02:32.131551",
+  "generated_at": "2026-11-29T21:03:56.691793",
   "pref": "石川県",
   "region": "中部地方",
   "capital": "金沢",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 9.1,
-    "temp_max": 9.4,
+    "temp_now": 7.8,
+    "temp_max": 9.3,
     "temp_min": 5.3,
     "precip_prob_max": 100,
     "precip_sum": 18.7,
-    "wind_speed": 15.9,
+    "wind_speed": 4.9,
     "hourly": [
       {
         "time": "00:00",
@@ -45,25 +45,30 @@
       },
       {
         "time": "15:00",
-        "temp": 8.3,
-        "weather": "曇り",
-        "precip_prob": 96
+        "temp": 8.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 98
       },
       {
         "time": "18:00",
-        "temp": 9.1,
+        "temp": 9.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 63
+        "precip_prob": 51
       },
       {
         "time": "21:00",
-        "temp": 9.2,
+        "temp": 7.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 4
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "１１月２６日（木）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsV1RJeENiSU1VNkVDd2tlQnlrYWZSV2dYOGJUbk5KWHdWandGUUpaRnFTVEVVYzVyMnpjVmpRczRBd3FnUUk0a0pLOGVXeGtyTnhzNWxYSWpRdUFZUFplbkZzYUROeWxG?oc=5",
+      "date": "Wed, 25 Nov 2026 20:00:00 GMT"
+    },
     {
       "title": "11月28日（土）【岩手県】 日中・夜間の交通取締情報",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qbE1hU1lVR3oyRWdyUlZ4Q3NHR2luLXc0emRnaWQ2Y2RIT0NENXBINFkteEpBVEFZVDBmN2VhNmpkYjMxaHY5S1Fma2J1akswM0tMWEEwZU4zUGU2ajdLSkpHZm5ERUxHQ2tQN0Jn?oc=5",
@@ -83,11 +88,6 @@
       "title": "飲酒運転根絶へ 石川署が夜間検問",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9reWpFTTEtRlNmTjVmV0RaTkU3SU1PRFc5UDY1RHJfckxOckt5TEwydXc0aHVNci1HRkpmZ2RoWDVCTGlZVDhzWVY2bWhUMW8?oc=5",
       "date": "Tue, 29 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "未解決のまま18年 金沢市久安で会社員の男性が何者かに殺された事件 遺族と警察が現場周辺で検問し情報提供求める",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFanduWFNzR3ZGbkZrY3h3eS1iZVFCWU9feXZQQTBoUlo0dzJLWWVkSDJFZWlRaEtuMEwzN3RrYmRwZ3dMQjR5c2VPZFdQVm5HanRVN1NSTVI1X2NfMFZUOGhqMnF2WE0?oc=5",
-      "date": "Sun, 28 Jun 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
