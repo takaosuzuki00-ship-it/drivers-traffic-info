@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-11-29T15:02:45.010705",
+  "generated_at": "2026-11-29T18:02:46.946518",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
-  "weather": {},
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 3.7,
+    "temp_max": 7.2,
+    "temp_min": 1.7,
+    "precip_prob_max": 100,
+    "precip_sum": 2.2,
+    "wind_speed": 4.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 7.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 4.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 3.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 3.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 6.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 5.4,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "18:00",
+        "temp": 3.7,
+        "weather": "晴れ",
+        "precip_prob": 63
+      },
+      {
+        "time": "21:00",
+        "temp": 2.5,
+        "weather": "快晴",
+        "precip_prob": 2
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "【生活道路の法定速度・30キロに引き下げ】「オービス・速度違反自動取締装置」設置して長野県警が違反の取り締まり「速度抑止によって交通事故をなくす、これが一番のねらい」 | SBC NEWS | 長野のニュース | SBC信越放送",
@@ -33,19 +92,9 @@
   ],
   "accident_news": [
     {
-      "title": "年末の交通事故防止運動(12月1日～31日)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10d2RpYW1ZVjFRQTBNNE8talJmRUlTVUdVV2JCalVhV3AtQi1wT2hST0NuX09Yal9GRmJYZVJ4OThqRW1lc1BNdGtjVEtydUlaaDRWLVJleDNMLUJfWTFFT2tfUEl0amRkM29B?oc=5",
-      "date": "Wed, 25 Nov 2026 01:59:13 GMT"
-    },
-    {
       "title": "長野県内で死亡事故相次ぐ…2年ぶりに「交通死亡事故多発警報」 死者は今年に入り42人で前の年に比べ6人増加 10月と11月だけで9件と多発 長野 （ＳＢＣ信越放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHVGVFRWN0N2VsM3JVcDFjSWZlb3lfYUJtakZpdTRSdnBvMkVGQ29QQ3ZGbEFTbV8zeGxTN0tGeXNxN1djZFBJZGdkdy1sVUhES09vTldPbV9sS3NQMTlPdHBNUTBKQTNaaWlzcjRxOTk0cmEwcVUzZTYxUDR4T0k?oc=5",
       "date": "Thu, 19 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "「軽がブレーキ踏まずに…バーンとひっくり返った」子ども2人を含む5人を病院に搬送 長野市中心部の大通りで車4台が絡む事故",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14X3NaN3F5TVQ4Tm5MRmszNkdTVktsOXRGMGZXTmktWVRYd1ZvNU9CaklreHRES2RFU3ZGRlN3UkdHMWwzY25qcktGdGlCT19yRXFSektEUlM4Zw?oc=5",
-      "date": "Mon, 12 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "「ちょっとした不注意で事故に」 大きく壊れたスノーシェッド…「七曲り」で50歳男性が死亡 長野県内で“交通死亡事故多発警報” 死者は44人 警察「早めのライト点灯、丁寧な安全確認を」",
@@ -53,9 +102,19 @@
       "date": "Thu, 26 Nov 2026 10:26:00 GMT"
     },
     {
+      "title": "「軽がブレーキ踏まずに…バーンとひっくり返った」子ども2人を含む5人を病院に搬送 長野市中心部の大通りで車4台が絡む事故",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14X3NaN3F5TVQ4Tm5MRmszNkdTVktsOXRGMGZXTmktWVRYd1ZvNU9CaklreHRES2RFU3ZGRlN3UkdHMWwzY25qcktGdGlCT19yRXFSektEUlM4Zw?oc=5",
+      "date": "Mon, 12 Oct 2026 07:00:00 GMT"
+    },
+    {
       "title": "長野 交通死亡事故多発で2年ぶりに警報発令",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HMGR6RWRaVUZXamhjWnV5c3ZOMHRnOWlYc09VaFd1aWdoWUJHcER1eVphSTRrZXpHRHNXel94MlNBeEFJZi13ZGlRUHdJd25ZNkstLWZOcElPNTZrY1ow?oc=5",
       "date": "Thu, 19 Nov 2026 03:15:00 GMT"
+    },
+    {
+      "title": "長野県南箕輪村長が交通事故 帰宅途中、信号のない交差点で",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZdkNKLU1leVZoVUJKSmZHemc5MW95VnkwQXJyd1p6MkFOcW5uZlpwclM3QnpnSzVJYkpBTWlMb0cya3YtMWppcUtGNXNYcDctWnMwVg?oc=5",
+      "date": "Mon, 10 Aug 2026 07:00:00 GMT"
     }
   ],
   "official_links": [
