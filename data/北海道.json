@@ -1,91 +1,101 @@
 {
-  "generated_at": "2026-11-30T03:01:28.552519",
+  "generated_at": "2026-11-30T06:01:49.100936",
   "pref": "北海道",
   "region": "北海道地方",
   "capital": "札幌",
   "weather": {
-    "code": 85,
-    "weather": "にわか雪",
-    "temp_now": -1.8,
-    "temp_max": 7.3,
-    "temp_min": -2.1,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": -1.3,
+    "temp_max": 6.5,
+    "temp_min": -1.8,
     "precip_prob_max": 75,
-    "precip_sum": 1.8,
+    "precip_sum": 0.8,
     "wind_speed": 11.5,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -1.4,
+        "temp": -1.1,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": -1.8,
+        "temp": -1.4,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": -1.8,
+        "temp": -1.3,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 2.0,
+        "temp": 2.2,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "12:00",
         "temp": 6.4,
-        "weather": "晴れ時々曇",
+        "weather": "曇り",
         "precip_prob": 12
       },
       {
         "time": "15:00",
-        "temp": 6.3,
+        "temp": 6.0,
         "weather": "晴れ時々曇",
         "precip_prob": 55
       },
       {
         "time": "18:00",
-        "temp": 4.5,
-        "weather": "曇り",
+        "temp": 3.6,
+        "weather": "晴れ時々曇",
         "precip_prob": 8
       },
       {
         "time": "21:00",
-        "temp": 5.3,
-        "weather": "曇り",
+        "temp": 3.8,
+        "weather": "弱い霧雨",
         "precip_prob": 39
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "北海道で\"過去最高\"の速度超過！ 法定速度時速60kmの市道を「時速183km」で爆走した男が逮捕 「移動式オービス」で検挙される",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80SUJad0lyM1phcXFBbnc3NkF6VHRRU0RiTEhjd3pCczRQSzlpaWJINWY5MHRtOXJkSkEzZUluQUZYMTdoeEdqTTdR?oc=5",
-      "date": "Mon, 29 Sep 2025 07:00:00 GMT"
+      "title": "社説：交通取り締まり 摘発ありきで目的見失ったか",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HbmEtdnNmZEFaNUxMX0lDZ2VWOF9pZ29ZSzBFWTlwczVTdHdxV3ZzRkdUNW9CY2RSM0dxOUEtdHhxYklYV1l6NVNpVXVEdUR5REFuQUY3ZFAtVUp1Z21vLTBSMDZVYU0?oc=5",
+      "date": "Sat, 21 Feb 2026 08:00:00 GMT"
     },
     {
-      "title": "【画像】一般道183キロで爆走 北海道で“最速の違反” 外国製の車運転の男「釣りのため早く帰って寝たかった」",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM1dGb2lpX3g3RnNhbE1PT1RmYzlBclJyNy1zS0VySVJKV3ZTZFFnVEwzcWttSUJoYzI3eXJpMEhFWk94cHdtR2t1QnNKV1hraGRvRWdjR1E2bjdCdWY5RXEtV1BCb3dqS2E3VE9KREMteUpVYW9OUkRPNEVOcUQ4Q0JuTVF6VkU?oc=5",
-      "date": "Tue, 23 Sep 2025 07:00:00 GMT"
+      "title": "GO TO警察はまっぴらごめん! 北海道警の「3密(秘密/隠密/綿密)」な交通取り締まりを回避せよ! 【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmUnBJUFpnQmpXMHFfaXBLSnpScFp2UXdkb3FibXlaZlR2eWxhaUdHcm84dU15QUNfay16NXJiZmE2TGdOSFJtLVFtOEZWQQ?oc=5",
+      "date": "Sun, 01 Oct 2017 07:00:00 GMT"
     },
     {
-      "title": "男子プロ杉山知靖容疑者をスピード違反で逮捕 北海道苫小牧署",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HV3hVdDg2ZzBRUVlqN08tdHVNdnNMSVJQM3hnSk5wWHZLZWkyeGFad3EwWUVOZ0JpTnR6dGpmNW5nV21HYWp6R09lTFd0cGZKeUoxTTA3OUFSV3BJdEh4VDNqU3lYaEYw0gF8QVVfeXFMUGd6dFk5RGl6MHNLazFzcXpEd1poMm9lLUVEcUhMT3VKT1lnMzBPYmVEWVNRT1FjN3VoTExQOHRlMl9QQW1wbzd3eXhjWFFiUXYwSTBQeHpDQnR5Y1V1NTN0Q2VUaEVHc3p5aEQxOWNEZi0tU29VdmRSeTAzbw?oc=5",
-      "date": "Tue, 18 Jul 2023 07:00:00 GMT"
+      "title": "でっち上げははなぜ繰り返される？ スピード違反捏造の道警・警部補逮捕に「本当に遺憾」、小此木国家公安委員長",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12dmdkNlE2SGozNUVlXzdLLUFZb2wwTnZDbzZXUmo3WnljWWFuY0JYeE5RTUMtUmYzRkZnUTZmb1FkakZaZ21XSEVua1YyT21BQ3c?oc=5",
+      "date": "Tue, 20 Oct 2020 07:00:00 GMT"
     },
     {
-      "title": "一般道“175㎞”でクルマを走行した男性が逮捕 スピード違反は何㎞オーバーから厳罰になる？",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE03X2lXWkY4cG82bU1VZ0ZzZWI4Tm52NnBxeUotVk5wWVdMeXhRY3I2M0NxSXZJVEpuazkyd1NwejllQjlW?oc=5",
-      "date": "Mon, 26 Aug 2024 07:00:00 GMT"
+      "title": "「後ろも”取締り”」可能!? 最近増えてる「“すごい”パトカー」って何？ 新「前後レーダー」機能搭載モデル「他地域にも波及」か",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTZtZzVWTFJ3Nm5lRXBwZGdUaEJmMWZzNmtYSnJ0NFVMd2pZYVB5blhXZ2RudWYxQk13d3p0TXVoUlhTem1NZkY3cjdmME5vSVVjQ05SY0RxbVdfZjFneEZMMWhhYl95TXB2ZUZReEdjeXpLUklKci1MUVdQYUdLSzNtYU1iUlhu?oc=5",
+      "date": "Mon, 10 Jun 2024 07:00:00 GMT"
+    },
+    {
+      "title": "雲南省の天保検問所まで繋がる天麻高速道路が正式に開通",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QcURxVjNKV2tDTWNzWFEzeEtMSmdsYUxYaEZwRnZ5OTFVeXBVMTRYbWxWcTU3Sk52eWdPbVh6QlFDMHoydkpzSDZoeWViTGdHUklTX3BmYWZCS0RzbUdYRHRNeU1ZUHdz?oc=5",
+      "date": "Thu, 26 Nov 2026 02:42:00 GMT"
     }
   ],
   "accident_news": [
+    {
+      "title": "氷点下の旭川で路面凍結、スリップ事故相次ぐ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sUVdwWlo4a0p2R1IwNTBtTkhDWFVDc1dSSXdKbzVDeUhXMUJWaTNuVXY2NnAxZHBpelFiWWRJd2NfNnQyOC1UNnA0eFRFRW1vb2NCS2lJdFQ4UQ?oc=5",
+      "date": "Fri, 27 Nov 2026 02:48:00 GMT"
+    },
     {
       "title": "北海道が交通死亡事故多発警報 3日間で5人死亡受け 22日まで",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DN1R2MF9lenA2WFZTUTdxYU1JVGF0LThoVk0xdG1UZ0tJS09ONmt4RUJqZnVTaTZhY3pxbnI3cnZDYWxfRjFnRjU1MlZaTmhPdTg2X0phcjRrUQ?oc=5",
@@ -105,11 +115,6 @@
       "title": "加害者生まない社会を 海星学院高、北海道交通事故被害者の会前代表が講演",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnR0ZKSncxR0dialhERzJzb3llWWx3WkVyUFdrUHpjbGxrZm1kT0pyNVJuVVI1c1REam1CcnZxUDJnb3ZGRXdzZ3dzUQ?oc=5",
       "date": "Fri, 13 Nov 2026 21:00:00 GMT"
-    },
-    {
-      "title": "横断歩道のない道路で…札幌と北広島の道路で９０代女性 車にはねられ死亡 北海道",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VOVN5ZFZsQWpydEdudmxiNV9JZE9TTVlIVExjeFhWVnoxVXlPdXVxMnNWSERuZHd5UUVyeXRLcW56RjN0aXhILXVaZmc0dTVCWXFEYkM3N2xjbTZGblRhVlk5My1mMEN4OTdRWDlKT2hCNExfdzFDeHU5cjk4Zjg?oc=5",
-      "date": "Sat, 28 Nov 2026 04:01:30 GMT"
     }
   ],
   "official_links": [
