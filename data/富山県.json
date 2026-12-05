@@ -1,11 +1,117 @@
 {
-  "generated_at": "2026-12-05T18:59:09.240859",
+  "generated_at": "2026-12-05T21:54:45.166186",
   "pref": "富山県",
   "region": "中部地方",
   "capital": "富山",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 13.5,
+    "temp_max": 18.6,
+    "temp_min": 4.7,
+    "precip_prob_max": 38,
+    "precip_sum": 0.9,
+    "wind_speed": 12.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 6.1,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 6.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 8.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 12.9,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 18.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 18.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 14.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 13.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 16
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "富山市内の自宅で乾燥大麻約0.91グラム所持か　18歳会社員の男を麻薬取締法違反疑いで緊急逮捕　自分で使用する目的か、容疑認める",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9MX0g0MlVFellGR3JTSGJIY3N2M3phZVhTVVF2eVU1SEdrQ20xUE1maWh5aURFUEQ5QV9tMWxzNkE3X2Vkb0RNdno2R2dnRktERjdycF83RnFoS2pWZ2Q2eEdIeWQxQjJVbVlXc3gzcGp6X3l4NmJsWjlB0gF_QVVfeXFMTmJCdTB6RzMwRy1sZ2oxd0d0TTFyQm5qd1c1Qkp0cldqMmYxcjNtWmFvbnB6cEFwNHBfcDhqakFWS0dhaTFfQzBrQm05eFdVSTh6c0RYejFaNl85WFdDdVZxb1d6b2hNUno3MU1YREZBQ001OF9vZjdHZ1BCZ08xWQ?oc=5",
+      "date": "Wed, 02 Dec 2026 06:12:00 GMT"
+    },
+    {
+      "title": "オービス取り締まり「やめて」「ズルい」⇨警察官が真剣回答。車のレーダー探知機にも言及、富山県警",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE80Tk9VcWlrQkZxZnRueHdlbVZwQ1dINkNYS3BBdDBoQkJfYlFXY1BGdVlsZDlKYkRNeUY1T3Q5Um03Q3R3cUNCNGZFV0FCd3N2N1RUb2tIc2x1ZDhRNnZ4emhIUTVuM3RJaUphanhrMll5S0t6UE51RA?oc=5",
+      "date": "Wed, 24 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "コカインを営利目的で20代女性に譲渡の疑い 富山県内の山口組系暴力団の組長ら3人を麻薬取締法違反で逮捕",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0ycEpzSm1mZW40dVcyT1h6LVZocmFJM2FSRTZSd3F4aEpTN3JvNGpFWHJMMmtKdHVDTDROa1JlNFVRb0tqMWdkaTZoRWJLM1dVQkQwUDRJSQ?oc=5",
+      "date": "Thu, 15 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "悪質運転５件摘発 県警、国道８号で特別取り締まり 富山の親子死亡事故受け",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15SlhkNWhzLWdNdTJCRGhWNmtYOHFUVGNBNnNnQ0h3OEt4Szh4N2J4S2hCVnhhaEp5NnFyUnR4OHdRc1F1QU1rVjlWY05qMnVVMVZvcUVZY2VGQQ?oc=5",
+      "date": "Fri, 22 May 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "警察官運転の車と衝突、軽自動車の女性(72)が死亡 富山県警が警察官の過失運転致死の疑い視野に捜査（富山テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hb25TSXUzcmNpWWxwYXZOcmowVUlKMGQ4OFkxQkNXNWpQM0RJYjZTVFBIcFdpSlJmNDNmMHRzMDYyYm82bU9xR25nNk9rb3IyVEpZZzQ1eUttbUVsbjdGc1pmOW1XckpnWUlLLW4tZ3JXYkRQRFNYQktsRU9QZkE?oc=5",
+      "date": "Thu, 03 Dec 2026 07:55:01 GMT"
+    },
+    {
+      "title": "出勤途中 警察官が交通事故 女性が重体 富山",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mTFR6WkxuZnJMMjVYRWdnNGdqLXV0VjRaeXBXdUhTVFZxUjhmaGpFTFZUVV9HRHNXZVY3N1FmUkxaam1JRkxISVVRMkNUd0FtY3NRQ2ZDb1lOMVgzOEpaUkN5UTQ4Z0x4Ri1mWmRvenF0UQ?oc=5",
+      "date": "Sat, 21 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "【現場映像】射水市の工事現場で交通誘導員の男性はねられ重体 ひき逃げの疑いで男逮捕 きのう夕方の交通事故",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzdhSnZrRGt2M0kzWlZZVy0zU3Rhb3FTT0RGbHhQOEZ0ZmhkSk1rSkxQT21IeGhwR1hKZTYyeWFNaEI3WGRMYlluWTFyYTNlTnpDRmNndnJuM2lwQ25YX2FfanJocml0MmZ3b0J2X1hXczJLMmpNbVhKSkFyRmVaYTNHXzNodkU?oc=5",
+      "date": "Wed, 02 Dec 2026 02:55:00 GMT"
+    },
+    {
+      "title": "出勤途中 警察官が交通事故 女性が重体 富山 - 最新の社会ニュース【随時更新】 (ニュース) | 無料動画・見逃し配信を見るなら",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1aUtoOTY1Mlo2bnNYanVDWTdpRm5fUHdDSlhacmtwd2s2bnVuWTZQWWIydE9LRlhLR0NDTHh1OWJNTG8xZjdwZTdOMThYeERtNDdkaTh0bV9DNFU?oc=5",
+      "date": "Sat, 21 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "県警や知事ら合同パトロール 犯罪や交通事故が増える年末に向け 新田知事「県民一人一人が自分の身は自分で守るという気持ちを」 富山",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mLWtNMVUtVF9DRkpBMVRDMkM1N1lPX2g3Mm1ndUpIYkxuNzRyQVVhUy1QVF81LVd5aEdSTFA2R1N4OHZsa1YyQ3VXTkREOE0zWDFSZFZJVQ?oc=5",
+      "date": "Wed, 02 Dec 2026 02:55:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "富山県警察 公式サイトを検索",

@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T20:32:12.082274",
+  "generated_at": "2026-12-05T21:57:43.770844",
   "pref": "沖縄県",
   "region": "九州・沖縄地方",
   "capital": "那覇",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 24.0,
+    "temp_max": 26.3,
+    "temp_min": 22.0,
+    "precip_prob_max": 0,
+    "precip_sum": 0,
+    "wind_speed": 14.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 22.2,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 22.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 22.2,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 24.8,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 25.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 26.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 24.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 24.0,
+        "weather": "曇り",
+        "precip_prob": 0
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcHREU2psWFRydzNhUHdscC1rX3doVVZXMkU2Sl9IRjk3czNZTl9YZHdxeVBkZFN0NkxFWFVzWGpBZjhTaUdiMFpGZzlfX2VFNG14Ri15UjgwSWtXXzBCZkRUdWFmRmtybDZaWnNZVdIBdEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo?oc=5",
+      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTmtuUnRtMjVkd3lzX3RvckVzVVg4Q2NqWFlCMDlyZTNBZVNaUzlRZHVpWV9pQ3U5ZHRZdHBLZDVSQnR4MWdMVFQ1NEJfR3hwbU9MbUNwTnIwbFY2QTRNdG45OURMVmtjYVRmYl9TQdIBdEFVX3lxTE9xVVFCa1J1eVhYWWZLNUNhNXNPSDJjeTBjaHA2ZUJxUXdRd2RWakl6M3ZmQzRhVWxuU0VoQmtneUJPU003S2I4RjdxWFdVeG9zRi1zZ0VDWU5yclNoUGtrTlVHRDFycmJ2bEFyZlU2eTFweUY3?oc=5",
+      "date": "Wed, 02 Dec 2026 20:11:53 GMT"
+    },
+    {
+      "title": "県知事選を前に沖縄県警が取締本部を設置",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUnNGdjBHbEI3RUU5UWxjYWszbmVKT2F2WmNtR2VCZURIa3FNR2NVaGxtSmdpZlctVlJiWVhmRzBtVENDc0J6Q1lJYzYzSTYtb3NTWUhDcDNGUmNPWFNYbg?oc=5",
+      "date": "Fri, 14 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "「暴走族取締隊」動画、SNSでバズる 刺しゅう入りジャンパー「特攻服みたい」 沖縄県警、成人の日前に警告",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uN3dlclhOTkN4Y1ZUTkc4VUxWREEtTEhpMDNvbjZEb3BYRkZ0Rks2RWNrSEZnWmFodTlsRkpPMDZtaWNWb1lYRF9SM3NYekpiOUV1bDhVQXptdmRUTGc?oc=5",
+      "date": "Sat, 10 Jan 2026 08:00:00 GMT"
+    },
+    {
+      "title": "県内で一斉飲酒検問を実施 沖縄（沖縄ニュースQAB）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iRllncTdNMnVLT3FGUDlxM2ZFUm5kSllxeEtnRjVGUGZLYXBUT2hGeENMY2k0bU4zQlFSMWpscHdhTWgtRFZFYi1KWl9MczZVb1VCb1pDT180SHpPSllzY1BTRUhUR1NzTGk5NW9WaUlxT214QzJRYll1cDVpdEk?oc=5",
+      "date": "Wed, 02 Dec 2026 03:32:10 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "治療を受けていた18歳少年死亡 南風原町津嘉山のバイク事故",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PUjVhdG92cURoeDQ0Z3B4LUVKamVWVkZyN1RSd05fRWVrYUk3RVJ3ajdFUmctZGNNQ2ZDY3A2NkpKbzRfdjNtZVA3WXdpbk9STkwtMTBaT2VlZTVrWGc?oc=5",
+      "date": "Fri, 04 Dec 2026 11:17:00 GMT"
+    },
+    {
+      "title": "軽自動車にはねられた女性が死亡 南風原町の国道329号（琉球新報）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03LXRzU3p0eUZMZTVBWHhyem56eU9icDJTdkxKQkpRZW9aUTRUR2FfdG5sM3FGamtDY2hvYkVNWXpCNkFTZnV5cm1QSk5BYnJISG1QSDl6RFdudlNEWmdXU2xmRWJ6X0doNUY1Rm5SN1FjT0VuUEdCMVliTjB0SXc?oc=5",
+      "date": "Sun, 29 Nov 2026 07:02:00 GMT"
+    },
+    {
+      "title": "バイク事故相次ぐ 沖縄市で電柱に衝突、男性死亡 南風原では意識不明",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9Pb0xZdzBlTmFkUkNydVJ1cXpoR203VURWOUpVS091QmhnUHpxblZYMm9IeXdPWS1RdG5xd0ZEREtYNDZreWsxWUlGVkdMNzRWRWZ6YVpPUHlZT2s0NEZwTg?oc=5",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "17歳男性2人乗りのオートバイが交差点で原付バイクと衝突、67歳男性が死亡 那覇市",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KVFdVTjFMaUw0NEhBbEVtcmkyZHBLNFJRS1c1UDU5MTZJZzVLODlsZlBUbVJoQ3l3Ql9FakZDeHZlZlI4Y29sTVpqSTFmck94dk5fbmVhanY3M3lsZ3hlTkhFODdTM3c?oc=5",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "軽自動車にはねられた女性が死亡 南風原町の国道329号",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zZ2s5WUZNTjkwVGFYd19kY3p4MTUxdHIyS09XcF9hNEVGRDlxRHpxZzNEbDBHblZyZmNXbTRCOHNaRW95SlNzVklkdw?oc=5",
+      "date": "Fri, 27 Nov 2026 23:37:38 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "沖縄県警察 公式サイトを検索",

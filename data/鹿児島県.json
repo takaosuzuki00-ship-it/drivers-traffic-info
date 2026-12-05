@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T20:29:12.045298",
+  "generated_at": "2026-12-05T21:57:38.670951",
   "pref": "鹿児島県",
   "region": "九州・沖縄地方",
   "capital": "鹿児島",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 21.6,
+    "temp_max": 22.0,
+    "temp_min": 16.2,
+    "precip_prob_max": 6,
+    "precip_sum": 0,
+    "wind_speed": 18.3,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 16.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 16.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 16.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 17.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 19.5,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 22.0,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 21.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 21.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 6
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "鹿児島県交通取締り情報２０２５年０１月０６日（月）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtYnlWMF9nbkMycjhQak0wVXd6Zlh5NTgxZmFxNnB1NG1PcU1XVFoxX2tnX0lnNzQ0N21SaXRmODNkQU4zOUVSZF9pbG9ub0JGdU1CdFh0NA?oc=5",
+      "date": "Mon, 06 Jan 2025 08:00:00 GMT"
+    },
+    {
+      "title": "鹿児島県交通取締り情報２０２４年９月２５日（水）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40aHhoYXRRaGt1dzZNM2tGSlF4V05ObWRHRnYtd3VtanZ5NWNfSlQ1ckl2NXVmWWU5dVVzbjF3MG1EeV85OEtCdEthOWRCbFBSUHViLXpzaw?oc=5",
+      "date": "Wed, 25 Sep 2024 07:00:00 GMT"
+    },
+    {
+      "title": "鹿児島県下一斉飲酒運転取締りで16件摘発 酒気帯び運転2件、速度違反5件など 県警「取り締り強化していく」",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51VzNfX0xheHBLaHdqaUNuemVzTFRCZExmbjM0X1lsTFlPSDlmM29sRXZLeUJ3YklYRXB5Vl9XajZ4ekZvbnZ1bkNrTl9YSk9SRkxxRGlYZ0RCMDhGSFFnREpEMWFKblk?oc=5",
+      "date": "Sun, 19 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "今月始まった自転車「青切符」制度、鹿児島県内で初摘発――ながら運転と一時不停止 指導・警告は400件以上",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Zb212Y2EzTGR2dHBDaEp2RkxKN3lDM192NnN2bE01OU84bklaRmk2UlJvaExIa0MybWhzOE01SWRJQlRnN2tjaElPNVRQcXJ6SENpRS05dw?oc=5",
+      "date": "Tue, 28 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "title": "国内最大スカウトトップを逮捕 鹿児島・奄美で確保、暴排条例違反容疑―グループ全容解明へ・警視庁",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKYU82WUs0aEw2cGJYX0R0eEpVdC1RaHJsZkQxeEQyVXgzX1oyUDBkSEhKeVhEUDJGUEFsaWFJaFdiOVhRT0l1UW5JTkktTWlkRGFodXlWRTE5Rjh5UURXOF9Hdw?oc=5",
+      "date": "Tue, 27 Jan 2026 08:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "鹿児島市伊敷の国道3号で車4台からむ追突事故 7人搬送",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HY2d4RWlVUGpiZzNCNzZEeVJJclh3aTFnZ1BQYXYteTJJMXhTdFAxSUNlNGV2M3NIQ2s2QUxJWTRKY1E0aWwyTldEMGkzc2xzR0o2RkZSdXY1akJRU3dpUHkyT1Nodzg?oc=5",
+      "date": "Sat, 05 Dec 2026 11:01:00 GMT"
+    },
+    {
+      "title": "【速報】鹿児島県曽於市の東九州道で全面通行止め 末吉財部IC〜曽於弥五郎IC 複数の車両絡む事故",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBidy1XRktSUnVGOXlvZXVsMko1VW9ocGlNNGZBUUV5U1ZjdVVwOW44Si1RNXM0OXd3SlZIRDBIbUhzZkdlMVVpVFJpSXNaVVkyZzI2VDVRdw?oc=5",
+      "date": "Fri, 04 Dec 2026 01:24:00 GMT"
+    },
+    {
+      "title": "東九州自動車道で10台絡む事故 乗用車の運転手2人が救急搬送 末吉財部―曽於弥五郎の上下線で一時通行止め 鹿児島",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVzZTQmRuWWVKRjYwV2M1TUZIaXhyQjROdWJ1aE9scG5KalpEMjF5RE1MT3NkejhxdDlVNGNmWkpLR1R2QVB2bEZNeXhhYkhwZ3JaSnpNejFJdEl5RkVrc2wtaWNya2Q2dS1GYlZDNnhmMjFVY2U1SEI1dmZqdG8?oc=5",
+      "date": "Fri, 04 Dec 2026 07:13:13 GMT"
+    },
+    {
+      "title": "令和8年度「年末年始の交通事故防止運動」の実施について",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUJrMG9yc01RcVJxOERvUXZTdjA5UXZYLWQzQTdEOVpHY3BaWldQS2xKTlIxbVVDV2xSOXZmNTVPVkxoQk5fZkZuM0ZOSTh4TUxzRXRzdlAweHhkcGJ2SERldl92dG5sTGN0d01sejNjdHZ2WXo0TTNBMmNEbDhPdkRzVEhKR2dwRlZsRTUtVmI4MFVnTWVF?oc=5",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "4か月で3人死亡…登山シーズンに相次ぐ事故 登山ガイドが注意喚起「体を3点で支え登るとより安全」 鹿児島（MBC南日本放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TMkNJVkNQSFpBa3dQWWNTQV9QTE5vWDZwWXk5X19OWkJuM2pQd3R3M3d1UExOS0pEYzRJcG96NF9LeXFfd0VzZjJoYTlTSGxYU1pmLWN1QVJKUllNV1RhNkhKM0dqZ09YdkJZSFpDYzRVWkZfU3g4ampkdVpJdzQ?oc=5",
+      "date": "Mon, 30 Nov 2026 10:50:26 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "鹿児島県警察 公式サイトを検索",

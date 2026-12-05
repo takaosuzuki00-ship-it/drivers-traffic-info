@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T19:02:09.468337",
+  "generated_at": "2026-12-05T21:54:54.713368",
   "pref": "石川県",
   "region": "中部地方",
   "capital": "金沢",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 12.8,
+    "temp_max": 17.4,
+    "temp_min": 9.8,
+    "precip_prob_max": 65,
+    "precip_sum": 1.6,
+    "wind_speed": 4.3,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 9.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 10.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 11.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 14.1,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 17.3,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 17.3,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 14.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 13.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 24
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "１２月５日（土）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WWnRVRmxJWjZ3S0RLUlRZSjJ1Y3g1Y0t4c3BGMHJuTC14YzhEd01XeXdESHM5VmFJdWc1R1IwZ0J4czZSWHU4dkMtMjNSM2F0RXJCOUdhSFgwcW5ZcFYwRWFZYzNCZjRSbVZIcVNB?oc=5",
+      "date": "Fri, 04 Dec 2026 20:11:30 GMT"
+    },
+    {
+      "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RUd5dHpFdWNreVRQVmlKNGs2OXA1TGNPNDNfcGxnaDU3djFCNTdJblk1N0xINnE0X0FEbE1aTURHOC1TMVk5a1VNVzVDVzk2Vms0bEs5VWhGdw?oc=5",
+      "date": "Wed, 02 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月4日（金）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルト",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3YWVHSHZVcFdKa3p5VU5OZFdyQ1hOSjF1TnJDSW4ydENadmw3bVZxZGt1ZmtjVG1NTUtWdm5LckhSWmVLbFRYUWQwWXpjaWRGbms4bmtfdnFzQQ?oc=5",
+      "date": "Thu, 03 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月2日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Bb2JsNlpWel9uVURXdElncmJLWkVuQjd5UU9VcUFqX3E0aVJzTl9fNU45aW14QU5Odk9fcXJEWHBiUDFpRkRxNnhEX2ZsMGdqWk9UaGhiM1dadw?oc=5",
+      "date": "Tue, 01 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "飲酒運転根絶へ 石川署が夜間検問",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIemJvTTRyblN5c0NHUW9mRHdNdVZKRjFoZDV1NkNZS2ExamVNNVJYSUxwSFc0TTZER2E5Z2x1X0pzYjVGRmNwQld2SQ?oc=5",
+      "date": "Tue, 29 Sep 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "住宅街の道路横断中の98歳女性 80代男性運転の車にはねられ死亡 石川・加賀市（テレビ金沢）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ESlZPTGFiUnRrUnhSV3dGWXRTbDJLM0NERzFrTzlBanVDWnlpTVRYMF9OSk11ZDBXVFlYakZRT01RYm9QRVMyMUxZaHRSWWplRm5qTHVuaWktRWJZcEFZNjFaclIzdmRwSjVQbDlvekREczlNRkVwVzV0SHpOWlU?oc=5",
+      "date": "Thu, 03 Dec 2026 02:50:00 GMT"
+    },
+    {
+      "title": "石川：１２月は交通事故多発！ 白バイが国道８号を夜間巡回 赤色灯で安全呼びかけ 石川県：地域ニュース",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DNDctTzNfRTdjc0RXLUx4Q3NVdnBXRHM0aGp0MmVvOHhlYS1CbHZUYlp0ZEtuRkpKX0dPbXFjYlpOdG10M1NIVmUzQ2ZJQWJPeUdHQ2g5WW9LZjB5SG9LU09ERVZUNVpFZUM0X2xnam9hbTBw?oc=5",
+      "date": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "国道8号で“スポーツカー”が街灯に衝突 石川・白山市の54歳男性死亡 「交通安全運動」中に死亡事故急増",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9zNUdtcEZiZy1WbGxsVXpROWlSR0JYb05GWVYwcXVIVTZTUFpPM2RJUjAzSjBjQ2NnVkJTNTFWMThYT01VTktMdW43T1JYNUZVMzRORnJHVktKUQ?oc=5",
+      "date": "Tue, 29 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "事故ゼロへ誓い新た 石川地方交通安全大会",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fdnJlQWNBX0JZaHFxb2J1djhnbngwazhlZlZlam0zdm5uY3FnMmZYTS1ZZjYxZTJLM3o3cnAwNXVXZXUtN2xzcVNoaW1hRmc?oc=5",
+      "date": "Mon, 30 Nov 2026 20:16:00 GMT"
+    },
+    {
+      "title": "繁華街の国道を横断中の男性 車にはねられ意識不明の重体に 石川・金沢市（2026年11月12日掲載）｜テレ金NEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14OUpZN1hLdWg5czJYVmcwWFRKbEJlM3VjWUl1TVc2MXdDZzVYZ1N4TVBrRjlTYWUyRHAtN3pKa2ZvblVyMk5yc2htSnozaTVwczVlNFRhdUtjRkMtOU5YTlpVbXFjRmJKc0dQZUFrQjN4WFpFN2NSd1NiZDVWZUk?oc=5",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "石川県警察 公式サイトを検索",

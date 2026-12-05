@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T20:20:11.903589",
+  "generated_at": "2026-12-05T21:57:19.108843",
   "pref": "熊本県",
   "region": "九州・沖縄地方",
   "capital": "熊本",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 18.7,
+    "temp_max": 21.9,
+    "temp_min": 11.4,
+    "precip_prob_max": 51,
+    "precip_sum": 0.1,
+    "wind_speed": 6.5,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 11.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 11.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 11.8,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 13.8,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 19.2,
+        "weather": "晴れ",
+        "precip_prob": 8
+      },
+      {
+        "time": "15:00",
+        "temp": 21.8,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 19.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 4
+      },
+      {
+        "time": "21:00",
+        "temp": 18.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 51
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反（RKK熊本放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSS3R0WmJvWlFRdnpNVmEzMWlVOUZpa3czVzl4WUNZWVhzNnN5UmtrWl82LS04WG95Q2xodHpSMTVaZ3piVVdSWjJDWTZGVHYzWG1FZkhHbENsVl8yVDl1NmNVZDZLMUhlNlN4S21OaUs2UnRyT1NGbm5YOW9jUm8?oc=5",
+      "date": "Fri, 04 Dec 2026 20:02:14 GMT"
+    },
+    {
+      "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43RUd5dHpFdWNreVRQVmlKNGs2OXA1TGNPNDNfcGxnaDU3djFCNTdJblk1N0xINnE0X0FEbE1aTURHOC1TMVk5a1VNVzVDVzk2Vms0bEs5VWhGdw?oc=5",
+      "date": "Wed, 02 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo0gF0QVVfeXFMTWVfRmZUT3daR0xlckVMZEZ5NHB6YlpBX2pmLWRVNnNlaFFxYUhBOEdhcDBDUnAxZVNla0FjSWg4eUU0Wm1zSW0wemxnTlVTQ2d0NmVhOXNZSlpVaUJRYWdwTTRVdFlvcVdvT2pQMHRNUXpJVGg?oc=5",
+      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月4日（金）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルト",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3YWVHSHZVcFdKa3p5VU5OZFdyQ1hOSjF1TnJDSW4ydENadmw3bVZxZGt1ZmtjVG1NTUtWdm5LckhSWmVLbFRYUWQwWXpjaWRGbms4bmtfdnFzQQ?oc=5",
+      "date": "Thu, 03 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反 (RKK熊本放送)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnJYQkpUaV9uSFowejdTQklMenpydVc0cWY3ZE04OXlVbThWV0dWVjJJTlN3aEk4UzI0dV9ITUZLRkJWNGdXU0dnakNPTjVPdVgwdXpzSklvY0ducjlPem15V0tTNHY2OWdPY0VDU1dCOGxnMURrTjh5cTlYWVE2MV8yZWhURFl1T3FqbG1B?oc=5",
+      "date": "Fri, 04 Dec 2026 20:02:14 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "タクシーにはねられ歩行者重体 熊本市役所そのばの交差点（ＫＫＴ熊本県民テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xaXZMQmVkbEJSMDFVdHNzdjR6ODNEZ3RRQkNLQ2NxTmJCLVBLbkVCNTJhbUVuX1hyNEZBNFBpcXBTOURlZVRqV1l3N2Y1VERCcUNUeHBMT1E2RE5HXy1DZTNTc2JmVk9obEZJN1BWc1ZCaksyWkRrdW9lTF8zWmc?oc=5",
+      "date": "Sat, 05 Dec 2026 03:17:00 GMT"
+    },
+    {
+      "title": "横断歩道で夫婦が車にはねられ夫が死亡 妻は意識不明の重体 熊本市の通称･電車通り（2026年11月29日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByUXlsaHRGODFHYldqNTkwNUhEajFtbGtUeTBnUUM3UkhsejZnOVd4Rk51b0tDQUQtSmtBYUxPNndad05pZEU5by1CclVmdFMxRDN3UUFwdkJEbHFIcy1POFlhblVDcHJnUXBNU1EyV216dUtENUZNQ2FQVEUxbUk?oc=5",
+      "date": "Mon, 30 Nov 2026 07:01:00 GMT"
+    },
+    {
+      "title": "市役所近くの交差点でタクシーが歩行者はね意識不明の重体 横断歩道を渡っていた最中で…事故原因を捜査 熊本市",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA5RFlBSnM3YVByOEdGN3JleHBjLWNkMUMtX21XeGJPbHRnZ2JidG5rWkJmVEZvRVZ2T004V2hOUXJDMnd3dnAydTc0cExYUQ?oc=5",
+      "date": "Sat, 05 Dec 2026 03:24:00 GMT"
+    },
+    {
+      "title": "横断歩道でワゴン車に夫婦はねられ…1人死亡1人重体 熊本市中央区の交差点（熊本ニュース KAB ONLINE）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDNFpIOXZoYk9yUGdoWnh4RkdTaFF2Nk5UNmxvUTJuRmw1b3I3LUhvNmpxMTZITktpenJnQnBSUUVMLW5MNWJETDFSVnFZSVNVRlZSZWhRbFVjY2FHTjlYS0RmVnVDUzZLMFJlaFlpYVkxOWVuZHVvaTRVSE9ibDg?oc=5",
+      "date": "Mon, 30 Nov 2026 03:07:23 GMT"
+    },
+    {
+      "title": "“不適切な事務処理や死亡事故” 熊本市交通局が職員2人を懲戒処分",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9pbE5iUEs1ekVWOEt0Qlh4dW9aUV9pUi1wdHcyWlVxLVdpM0dwSWctb3k1Zy1qWU5CenlwNm9CU0VnUEVzYnpTMm1vbmhmM3diTWZEbURrQWhaRUpDYmdv?oc=5",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "熊本県警察 公式サイトを検索",

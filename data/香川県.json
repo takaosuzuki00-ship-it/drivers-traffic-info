@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T20:02:11.540664",
+  "generated_at": "2026-12-05T21:56:53.572215",
   "pref": "香川県",
   "region": "四国地方",
   "capital": "高松",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 15.1,
+    "temp_max": 16.5,
+    "temp_min": 9.4,
+    "precip_prob_max": 27,
+    "precip_sum": 0,
+    "wind_speed": 5.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 10.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 11.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 9.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 12.6,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 14.9,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 16.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 15.1,
+        "weather": "晴れ",
+        "precip_prob": 8
+      },
+      {
+        "time": "21:00",
+        "temp": 15.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 10
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "都道府県警格付けバトル!! 香川県警の「移動オービスによる公開取り締まり情報」が、なぜか太っ腹な件！【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aN0l0Y3hyTnNnTFd0Q0dmM0VnbnVZQlA5LUFUSUtTajNzcHE2RG5yVnlQTk9QSkpuWk5KcGNPTGJPMFJKSjhUck5QOUtuUQ?oc=5",
+      "date": "Fri, 10 Jul 2026 07:37:30 GMT"
+    },
+    {
+      "title": "香川県警が一斉検問で交通安全呼びかけ 危険運転の数値基準導入受け [香川県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51ZG93cmZJT1FOMUxjQWRiaHNra1RNTW1VUU5KSldreTJXcTRnOUQ0OXMwSlIyemtWSGF1R3lLMDMzcnNqclpzNk05d3UycVBrOWQxY2hBd0lIcEY2M05uZFBVaWJBdUk?oc=5",
+      "date": "Wed, 29 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "違反したら一発免停も 「生活道路」での自動車の法定速度が60キロから30キロに引き下げ その「生活道路」とは？【岡山】",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CZGptMHNwZXVfLW4yX211MEZBSVBOMmptamRmTno3MWVrTE5Nb1c3czk1aGpEUFNxNEtodUQxSmZBSWQ2WXlmanhoemhwcTJWYjUwRWxBbmhOSW4tUk0xNW1kUTdfU3M?oc=5",
+      "date": "Tue, 01 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "電動キックボードなどが分類される特定小型原動機付自転車で交通違反 香川県で初めて【香川】",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUTHcwNDZ3NnFnZW9kcjZSX21jcTJyOWNkazdPRUpwZmZmNFpzMGY5UWhoeFl1YTRsMW1Nc2l2UUNxY0VZSURBOUVmYVA5djREaWhqc2JrNGx3MjN3NF9oLUFPbzEtdw?oc=5",
+      "date": "Tue, 30 Jan 2024 08:00:00 GMT"
+    },
+    {
+      "title": "死亡事故相次ぐ…さぬき市で事故抑止の特別取り締まり 速度違反や信号無視など 香川 (2024年7月17日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2T2pjMVFKbWo5b094MUNua20zMkwtd0dRUDJ3bndGandESndyNXRvbzJMWVNGakN3OTVPZm9jNGszTzF1Qlp4aWg4WXJNZVU0MDBtVk1OM0hidzhTN3c?oc=5",
+      "date": "Wed, 17 Jul 2024 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "家族３人をそれぞれ乗せた乗用車２台が正面衝突、親子５人が死傷…中央分離帯を越えた容疑者「交通事故を起こし大けがをさせたことに間違いない」",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8yckVXRkRGNnl1VllGOXlseXpTeVB5eVk5RnphVWdIVFVfZFoyRjMyd3haSU4ybWtuZW1vUW5KbTZlbjAxZnRvZE9MTUNWelM4XzlwTjNqT0lFenlPLUpFZDZxS2EteVdOWHc0U3Qyb3BqUQ?oc=5",
+      "date": "Tue, 24 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "衝突事故で女性が死亡 子ども3人乗車 男を逮捕 香川・高松市",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvQlFrWGpUOUJQeHU0b3JsUlo3OENtUVUxaHQtMlFJaWhNTXNONmNtWFNySGt6LWN3VnJGRVNpUFlHN1ZneFc0OWh0Z2phTzh2SlpKbVpyNHp0VkJJMzlWY0tkUXFUcWhJTHI5ZGRjUWdkQQ?oc=5",
+      "date": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "事故多発 香川県の危険な交差点ワースト５ ３か所は高松市内（2026年11月29日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HUkhNV1R5MXhoaEpsR0NULXFyU3hIRlFic0NXLURtSENTdkt2NjVxYWVFR2M2QkZjb210YzlLdHpHblBTNkxuUktIMjRYOFV1dVJ6VmN6MnZONDQyaE15TmxWS2pIWFNBZDZ0UzFDbEhiSk5waDZmbjBWUkFDaHM?oc=5",
+      "date": "Mon, 30 Nov 2026 07:50:00 GMT"
+    },
+    {
+      "title": "事故多発 香川県の危険な交差点ワースト５ ３か所は高松市内",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUYlZrSjZ3bFBFQklIWFJnRG9TRXlJMVJHeUQ5NDZZRmdxdWhYXzJlWVcxNXY3VnFvc0NvZEpwdnExTlAySGNoTUhkYw?oc=5",
+      "date": "Mon, 30 Nov 2026 09:05:59 GMT"
+    },
+    {
+      "title": "香川県内で死亡事故が増加 新聞配達中など「二輪車」の事故に注意 香川県警（KSB瀬戸内海放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZNzlRQzhqUGdqNGVaMHNSX0xDcDgyXzA1emlXeHhTaVY0OVVwV3ZHQkt6TGFjQmpmY1RiOVh1cHFUYUJVa0w0STYybzhGWHEtTE5rRW9iRTNzS0hoLUE3QWo5UmM1elVpaFc4V0w1UVpHODYxT0d1Vk1WU2txNGM?oc=5",
+      "date": "Fri, 04 Dec 2026 04:28:12 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "香川県警察 公式サイトを検索",

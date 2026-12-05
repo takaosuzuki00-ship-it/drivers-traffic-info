@@ -1,11 +1,107 @@
 {
-  "generated_at": "2026-12-05T19:56:11.394946",
+  "generated_at": "2026-12-05T21:56:44.399302",
   "pref": "山口県",
   "region": "中国地方",
   "capital": "山口",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 17.4,
+    "temp_max": 18.4,
+    "temp_min": 9.2,
+    "precip_prob_max": 80,
+    "precip_sum": 0.8,
+    "wind_speed": 6.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 9.3,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 9.2,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 10.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
+      },
+      {
+        "time": "09:00",
+        "temp": 12.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 55
+      },
+      {
+        "time": "12:00",
+        "temp": 17.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 16.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 39
+      },
+      {
+        "time": "18:00",
+        "temp": 15.5,
+        "weather": "晴れ",
+        "precip_prob": 59
+      },
+      {
+        "time": "21:00",
+        "temp": 17.2,
+        "weather": "曇り",
+        "precip_prob": 80
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "公用車でスピード違反、笠岡市が職員を懲戒処分",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PU184ZXJsT0dJemhhUkFMNjFmaTdRQ21wcy1CMWctLVl5c3lpaFY5Si1tNTIyN1VSSUw5R2R5QUg1ODhZczBCZ2dpSE55Z0YwN21KN19oTlhZUQ?oc=5",
+      "date": "Fri, 22 Dec 2023 08:00:00 GMT"
+    },
+    {
+      "title": "移動オービスでの摘発、福岡が最多 生活道路での速度超過にご用心",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBILTRkZVJRcWIxdTJHYXVmS0x5UHQwZXlPMlVKVzBiUmo2RUZRemg5TDdqa0ttVHA2YUFIaWdzT09ZUnZpWFZkNHgyLVFQOVhycy1NNw?oc=5",
+      "date": "Thu, 12 Nov 2020 08:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "大型バイクがガードレールに衝突 男性（20代）が死亡 ツーリング中の事故か 山口・下関（ｔｙｓテレビ山口）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NUDg5OHRpeG9hRm9aZDFMd21vWTJfTmJZN2FCQXBkWTRPS21yQ3k4ZE9OS3NBM2RxNzVsZ2NwcURFS0gtZzhTQjFXZmNjN0NZaG01SHNfeVQ5YzV0MHVwMlFHdFNUTWRybmlmRFpuTUh2N2NRa1o1ZklCZGFhbFE?oc=5",
+      "date": "Tue, 01 Dec 2026 00:57:17 GMT"
+    },
+    {
+      "title": "【先行】柳井で重傷交通事故/バイクの男子高校生が重傷",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05WWJlakRNVGpEeGZGbFN5bmlkbmp0eXlPaGZuSlU0Ymdva3MyY0tsQU95R1ZSU0Q0cXg5SmNlaDdLQkRSUE9tQmFPMGd2MlhHM1h5ZlpyTGZVUjNzRndRbGdtWUV3ZTluT3c?oc=5",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "山口県内の交通事故発生状況 2026年11月30日",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9KamhNQnpRTTJ4VlVkTVoxVDl6dlVJRHFRT3dYVjJKWW1uR01OU0hBWEY2bFJFemtvbno4TjlMdkkwQTM5ZkZsSDBkbw?oc=5",
+      "date": "Tue, 01 Dec 2026 02:30:00 GMT"
+    },
+    {
+      "title": "交通死亡事故相次ぎ 2人が死亡 山口市では軽乗用車とトラックが正面衝突し軽乗用車を運転していた男性が死亡",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTE9leW81QWhodVBYQ2hBd1lGTFV4aENEMTZyZW1ZQmRTdlphNjRzZDRPTFg2M0YxUHBDVTNQY1lmbXVNT0Jkc2J0aC1sNzVNMk1XeTBzS28xUFN4dXladDRvTXpEdG1MZVJNUngzQUlQclQ3Sm1HNUJ0SXN6VkVodllfQUpTRGc?oc=5",
+      "date": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "複数の車にはねられる事故…男性はその場で死亡確認 警察はほかに関わった車がないかなど事故の状況を捜査 山口",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE53c2dRN1VXd1gyLTZOTGVPTGlHRVQwQmNQMDlqTkh4MUFhdFhSSUZYellETDBCeENQY3l5VDNPd2pNS3E5eU9kOTl4Qnh3VEtsY0JyLXNDZw?oc=5",
+      "date": "Tue, 17 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "山口県警察 公式サイトを検索",

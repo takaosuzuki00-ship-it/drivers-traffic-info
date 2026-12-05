@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T19:26:10.750190",
+  "generated_at": "2026-12-05T21:55:40.887640",
   "pref": "滋賀県",
   "region": "近畿地方",
   "capital": "大津",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 13.0,
+    "temp_max": 15.7,
+    "temp_min": 8.8,
+    "precip_prob_max": 68,
+    "precip_sum": 0,
+    "wind_speed": 2.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 8.8,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 9.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 9.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 10.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 14.6,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 15.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 13.5,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 12.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 4
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "１２月４日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwd2RzTnNKb0Z5WjA1SEIxeHpHSlM3alNvRDhXZDhTSzd5SG1admZTMUVadVM1dG52anRqODZONFpxZFhFNEZfc0tEV0tyS3lmazhSVXNydFdsM00?oc=5",
+      "date": "Thu, 03 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcHREU2psWFRydzNhUHdscC1rX3doVVZXMkU2Sl9IRjk3czNZTl9YZHdxeVBkZFN0NkxFWFVzWGpBZjhTaUdiMFpGZzlfX2VFNG14Ri15UjgwSWtXXzBCZkRUdWFmRmtybDZaWnNZVdIBdEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo?oc=5",
+      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "１２月３日（木）【高知県 交通取締情報】午前・午後 各警察署別一覧 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUFRtQzBsYnotM1kyNVp2dlRvck1XRGEwQTdIdnpuVkh3UVltemhOZE0xb2hEUmxocVBySVBzd3hvS2JxRDBHMUNwZE03akVGbm94QTZCbWxZLVU?oc=5",
+      "date": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "１２月５日（土）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJV1JXby1NbEtZZkRnTjQtRTAtdk9xb0plckFzTVIwUm1YSVU4bTlJU1I5Q2RxSjBlSzExcGllMUZlZmRpLW9jZGVhdDRoajdJR2lHcVc0N2dINlFSQW84bWtaN1lZTkhZZi1SdElBdlJHZ9IBd0FVX3lxTE5iX0o5WUtUZnhEb0tjT2tRZ2F0U3hXNXZyNXdmSWZHeUNzZHlSQVg1OFRvZUNUYW5YU19aTmxadTQxdVg0RUJaR0FhWnRuM01GSW9qMXFmZTFMTmt0V3JpRndfT2kxbmwwWWZFdE1RWEd0T24tdXEw?oc=5",
+      "date": "Fri, 04 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "れいわの山本太郎代表が法定速度違反で摘発",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NLUV4clVrUy0xX05RZjlGZ05OaEtCZU1WelZNM2lTOTd1allrX3VVNEQ5YUV2TFBKQVVNc2x6M1dnOXBfZmFTMnhsTFQyaG80a1RISWR1dUs?oc=5",
+      "date": "Fri, 03 Jul 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "滋賀県で交通死亡事故が連続発生",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNcUZndlBiX1dmTTBuY1AxX0dhOHM4SWozdmw1OFlIOHB4ZkZhWVNMeElsWVViek4tZGIxY05yd2dwVzZPMjZIdFZxZEptQ1dzYnVwVV92enNuRW45Q0lteE50ZTlNTU82MnM5RzJldjdmUU9iX2JYYjFwbWZJNXk2Njd1Q2lEWHNsQlRfNWU1QTJsX094U0prcEpCXy1wdkdpUFl5TXVWcE9iSDRlWWllcEo3RGlGa1JlZnBBbnBoRW1NQTgtbmdhWUU0dWIzVm9laUtJVFBHQzYwb2xPU3JzSXpGWnVLZGtnRUtSeHd2UTh6dkxoWVdja1hJdkh5UWhRNVdBSlpjN0JtVlZpMDNKdUVUQWZGMmU3UjdlQTVNQTA?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "交通事故統計",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jNTZRYmtYeGRsQWxSRXhLcWZSbGZfa25wUUZiV2ZhaHo3T2tyNUNLT00teGYybWhFcDN4RkFKVHRhRDdyRjd1ZDBHV1VLcjlLVFEwaFEtSDFnanNVc0Y5MmV6eFAxWVI1Mjc1QWlyTV9pVTU1QU4zVg?oc=5",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "滋賀・高島市 県道の交通整理の作業をしていた市職員が軽四貨物自動車と衝突し死亡 市職員は交通整理の準備をしていたとみられる",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wcXRwU0JUb0U3ZDQtLUdHNUUzajFZR0FsNE1aNTRkdkpqMlFlOWVjbi1mUmh1VHNCRE9PcnlENk8zXzgyM1I5dnFiTFBIaUlRb0dJZ2VpaTN5VmMwZjVRVV9B?oc=5",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "9月10日【びわ湖放送ニュース】”交通事故のない滋賀”を目指して県交通安全推進大会",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rVEtDc0Z4Zzl3RFVxSWtYNUIzZmhEamI5MHVUNXF1aHBnT1UtcXp6NmwwaEcxZmJVQkdHdENDYndxUHM2aVVkMWtHa3FuQQ?oc=5",
+      "date": "Thu, 10 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "【速報】滋賀県近江八幡市の交差点でオートバイとワゴン車が衝突、63歳男性が死亡",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fQ0lQVFJOTXhrRGp4STdmVEc4aXd6ZnZQaU9VVTFZVWNKeEk5Nm5WVTVyNGU0RmY1MDBuRkZUeEJOTHRGR0JvaEZTVmN3MWp0WS1uaEJpS2g?oc=5",
+      "date": "Sat, 05 Dec 2026 10:09:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "滋賀県警察 公式サイトを検索",

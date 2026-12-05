@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T19:50:11.272810",
+  "generated_at": "2026-12-05T21:56:35.448750",
   "pref": "岡山県",
   "region": "中国地方",
   "capital": "岡山",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 12.2,
+    "temp_max": 15.8,
+    "temp_min": 5.7,
+    "precip_prob_max": 67,
+    "precip_sum": 0.8,
+    "wind_speed": 4.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 7.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 6.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 5.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 8.6,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 13.7,
+        "weather": "晴れ",
+        "precip_prob": 6
+      },
+      {
+        "time": "15:00",
+        "temp": 15.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 13.1,
+        "weather": "霧雨",
+        "precip_prob": 10
+      },
+      {
+        "time": "21:00",
+        "temp": 12.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 49
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "１１月３０日（月）【高知県 交通取締情報】午前・午後 各警察署別一覧 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vYWZ0YVhPOTFuWWlnNW5pNjhkOFd6MG11dE5tU3A4ZXhDLTJaejhpTDU0ZVJLRXF4LVBmbFlna01nb1E0dHh3SmRIWnplZHpfMmtfd2RZUEN6UFk?oc=5",
+      "date": "Sun, 29 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "title": "水島港でプレジャーボートが燃料切れで航行不能に 監視取締艇が救助 水島海上保安部【岡山】",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNUVJUjNpN1hnMlktSFU3YmZRdnhlRW90S09aTHBlRXFIRTNxelhaTmZ5V2h5V2NlaS02TkxYVUxINi1tWVpWRlpEZzk4aTEtZG1tSTllRHM4bDMzME1EUEh2MTkzMFlvQmNlenFn?oc=5",
+      "date": "Fri, 04 Dec 2026 05:24:17 GMT"
+    },
+    {
+      "title": "9月1日 生活道路の法定速度引き下げ 登校時間に速度違反の取り締まり 岡山",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01dGZYS2RyWTBrVm5NT0NPcE04clg5MUFNbTd5T0dsY3p5VTVfNk5ySFM5eU9nWVF0SzNDang2R0hKeC1waHcxaUdZSUF0aWpq?oc=5",
+      "date": "Tue, 01 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "「法定速度30キロ引き下げ」で初摘発 通学路でスピード違反 9月に生活道路のルール変更 熊本",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5wTkZpV3JZbUVPY1dSZnlMdF9ha08xZlZmYVJDQWtlSDlPTkhmTkxkdVo4R1NDc1hVc3VYVm9YajBVZWVqR2VTTGRueXZ1SnFmMTY0c0lZZmZ4RVdUME5j?oc=5",
+      "date": "Wed, 02 Dec 2026 09:53:00 GMT"
+    },
+    {
+      "title": "違反したら一発免停も 「生活道路」での自動車の法定速度が60キロから30キロに引き下げ その「生活道路」とは？【岡山】",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CZGptMHNwZXVfLW4yX211MEZBSVBOMmptamRmTno3MWVrTE5Nb1c3czk1aGpEUFNxNEtodUQxSmZBSWQ2WXlmanhoemhwcTJWYjUwRWxBbmhOSW4tUk0xNW1kUTdfU3M?oc=5",
+      "date": "Tue, 01 Sep 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "車が横転 岡山市北区清心町の国道53号で車3台が絡む事故 3人が軽傷模様（RSK山陽放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QYXRSWk81aW94cjZDRTNxV2FTaDdHU1JJY1JvWVJSZ0VUaTNIZTRrYkE5RkwxbXUwamswQm10SmZ6UWotVEhYT0JEZmMtbDJfZlhka1FWU1dXMXpkVmxZbGJCLVBOV29iMlNrR2VSbVFSMk5jUTdSZFFTejkyS0E?oc=5",
+      "date": "Tue, 01 Dec 2026 00:09:15 GMT"
+    },
+    {
+      "title": "歳末の犯罪、交通事故に注意を 岡山・表町商店街で警戒パレード",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVM1pQRGtwVnZXWU0tRWFybkJrR1c1cjhxWXRyMnBVX2hRcC1JY2p6dS1sTjdFYmp0cDRoYW9JbWJhTGZwSEZ6MG8waXl1LVNDenc?oc=5",
+      "date": "Fri, 04 Dec 2026 12:45:00 GMT"
+    },
+    {
+      "title": "岡山県倉敷市で自動車運転死傷行為の25歳を逮捕…飲酒で3人重傷負わせる事故起こした疑い",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtaGtRd3A0RXk4a0ZjNWNwcGVONjl2ZGl0MWwxODRXZ1RWS3JVek1OaGl3ZVl4UnZzNW5yNDZJckRDOVg0b2dFeHNiMkFuU0MzVHpiX2JGOHRpTWNzaldRTTRYelBxM3RKc1FYVHVRZzFyUWVPU0Zz?oc=5",
+      "date": "Tue, 01 Dec 2026 01:41:00 GMT"
+    },
+    {
+      "title": "酒酔い運転で交通事故を起こし3人に重傷を負わせた疑い 岡山・倉敷市の男(25)を逮捕",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fT3lOdDlmdVNZV0I2cnR5cDRmZ19Ldy1xQ3hCSG04blNCWU52ejRCT0pFZUw4azRYdjVud1R0SGh1MlJ2d0d6RUczMVN5MlA0?oc=5",
+      "date": "Mon, 30 Nov 2026 02:34:00 GMT"
+    },
+    {
+      "title": "裸祭り、だんじり…祭りで続く死亡事故 伝統と安全、両立するには [岡山県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CT0lxNndxeVJNbmtaYXVGMkgzWVFFNW1sNTZHMXZIOU94WUpZYVllaVZYMUltMDlNR2NadUROTEltYWVwOUplUW1ZT2N6QjVNR1hIdnhDODlKZFZZamFRQ3B5RlpyZFk?oc=5",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "岡山県警察 公式サイトを検索",

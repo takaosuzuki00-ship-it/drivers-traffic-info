@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T19:59:11.466750",
+  "generated_at": "2026-12-05T21:56:47.690140",
   "pref": "徳島県",
   "region": "四国地方",
   "capital": "徳島",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 16.4,
+    "temp_max": 18.3,
+    "temp_min": 9.3,
+    "precip_prob_max": 38,
+    "precip_sum": 0,
+    "wind_speed": 8.7,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 9.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 9.6,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 9.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 12.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 16.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 16.8,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 15.8,
+        "weather": "晴れ",
+        "precip_prob": 4
+      },
+      {
+        "time": "21:00",
+        "temp": 15.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 6
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "【徳島県】12月11日は県下一斉飲酒運転取締り日です！12月分も発表された「交通取締計画」をチェック＆把握して安全運転につなげてください。",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOGl4bWpUSTNCY2RlaS02TVJYdHVER0xzSFlSamxwYmh3ZERvc2E5X3kybU5JQk5QdS1zelN0QUdvUi1hRnFWNFVsdks2VWl1WGtuS01rd2NRZFlueGh3UERNbWtUdXNEc3FzSHFfTmtUWk1XdzJCTmdNMXF5UXROQ2Frb2hCS0dOS3M3WTJLNVQ?oc=5",
+      "date": "Thu, 03 Dec 2026 14:58:53 GMT"
+    },
+    {
+      "title": "覚醒剤取締法違反の疑い 会社役員と看護師を逮捕【徳島】（2026年11月16日掲載）｜JRT NEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ0V6MnlvcmtUeGV4WkRtNU1KVWxIUl9ENzBYOHh3ZGJQcldEZlNYTU50NGo3T1VkQ3M1M0t6aDZXR0EwUXpXNXRNWGJzMllSbjN0YXlhNmtJTndIdVJxTkMzODJRbUpuN3VoeUludVVhTzJxQzRlSHo1VVBnY0wxZWxDVEE4LTg?oc=5",
+      "date": "Mon, 16 Nov 2026 08:38:59 GMT"
+    },
+    {
+      "title": "覚醒剤取締法違反の疑いで男女２人を再逮捕 徳島板野署など",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5Q1ZEZXJFY0tCSXlWOWxUbTRfd000dlpBM05MN0o4QXVyTHpLSnducEJKaHg1SmRabUJUMk93Rmo0cHZyWDhEQV9tb05WcXdZT3VRRC1n?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "【徳島県】5月分の「交通取締計画」が発表されています。チェック＆把握して安全運転につなげてください。",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVm1hQ1l4UWUyZHBURk9vR0pJVmh6bmdBU1hBcDRiZGVpQjlOVFQ1NjY5bC0wSHVtVmQ3akYxOC0wYjRqQk9NRTZUQjJXNDU5ZnNERU9yLXVCTjVCTDA2U01NTk8yUURmVWFvZTlWY2JhZVFIY1h5Y085b2k5Ylp3dDRpWQ?oc=5",
+      "date": "Mon, 11 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "産業廃棄物の違法持ち込みを防ぐ 鳴門インターチェンジで車両検問【徳島】",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5WcjBBWWdOaS1SWXFGaFNuYTdKVkZXcjNXclpsd1lzMU0wV2Z6dm15OE5mRGhLV0tuLVJONHBzZ2g3b2hmbGstRnZldw?oc=5",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "転倒したバイクが軽乗用車と衝突1人搬送 徳島市紺屋町の交差点【徳島】（2026年12月3日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wRkVpVno4THcyTE9SZzRmdUhqX2ZlMUs1U1hHNGZkaGNtcVBuYmJRcTQweXBabVJjckRtLWRyQmI1cHdiQk1uZkwtTElKT0xRQzV5RWR5d2ZMcnV4Q291c19rUF9LNU1xdHpQbi13aEIyMDlHaU9WU3RtcEtwVXc?oc=5",
+      "date": "Thu, 03 Dec 2026 23:11:00 GMT"
+    },
+    {
+      "title": "徳島市内の県道で重傷事故",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RRXUxckVGX1Jsbnd6WVhCYVpTN0NJelZkVkI1U0Qtal95V0tHX2FDbXBBNXRQTFl2NkNxdDRjbzBiQmtJN1ZkbjVhaTlGd0JnNHpqdFR3?oc=5",
+      "date": "Fri, 04 Dec 2026 00:00:00 GMT"
+    },
+    {
+      "title": "「高速道路上で歩行者が…」高齢とみられる男性がはねられ死亡 一時交通規制行われるもすでに解除 徳島南部自動車道",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11dlBETkNDTW9Ib00xNnpacUNVcXFwcDBaX1NYclRfUW9MZGNHdFZ0aU9sOXk5c1IzVW5TM1A1V0NtZHNzMzE0S0V0c1Z6QW9BbGpETnppTk56aEdZMkt1QTByYVVHYnlkbGZuX2tQOHpUcVlzaW9JcFpFTzczMlk?oc=5",
+      "date": "Mon, 30 Nov 2026 03:13:20 GMT"
+    },
+    {
+      "title": "逮捕の徳島・阿波市長 辞任の意向 交通事故の修理費350万円詐取か",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94TkdZdkwtWVZfWmRzLWNrR1JMbkp3U2xnUlZQaWJYUVExR0tUblkxdFB0ZDcwWXNsSjQweUVPOWMwS2JQd3J0VEd4eE5fZDRhYzFJbGtVc3F6X0RkWks4Tl9sRWtHVXoyc2RLSzVXRjF6dw?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "逮捕の阿波市長、詐欺容疑を認める供述 事故処理費「保険で賄えず」 [徳島県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tQWlLd2s1b2xpRU5XQVNneVZJQW9pMEFpcG1mdDhjMXYwTFVXakhWQ2F3dnRZam1LUjM4OFRPNlVYZHprbUhhMzJOTVVyYm9vcy0yZjBfLUVVcG1zaVBHSW15SVdFTzA?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "徳島県警察 公式サイトを検索",

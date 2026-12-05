@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T20:14:11.824209",
+  "generated_at": "2026-12-05T21:57:11.002100",
   "pref": "佐賀県",
   "region": "九州・沖縄地方",
   "capital": "佐賀",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 19.1,
+    "temp_max": 20.2,
+    "temp_min": 10.7,
+    "precip_prob_max": 100,
+    "precip_sum": 0.1,
+    "wind_speed": 13.7,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 11.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 11.5,
+        "weather": "曇り",
+        "precip_prob": 2
+      },
+      {
+        "time": "06:00",
+        "temp": 12.1,
+        "weather": "曇り",
+        "precip_prob": 4
+      },
+      {
+        "time": "09:00",
+        "temp": 13.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "12:00",
+        "temp": 17.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 20
+      },
+      {
+        "time": "15:00",
+        "temp": 19.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 25
+      },
+      {
+        "time": "18:00",
+        "temp": 18.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 86
+      },
+      {
+        "time": "21:00",
+        "temp": 19.1,
+        "weather": "晴れ",
+        "precip_prob": 100
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "12月4日（金）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルト",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pS01aRWJtSm5Ed2ZHSXpLYWRUWWZLbnVTaVdYU0RkaE05VUhKOTlVcThXRzFmT05yS2NHQUxUMkNSUkdlUzlxYU94cmNwRWpkdXRrZW9QT2o2anU3b2xvOGtlR3RPNFk?oc=5",
+      "date": "Thu, 03 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "佐賀県知事選で選挙違反取締本部を設置 佐賀県警、約1280人態勢で警戒 | 行政・社会 | 佐賀県のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44MzN5M3pIZVFnR0J4UjdoUXctd0RLMUVORHNDOVhoWU1KRWtiYlNnOXNaRks2QlJqUURuZW45Um5ON1F3WW9Jc0JILXRUMU5lYXROVDV3WUpZVFdDZWc?oc=5",
+      "date": "Fri, 27 Nov 2026 11:15:00 GMT"
+    },
+    {
+      "title": "知事選告示前にすでに違反警告1件 県警が約1280人体制で取り締まりへ【佐賀県】",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sU0wxaUdMdVJGYUtVX1hiaE05bnB2aTFNUUtfbXNyX2FsUEFRMk9OUzF0RjU4a3VjbXRpODYwT0Q1TWx0Q0VCa3o5TGRUR3BLOFJleHdzTGNhZnN2YTN3MDhuOHlxWEVtVVFmckxnLUlVV2pKZjEzaV9GUnh0SEHSAYQBQVVfeXFMUExZZ0Q1NjM1UG9HSmxBdzlRVjRmeEh5S1NRcUhxWTR1Nk1EbGdscGg1ZlU1VmlHMk1qOUhwbEkxZ3dVMkIzcHhua0ZCd3VBQ2FUOWNCWFd2czVTVm1YYjFnb3k1dnpSbnAxWkNYWDkteHJQMk5oN1lHRFQ4SUFsQWNSTG5R?oc=5",
+      "date": "Fri, 27 Nov 2026 09:11:00 GMT"
+    },
+    {
+      "title": "11月29日（日）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wb2ZNSzZ4dDhFeTBOM2FHbEJWSTlPenVyVk5nZEVwRExLcWpEbFYzcWVmSUljQ1J2bTlDSU1HaUlYWEhpQ1BNSFNHVHowdzNDanRRV2N3dVBLTjRwOTh3STlpTm43aGVpcldEZGJKQdIBdEFVX3lxTE1Gd3ZBV0R6dk1TMThpT0N5RDZUNkRXRXp2cl91djhCOGZGa3NlUDVMcl84Q01HTm9kZTRqV2NrdTR5cUExbnk3d1Z0dDBHcDlDeUg1Tm02U3NiZ2h3eC16YmtZbEw0UGtnTHdsTHdYUnI0OGZp?oc=5",
+      "date": "Sat, 28 Nov 2026 20:02:00 GMT"
+    },
+    {
+      "title": "「白タク行為」佐賀・江北町の運転手を道路運送法違反容疑で逮捕 県内初",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtLW5BU3dJcDlBaTRhTWszcUhtTUQ1UmM4NWJ0VlZ1RUlSUkxDeElObG94TlpkUk15RnNjZnVJb1NjU0hyNDVHRHRDQkFFMnZUMER4Y3dR?oc=5",
+      "date": "Tue, 24 Nov 2026 21:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "交通事故の現場で救急車が不具合、搬送32分遅れる 業者の点検作業が原因か 佐賀県白石町（佐賀新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NDFRWmZOS2NFS0hzZ0k1WmdhMk9iZXdxX3lQV2xIQTZtdm1Ta0FLZm9zQWhqU0VIX0l6YlFXdWFmVDktcEkwVDF2TmRhUDdvZ2pHY01DYjJCUWtBYTlOQjQzbXU0RnA0MjFMRV85QnJ3YTMzZG0wMG5sQVpHYkU?oc=5",
+      "date": "Fri, 04 Dec 2026 23:12:20 GMT"
+    },
+    {
+      "title": "98歳男、横断歩道を渡っていた女性を軽乗用車ではねた疑いで現行犯逮捕 佐賀市 | 事件・事故 | 佐賀県のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wcnI5Y183SFNkRGFpUkpNSkw2U0VxZjZiUEF5cHo0eHcweTdfc21VcUdVNFFxSEFMQjVaTzl0VEZ3eExwZ0pIY0hmNUJSdXhlYy1iU3NR?oc=5",
+      "date": "Wed, 02 Dec 2026 01:52:39 GMT"
+    },
+    {
+      "title": "10月から12月は交通死亡事故が約1.5倍 年末年始を前に警戒強化【佐賀県】｜佐賀のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HWGswaDlTOGdmYzZtZlhoYllzQVpnRVAyVVlLS3FkbDNNdmJzcjBrYUJzcmRhdHF2OFpMeTN0SmFaQTQyVVdpTExEaEVZd2hMdVlVbkxxT0RVWTF0N2xJVEJB?oc=5",
+      "date": "Mon, 30 Nov 2026 09:10:00 GMT"
+    },
+    {
+      "title": "年末年始に向け事故防止を強化 佐賀北署で「警戒始め式」 パトカーや白バイなど約30台がパトロールへ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EVzlLaDJMZHh2T1o3UU9IVllkNWZpMkhjOEhQbTFNb0RncUVQU0hWWXNDeThEVUJIdk1zbHZ0cEZJY3FaZ0QyVkl0cw?oc=5",
+      "date": "Tue, 01 Dec 2026 13:15:44 GMT"
+    },
+    {
+      "title": "10月から12月は交通死亡事故が約1.5倍 年末年始を前に警戒強化【佐賀県】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pVmFnTEliSlZiX2xYc2NIMGV0ZE5LalhFX0NlT29TTlF4bjJmTDd0UmZIeWNWdHIxbFZ0bUthM2pybmxUb0hFSi1RVlEyZw?oc=5",
+      "date": "Mon, 30 Nov 2026 10:37:36 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "佐賀県警察 公式サイトを検索",

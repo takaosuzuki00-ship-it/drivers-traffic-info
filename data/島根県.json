@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T19:47:11.210270",
+  "generated_at": "2026-12-05T21:56:23.913127",
   "pref": "島根県",
   "region": "中国地方",
   "capital": "松江",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 16.7,
+    "temp_max": 19.5,
+    "temp_min": 12.4,
+    "precip_prob_max": 96,
+    "precip_sum": 3.8,
+    "wind_speed": 14.9,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 12.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 12.8,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 13.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 14.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 27
+      },
+      {
+        "time": "12:00",
+        "temp": 18.4,
+        "weather": "晴れ",
+        "precip_prob": 96
+      },
+      {
+        "time": "15:00",
+        "temp": 18.3,
+        "weather": "曇り",
+        "precip_prob": 6
+      },
+      {
+        "time": "18:00",
+        "temp": 15.4,
+        "weather": "曇り",
+        "precip_prob": 84
+      },
+      {
+        "time": "21:00",
+        "temp": 16.4,
+        "weather": "霧雨",
+        "precip_prob": 88
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "島根県警、衆院選の選挙違反取締本部設置 976人態勢",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tOXNqR3FrREFLZWpleDJLTG1veklJVzRRVWp2aW5lTjRjM3RybFVSMmNhWDRWTndaWExrdm9RMU1QcHYzWFlsRW0tMl9DNkJiblUxYllQSWZGZw?oc=5",
+      "date": "Thu, 10 Oct 2024 07:00:00 GMT"
+    },
+    {
+      "title": "移動式オービスの現状と最新のレーダー探知器についての情報公開 交通違反取り締まりで、今までの常識が通用しない新ステージに！",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE43dm9SMm4tSXVHYndzSU5vNGkzN1FxWkZJWTNMNmVETG5SaGFwdjlPYXltN2lsSHdLMUVjQk4zVkd3THdsSVFJ?oc=5",
+      "date": "Fri, 12 Jul 2019 07:00:00 GMT"
+    },
+    {
+      "title": "安来署、可搬式オービスで速度違反の取り締まり実施 10日から",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05SnhZeklWb2FtdkNhYUJqZmZ0WVdkY21tMklfaUtJQTF1cl9CQUNxSnBUT0syTi11dThpUlE5QTBGQU9xZjZuTG9hS0d5eWluZGxUVERkX2JOQQ?oc=5",
+      "date": "Tue, 10 Oct 2023 07:00:00 GMT"
+    },
+    {
+      "title": "ゼンリン、オービス設置情報＆取締実施エリアを知らせるAndroidアプリ「オービス＆取締通知」をリリース - ITmedia Mobile",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UYXhWSFQ0UV9UaXV4MTBCb0o4UEpicXlFVHNuM242a0NyNTBhcWxrZE50N1E2aEE2Wk5yQUZQS0NUTlQyaEZHWGpGLWd2X3g2aXQ5bGxVY2NGMHVPbDBEMG9ndUlZdjhkTFluWGZtZ9IBaEFVX3lxTFBWM29UX0VFbmxlWkppR2s5RUpjVVpkTzc1bnFoRmhxckloS1dBM1N1R2pLbzBwZGhQTmtJUmdWTVZQaTg3WWVCem5XNnpvdmtTeHlBYWxTTnc1bFNVNGd6M2xDUkhxSmJJ?oc=5",
+      "date": "Wed, 10 Dec 2014 08:00:00 GMT"
+    },
+    {
+      "title": "検問現場 「違反切符？」 ドキッとしたらホットコーヒーが出てきた [島根県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15dDlMclFRd0xybEhpdFFNeUM3WUJvTTVTWkVfbHdoSHdLekRaZ0hwV3NxVlJWbW13c0xUWWJUMDV5clA3ZTNNV0tDaTZYbFFna1dlWFN2OXA0TThweTI5WGFzYndpbXM?oc=5",
+      "date": "Tue, 29 Sep 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "島根・出雲市で無免許運転で死亡事故か 20歳男逮捕 身代わりになった知人も逮捕",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MYXN5d0xMUFUtdGFSTEFsekFFd0ZLeG4xRzZhMDVaLVdRck5rcTByMHRpcm4xVGE5eklWZWNtS0dlUmd0dGw1WEhZMmVCay01Zl9CTU1BRXVxdXN2cmpCM2lGSzdqWlY2THZMd0xicng2dw?oc=5",
+      "date": "Sun, 29 Nov 2026 14:21:20 GMT"
+    },
+    {
+      "title": "島根県出雲市内で死亡事故を起こしたとして大阪の大学生を過失運転致傷の疑いで逮捕（日本海テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0SWdCZ0hXSUIxUGRnaXVOSXlpRUk4Y3lYcVA3SEs5RWM0LWdpZHRwVUtqUmtpSTNzRUp2Q2xPaE1rYldkSlFiZU5lS1FoV0VrZ2EtWWNNaGhKNmgxZERfa3Q5bDdXZFgwM0tpWWwyZ3kxZzZ1dC1kMVNMQl80QzQ?oc=5",
+      "date": "Sun, 29 Nov 2026 02:25:00 GMT"
+    },
+    {
+      "title": "車同士が正面衝突し女性死亡 “無免許運転”の男と“身代わり”の男を逮捕 島根・出雲市（2026年11月29日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxWUhXWGwwRkMwYVBQSWhFcU0wR251NV9jdmtIU093X3JQSmRGQTltTks3NmFXREd4aHY2M3BmcG5zdnFGUU9wblE4bkhtX1lSRFdnX0p5YmxXQk5uMHJyYnJLRUZZbHRtOHA5RE1uR1VwR04tcFhYQ2c5cmI?oc=5",
+      "date": "Sun, 29 Nov 2026 11:57:00 GMT"
+    },
+    {
+      "title": "松江市内で訓練、死傷者多数の事故想定 島根県警や市消防本部ら８０人、対応を確認",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MUnozcGNiVmN5aElHbVVObHNBLXkzLVNPenh3RmFHbHM4RVRYYWxKNVh5dUV5MWdGTnVaN3Z0aGRIVVZoS2hGWS1TNzVXWjVFdDFvSnNNQkM2Qk0?oc=5",
+      "date": "Mon, 30 Nov 2026 19:00:00 GMT"
+    },
+    {
+      "title": "「交通事故を起こして逃げているが、信号無視はしていないし、ぶつかったのは人ではない」赤信号で歩行者をはねたひき逃げ容疑 50代の女を逮捕 島根・安来市 | BSSニュース | BSS山陰放送 (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBkTVNJMTU4MHhYTHQ1R1k5WVkzNnlmSG9tQ3lwQzVoNGVkeWtwSkF1UjhLTS1UV3hJYUxGQUdQcmUzUm9VWnpiUlBhVUpYUVFNNTZLWWYwWUlfMGlBOEFSdEM1RnpQMms?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "島根県警察 公式サイトを検索",

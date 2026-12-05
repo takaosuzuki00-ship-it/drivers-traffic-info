@@ -1,11 +1,117 @@
 {
-  "generated_at": "2026-12-05T20:08:11.699056",
+  "generated_at": "2026-12-05T21:57:01.884995",
   "pref": "高知県",
   "region": "四国地方",
   "capital": "高知",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 15.3,
+    "temp_max": 19.0,
+    "temp_min": 9.4,
+    "precip_prob_max": 67,
+    "precip_sum": 0,
+    "wind_speed": 5.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 10.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 10.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 9.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 13.6,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 18.5,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 18.6,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 16.0,
+        "weather": "晴れ",
+        "precip_prob": 4
+      },
+      {
+        "time": "21:00",
+        "temp": 14.9,
+        "weather": "晴れ",
+        "precip_prob": 2
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "高知県警 17日～18日にかけ一斉の飲酒検問を実施 21日から「酒酔い運転」に体内アルコール濃度が呼気1リットル中0.5ミリグラム以上で適用する新基準導入へ",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qdGNkY09UaXQyN0F0S1dMbG9NSTM4UENfZExkLUlGdUZmYlN1VW1wc1E2d2RWVEF1T05hQ193OE5zSHloWlhGZFVYUFVzdmlITlNFODVkUGJITkNQVGRMZU44ZE1PcEVG?oc=5",
+      "date": "Mon, 20 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "飲酒運転根絶へ、高知県警が一斉検問 県内１７カ所",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13ZGFuVllFSEVXMFN5Z05SSUt6TU10aWhIbEVhaVFscWg0dlUwVmdETTI4bFBuc1NhbHFkN2JDUnJFWGdrRzEtRVJ6ZHFZZjFOQVJPeTMzUUNsRV9JZGpF?oc=5",
+      "date": "Sun, 19 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "橋４本封鎖し「飲酒」検問 忘年会シーズンに合わせ、南国署が取り締まり",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40eXlsbFNjeFlSNnV3T1pMb1dmbmc1dHlWN2FYM19HOHA4dk9HOVpKdnNNWjJzSUU3MWU0Slp0eGhsRkkxVFNTekhZRQ?oc=5",
+      "date": "Sun, 07 Dec 2025 08:00:00 GMT"
+    },
+    {
+      "title": "橋４本封鎖し「飲酒」検問 忘年会シーズンに合わせ、南国署が取り締まり",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNzk0OXdqNENIY2UyWjlJalJhLVUzdXN0V05yVERQSG9IcTBac3RNbzN3M0U0anNLZkRrcHJTSGlfNGhJMEZXd0MyeExQUHFCNlZKamE2R2V4RFBKQXc?oc=5",
+      "date": "Sun, 07 Dec 2025 08:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "《年末の交通安全へ》高知市で街頭キャンペーン 事故防止呼びかけ【高知】（2026年11月30日掲載）｜RKC NEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeC1rLUM5amRnMkl2NDJ2dW9hbHZZcXRXLWpJNXNmRHFLWm05M2FLRTltWEpSYkJBekM1cFRZeVF2dHhGZjhkWTYtZERWbkdLTndRQ2VMeWRzaUJ2blZRT1M4S1k3eXRpd054Q0xsYVE4VzlDR2x5VjRWMjVPcE5hRldLWHJkSnc?oc=5",
+      "date": "Tue, 01 Dec 2026 02:56:00 GMT"
+    },
+    {
+      "title": "産業道路で車２台衝突 運転手の女性を搬送 高知市",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RQmpFbUtWTFNaS1NEdkdQck84Mjd5NkQ5NTRaUUVWT004ZU5yR1c5ZmdQWHI5Q2tiNjJzeDhyZVc0c0pHMGYya195QXItclh4NVRUZEp5blhnclpOM1hN?oc=5",
+      "date": "Thu, 03 Dec 2026 06:23:00 GMT"
+    },
+    {
+      "title": "黒潮町の国道で普通車2台が正面衝突し大破 3人搬送、1人はドクターヘリで高知市内の病院へ（高知さんさんテレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB4M29fek1Nd243dEhUem8tU0Jvck5JMW1STGV5R1BwXzJ4Z1dXWmIxLS1CZWx6RkIwNjY1M0pNY3FDTmNiUkNQU05uT0FLYUxEU3JBYzBvamZKcXd2SmhlamdwNllzNkRkNFBRWTlJSDhmZmVXNVAyb1FOanpNY00?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "《年末の交通安全へ》高知市で街頭キャンペーン 事故防止呼びかけ【高知】",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5qQ3FzUFhSak9ocTZRaFJuVzBraUJSWDdCa0V4QUNGTmNvQU5WRkpKelhjbTBSemJYczVjV2RkQXFXVDQtRV9wWDNVbw?oc=5",
+      "date": "Wed, 02 Dec 2026 00:38:55 GMT"
+    },
+    {
+      "title": "高知県警察本部 夕暮れの事故防止へ 交通機動隊など出発式",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Jb0lOZ0Q3LTRIVUt6M1RpSDcwMjc5VHVZQnJRbVFJRW1UN3ZVQkRTMElqc01oOHExam1VLXlfNDJuN09hSU93UzVhZ08yRUZaMm42TmJXUGY1RFAyN1RN?oc=5",
+      "date": "Tue, 01 Dec 2026 09:58:12 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "高知県警察 公式サイトを検索",
