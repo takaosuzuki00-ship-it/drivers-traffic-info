@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T21:17:05.239765",
+  "generated_at": "2026-12-06T00:02:23.466058",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 3.2,
+    "temp_max": 8.8,
+    "temp_min": 3.0,
+    "precip_prob_max": 21,
+    "precip_sum": 0,
+    "wind_speed": 4.7,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 3.2,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 3.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 3.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
+      },
+      {
+        "time": "09:00",
+        "temp": 4.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 20
+      },
+      {
+        "time": "12:00",
+        "temp": 7.2,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 8.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 6.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 6.8,
+        "weather": "曇り",
+        "precip_prob": 8
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcHREU2psWFRydzNhUHdscC1rX3doVVZXMkU2Sl9IRjk3czNZTl9YZHdxeVBkZFN0NkxFWFVzWGpBZjhTaUdiMFpGZzlfX2VFNG14Ri15UjgwSWtXXzBCZkRUdWFmRmtybDZaWnNZVdIBdEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo?oc=5",
+      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月5日（土）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ENVVNeU5Kb0xLbmJ4VVI3akFUeHp2M082d0xuWDdoNWw2OUFkSHNLcjZ1X240QnhIZjh2dFBkbFB1NDRQTUd3dGhtR1FYTzl1TnFoWUxobkV5MEdfbGFqSV90Yzl6RnpXejl6aG10MNIBdEFVX3lxTFBvakZiQzlvNEE4YTh4M3QwdWJLUWhEODkyY3BCdkZ2Ymtuck5MRUxJUDFBMFp0Mnk3aTVXNnVRV3dCaHpjbjZBalppaDgyYkpwRWpfbmhKbE1WUkpRSXg2MEU1V2NPdE9vcnh2YXBnVWVOdUp3?oc=5",
+      "date": "Fri, 04 Dec 2026 20:39:12 GMT"
+    },
+    {
+      "title": "安全運転支援企画！ 紅葉狩りドライブのメッカ、東北自動車道のオービスはここが危ない!!【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VR2JIQ0Z4WEI2T3FNbnhrcGJ3T1RWd24wU2hTV0U3QXdjck9CYjhFdTlzRkdxcGVuNmVtc05rdHp6ekkwbV95S3dNZERfUQ?oc=5",
+      "date": "Thu, 11 Jun 2026 09:31:18 GMT"
+    },
+    {
+      "title": "12月4日（金）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルト",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FRXJVVzgtU2ozWEU1LTVPVjhBLUtFVjlkZmtTZ1hsNTBGZHlOZXEwYjg4LTE5V3ktS3ZIUG1Nd195bEJ0dWpnc212NnEzV3hTU3owTU9mTU5fTHZETll3MGJ2S21md3lYMlVCQ2dma9IBdEFVX3lxTFBIN2xkRnFkdER3SkQxSDlpa0ZiMFl1MC1nM3hYYmViNEVKTlZPaFJkMTVOdW9jYm9oY05hOHY0QmVIeFVfaEsySm9LZmFiQlpGdF85Q3B1aFRvNGE0enNhdkt4Y2tRbkRfdXFLaEF1ZGtSMV9v?oc=5",
+      "date": "Thu, 03 Dec 2026 20:15:08 GMT"
+    },
+    {
+      "title": "上海市トップを調査 重大な規律違反の疑い～中国国営メディア 中国共産党幹部の失脚相次ぐ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HbENSYzYzUGNURDNWX2xacFQwbXl1N0ZYVHQ3SWgwLW81aVVFVmF6WkZQZ3NDSTRYTnZwYnlRWV9tR05RVXROeGw4OA?oc=5",
+      "date": "Tue, 24 Nov 2026 16:35:57 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "原付スクーターと衝突 85歳の女性が重傷 青森県・三沢市（青森放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRZ2JwTkE5b2NYNDRjc2RlUzlRa2prSkZPUkJvVkVicnVGZmozbzZKZ21VWkhreEd6Z1ZKU1lhdFlHQjcwQ2ItWHpPTmpUcGpSS0ZQMmxUdG1rVG1Vd0NwcE50VHgyYjE2ZGRJN2dBc21FSjVFbnJqY0JGUDlZQms?oc=5",
+      "date": "Sun, 29 Nov 2026 01:10:00 GMT"
+    },
+    {
+      "title": "「高齢者の事故防止を徹底」青森市で交通安全県民大会を開催 今年の死者24人のうち6割超が65歳以上",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFZSWWR4UjdyN285Y29qVHZWTHdrdU1ZVzVKOFIzTWljN2wxbjUxNmVZdEVyb250UmpUbnRSOUxzSURJVEhJVjBjdkF5YUNSY1FSd01DTTRPWUVtLXFMdUwxNE5vcWhmMGJjSU94c29QVnNHQ1U5d1dFb0hyZzEtSS1pRkFiWjA?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "7人死傷の交通事故発生など“事故多発交差点”に信号機設置 運用はじまる 「信号が設置されたからと言って事故がなくなるわけではありません」町は引き続き事故防止のため取り組み継続の考え 青森県六戸町 | 青森のニュース│ATV NEWS│青森テレビ (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15RkowNUV6cHY2VWdEQUd4cUtjMldzd1FNZlotYkZ3T01hYjV1a1dweGlQNWxGU3Q5bTFlYmowMmtzNWR0U0xSUG1QdmVTbjFMVHBHbEc1UlU0Tjk1NmN0MjlETjB3TUE?oc=5",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "消えた車線標示で交通事故　青森県、和解で解決金支払いへ",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DZ0hFMkFUc1lXUmVIQ0tEdE81TkU4d1dLcm9mWjBzcmRWWi1NU1Nja3gzU3VjdTdINkoxVlVrc3J4d0FrdC0ybVR1TmYyVHM0d2xiZFBncE1aNmkwamdKeWt6bEYxYlQ0RVp2eHpObVhuNHNDNlpnM1Bxa9IBgAFBVV95cUxPTmdham8takU5MlZuVlV4VkswdzBFZkRrdHFJSVNmTG82d0FpMDBWRWY5Q2hfLUlNWHZFSlNPNmZRUEJndnBXWldpYmNSX0VjZEZuRkl2YWZWVFZTSTdGZDJEVGFDbWh3XzBtX0huT0s5VWtEYklPT3ZHdUVuOWhUMQ?oc=5",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "商店街でひき逃げか 歩行者がけが あべこうじさんを警視庁が任意聴取（ABA青森朝日放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BeDY4R2RSdTcyMkx6N29pbkdPNVpzakNBTVVJampUYTZuT1dzZFJFOTV2VE9PaWhjallUQlhyanZra2xsVGJUaWVhNllEWDdDU3lxVlVsSy1WT2NuYUJiQ0hTWTJtZkl1SnJ1YnNPcTk3cllwM20tSmVKOUVjbVU?oc=5",
+      "date": "Fri, 27 Nov 2026 11:49:08 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "青森県警察 公式サイトを検索",

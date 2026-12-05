@@ -1,19 +1,73 @@
 {
-  "generated_at": "2026-12-05T21:56:06.942205",
+  "generated_at": "2026-12-06T00:06:46.596782",
   "pref": "奈良県",
   "region": "近畿地方",
   "capital": "奈良",
-  "weather": {},
+  "weather": {
+    "code": 55,
+    "weather": "強い霧雨",
+    "temp_now": 14.2,
+    "temp_max": 20.4,
+    "temp_min": 14.2,
+    "precip_prob_max": 100,
+    "precip_sum": 5.6,
+    "wind_speed": 7.0,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 14.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 8
+      },
+      {
+        "time": "03:00",
+        "temp": 15.1,
+        "weather": "曇り",
+        "precip_prob": 35
+      },
+      {
+        "time": "06:00",
+        "temp": 16.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 76
+      },
+      {
+        "time": "09:00",
+        "temp": 19.5,
+        "weather": "強い霧雨",
+        "precip_prob": 96
+      },
+      {
+        "time": "12:00",
+        "temp": 19.8,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "15:00",
+        "temp": 19.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 94
+      },
+      {
+        "time": "18:00",
+        "temp": 18.0,
+        "weather": "曇り",
+        "precip_prob": 86
+      },
+      {
+        "time": "21:00",
+        "temp": 16.2,
+        "weather": "霧雨",
+        "precip_prob": 96
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月5日（土）【岩手県】 日中・夜間の交通取締情報",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ENVVNeU5Kb0xLbmJ4VVI3akFUeHp2M082d0xuWDdoNWw2OUFkSHNLcjZ1X240QnhIZjh2dFBkbFB1NDRQTUd3dGhtR1FYTzl1TnFoWUxobkV5MEdfbGFqSV90Yzl6RnpXejl6aG10MNIBdEFVX3lxTFBvakZiQzlvNEE4YTh4M3QwdWJLUWhEODkyY3BCdkZ2Ymtuck5MRUxJUDFBMFp0Mnk3aTVXNnVRV3dCaHpjbjZBalppaDgyYkpwRWpfbmhKbE1WUkpRSXg2MEU1V2NPdE9vcnh2YXBnVWVOdUp3?oc=5",
       "date": "Fri, 04 Dec 2026 20:39:12 GMT"
-    },
-    {
-      "title": "12月2日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBxc3hJS0JEUTVPSzZoeEJ4Vm1RbElRQ1kzOWM3bVgxLVFWM2RWNlYzd2pjb2RfX004bGxtZ0dfUnk1dmdocC1NYmY2SnM3NGM4ZmFVYVNQT1FqeXNkNWdsTVU4WXJPT3hJNjk0YzZn?oc=5",
-      "date": "Tue, 01 Dec 2026 20:12:27 GMT"
     },
     {
       "title": "１１月２９日（日）【高知県 交通取締情報】午前・午後 各警察署別一覧",
@@ -29,6 +83,11 @@
       "title": "「県民に安全で安心な新年を」 奈良県警、年末特別警戒で合同出発式 夜には一斉飲酒検問 (産経新聞)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXplSHZ2RW1JMTdsVWpOVGxoVU5SVVFkOEhFTkVCTlNHQzRnQndjaTYyRlltRC1zOTVSaE02djRFcTVNaFFCY2t0SEdwT2I5dlBIdU9pdEl4aVR1SEJpNlhkOHJPQzZvUzExTXVncmcwUGlrVzcza2lPeEU1MXZlY1owOWE2UlVzX2ZGa0tn?oc=5",
       "date": "Wed, 02 Dec 2026 08:23:55 GMT"
+    },
+    {
+      "title": "「県民に安全で安心な新年を」　奈良県警、年末特別警戒で合同出発式　夜には一斉飲酒検問",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGItNnFZNHRTNElqOF9zUUdMTXNJUkFzSGx2ZmFMMy1pdXdIRTlaM3F6a1VoUG9icXJYS1FjdDkwWk9tSGtEbWZrZF96c2w3SjNCdWlhM0c3cUsxZ2pBc1FqQkhOR1IzS25TbjlkelJKTy1zR2hiVWUwSk5xajBmak4tVHdRTEFZWkstVGRvVGc4TjFZWGxCb0dYcFJWNXB5SHZyRdIBqgFBVV95cUxPamRvQ3ByWWlKeC1XbTNtdml3X0VoZnh0S2p1UGMzNVpYQThZRktFdjUxczMxbWFnRlhQZEcybUFDUHdwTEpIMWRSTGdLRktBRjFiZTdlRE5ya1lhYWI2UG1uQ1V2SGJVTGhfRFhVR1otaXZkRWUtR2JYOE9mZGZ4Z01Gcm83eENCd3R3a1BJRUFFZ3V2SzFmaXhhVFJKX29ubTJKWWJFYktodw?oc=5",
+      "date": "Wed, 02 Dec 2026 08:22:00 GMT"
     }
   ],
   "accident_news": [

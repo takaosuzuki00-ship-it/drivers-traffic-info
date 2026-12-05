@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T21:50:05.663147",
+  "generated_at": "2026-12-06T00:04:30.236167",
   "pref": "東京都",
   "region": "関東地方",
   "capital": "新宿",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 9.0,
+    "temp_max": 12.3,
+    "temp_min": 8.5,
+    "precip_prob_max": 57,
+    "precip_sum": 3.4,
+    "wind_speed": 3.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 9.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "03:00",
+        "temp": 8.6,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 8.9,
+        "weather": "曇り",
+        "precip_prob": 31
+      },
+      {
+        "time": "09:00",
+        "temp": 8.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 37
+      },
+      {
+        "time": "12:00",
+        "temp": 10.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 49
+      },
+      {
+        "time": "15:00",
+        "temp": 12.3,
+        "weather": "曇り",
+        "precip_prob": 22
+      },
+      {
+        "time": "18:00",
+        "temp": 12.1,
+        "weather": "曇り",
+        "precip_prob": 8
+      },
+      {
+        "time": "21:00",
+        "temp": 11.5,
+        "weather": "曇り",
+        "precip_prob": 14
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "警視庁、8月の速度違反・重点取り締まり場所一覧",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xc25qcFl4VlRBZnJCQTZ0eWczeERRU0docHdGSFVlT2tURUNoT0pacEdNQnFuT1oyN0Y0X1JIczZoY3hOVnFyeDdzU3d3LVoyUDRHMWpEYm9nX2E4d096ekExd1hpUFp3?oc=5",
+      "date": "Mon, 03 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "神奈川県警の交通取り締まり不正 違反取り消し対象者の97.7%に連絡済み…つながらないのは残り63人に",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xNEJrelpETHBNYVlHSjJZdWR1eDRXUFVrNGpEYXdhTzliVFBpUFJmeEttMkhEc1RGYjhlR18wRERjeUNvUGc1MGYxdzF5Z3AyNkU4?oc=5",
+      "date": "Fri, 29 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "【警視庁】5月10日～16日 都内全域で交通取締り集中強化 信号無視・横断歩行者等妨害 バイクも歩行者も",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQmY1aE1kdE5LUUZxQkZhTXFKdEVCQ2JEXzF1U3VmcDFXVzdfZllRZEZJSTNBdlU3aWdsS2FIZ1VQdkJTT3ctTUpSSThCSVFIZTZiTkRkNXZaQ1phQnhkOGJjTFE2ZXhRMHFHYjNiTkZFWXkteEdfZlUyeG1vLUZMMjhzSUVoWkx4?oc=5",
+      "date": "Sun, 10 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "土石流、時速１８０キロで崩落＝７分で検問所到達、死者７９７人に―中国・ネパール",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCV2Z2T0dWM2NOMGVHYk1pSUd2T2lGS0lxQ3ktWXc1ZDdjZkt3VHdOUVFHRTIyTnd3MHF5dmg4bU94YVY2LXpGXzBRTmE4LWpPMXdZeHAtVDc?oc=5",
+      "date": "Sun, 30 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "東京都江東区で「不正改造車」一斉取締り実施 スポーツカーなど9台に整備命令",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5ySU1QZ3ZPX2Y5WjZNRWJmWVVXZ2JSMnV4UVJQdmJBUDFEWXR2TGxJUGtJZi0tTXN4VEo2T1pDM3N4Zjc3YmRReXVucm9NQXFqdFAzZ19XcFludHBEQlpPYXVqNGFEcWtpdXdha3NSQlA3eDNtaFR3Y1NhQmlaZk1nVU4ySE1z?oc=5",
+      "date": "Tue, 16 Jun 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "【速報】ダンプカーでひき逃げか 1人死亡 東京・江戸川区",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qYXkxSlJIdVI0c3FyU0ZMMTdWWEdiZGtPeW5jTF9LSXdZVHFkUFZDdjhadUJ2SDNXRnhoNDlfQTJ5TVBGSXVUa2NzaHhadlFMTnlPZUF6dTNjSWd0dl9ndm9FMXBORmxrcmxDUUZqbm45Zw?oc=5",
+      "date": "Fri, 04 Dec 2026 01:49:25 GMT"
+    },
+    {
+      "title": "【速報】ダンプカーと自転車事故 自転車の男性死亡 ダンプカーは逃走 東京・江戸川区（2026年12月3日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CWXhMWmZWZWR1MXU5cDNIeGFjbVFIaHlQRTRkVVBvLXgyVlByczY3d3gwUUthNnFKaVdnejVFRHY0aThVZHdQUUYwU21BeTJFbTZHNFctcWUtamNRQi0tYmNaLVdCUWIxYXBsaEkzeXpGTmxHWEpMb05iN1c?oc=5",
+      "date": "Fri, 04 Dec 2026 01:47:00 GMT"
+    },
+    {
+      "title": "【速報】ひき逃げなどの疑いでダンプカー運転の55歳男逮捕 一時逃走も「何かに乗り上げた感じが」と自ら通報 自転車の男性死亡 東京・江戸川区（TBS NEWS DIG Powered by JNN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNkNFNDF4dlJMT1ZoMVBWSkN2Sl9tUVBEekdfYnpCYUJreEVtclJ1ZVZ1T1p0NU1MNGFIWjFWREZPNTJCRTZuTXdlSHVad0lVMF9xdDdkNlRwTEk5M3E1c1N3WWxzcEhodFViZVBFUDR4aXY2djNrbTVLSGQ4elU?oc=5",
+      "date": "Fri, 04 Dec 2026 13:31:18 GMT"
+    },
+    {
+      "title": "東京ドームシティ従業員死亡事故 「容疑者不詳」で書類送検 警視庁 [東京都]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Qk4tY3pDWUl3RFZDd2QyVzhmd0g1Y2lDekVFNzVCWlRhTG5pQ1JySDNxRWt1SURGY3FBRVJYc0lsb2M2cXpEdEwwWThlUDJURmRLVkUyRktGY2RuN20ydlg1Rzdjalk?oc=5",
+      "date": "Sat, 05 Dec 2026 05:30:00 GMT"
+    },
+    {
+      "title": "東京ドームシティの死亡事故「過失なし」 容疑者不詳で書類送検（毎日新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaRUFpZlp1X21PZTdfdW54UE0xY2xCRjJPa0NiNTVwSTNGY2tkQ1d3Rm9rZGRYOFIxTnVwN2llX0JkNzNYRDZ2bGJtWTVjWGxCSzNRdzF1VENNSkpOLXFpLXYyMG15bkRva19feFR6SVZXY2dKTjFkYXhPSk1qMXM?oc=5",
+      "date": "Fri, 04 Dec 2026 09:16:03 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "警視庁 公開交通取締り 月次方針",

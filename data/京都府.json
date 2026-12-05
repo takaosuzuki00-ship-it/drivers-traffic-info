@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-05T21:55:46.053903",
+  "generated_at": "2026-12-06T00:06:28.729313",
   "pref": "京都府",
   "region": "近畿地方",
   "capital": "京都",
-  "weather": {},
+  "weather": {
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 12.1,
+    "temp_max": 19.9,
+    "temp_min": 12.1,
+    "precip_prob_max": 100,
+    "precip_sum": 12.0,
+    "wind_speed": 3.7,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 12.1,
+        "weather": "曇り",
+        "precip_prob": 35
+      },
+      {
+        "time": "03:00",
+        "temp": 13.2,
+        "weather": "曇り",
+        "precip_prob": 82
+      },
+      {
+        "time": "06:00",
+        "temp": 17.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 90
+      },
+      {
+        "time": "09:00",
+        "temp": 19.2,
+        "weather": "雨",
+        "precip_prob": 90
+      },
+      {
+        "time": "12:00",
+        "temp": 19.8,
+        "weather": "曇り",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 19.2,
+        "weather": "曇り",
+        "precip_prob": 84
+      },
+      {
+        "time": "18:00",
+        "temp": 17.3,
+        "weather": "曇り",
+        "precip_prob": 84
+      },
+      {
+        "time": "21:00",
+        "temp": 15.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
@@ -11,9 +70,9 @@
       "date": "Wed, 02 Dec 2026 20:02:00 GMT"
     },
     {
-      "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOTmtuUnRtMjVkd3lzX3RvckVzVVg4Q2NqWFlCMDlyZTNBZVNaUzlRZHVpWV9pQ3U5ZHRZdHBLZDVSQnR4MWdMVFQ1NEJfR3hwbU9MbUNwTnIwbFY2QTRNdG45OURMVmtjYVRmYl9TQdIBdEFVX3lxTE9xVVFCa1J1eVhYWWZLNUNhNXNPSDJjeTBjaHA2ZUJxUXdRd2RWakl6M3ZmQzRhVWxuU0VoQmtneUJPU003S2I4RjdxWFdVeG9zRi1zZ0VDWU5yclNoUGtrTlVHRDFycmJ2bEFyZlU2eTFweUY3?oc=5",
-      "date": "Wed, 02 Dec 2026 20:02:00 GMT"
+      "title": "12月4日（金）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルト",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FRXJVVzgtU2ozWEU1LTVPVjhBLUtFVjlkZmtTZ1hsNTBGZHlOZXEwYjg4LTE5V3ktS3ZIUG1Nd195bEJ0dWpnc212NnEzV3hTU3owTU9mTU5fTHZETll3MGJ2S21md3lYMlVCQ2dma9IBdEFVX3lxTFBIN2xkRnFkdER3SkQxSDlpa0ZiMFl1MC1nM3hYYmViNEVKTlZPaFJkMTVOdW9jYm9oY05hOHY0QmVIeFVfaEsySm9LZmFiQlpGdF85Q3B1aFRvNGE0enNhdkt4Y2tRbkRfdXFLaEF1ZGtSMV9v?oc=5",
+      "date": "Thu, 03 Dec 2026 20:15:08 GMT"
     },
     {
       "title": "12月2日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
@@ -43,14 +102,14 @@
       "date": "Thu, 26 Nov 2026 11:00:01 GMT"
     },
     {
-      "title": "交差点で歩行者の男性が中型トラックにはねられ死亡　運転手の男を現行犯逮捕、京都・伏見",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOThvWDdHQUJJbmdid1R0U2l2NmRfbUE3cjBvYkZkS3RTUE1RcmRGanRacUNSRURFNUhCZjhmRW00NzJGWThNLWFsZUZnQkw3Szk0LXZaTHE1NTlkeHEzdmdWYmxrcjhpVjlaNy1Ebm1xUGtJeGhBUDA0TUVOdVJaVUo5THZVc3FpbEduc0tWWkVGeXFIMk5vbDQ1bHk2eVZvNW5zYdIBqgFBVV95cUxOTno3eURCZjY3SDdIV2FUVE9hNGxUcExSSVVJdUFlYms4aWtUWTJHYk0zT3VCWXVpNVJpYlU0cTl1ZlVmaEMtdTdPUzEwQmwycUIwOUxCSnV0anRWZFByMmZoNzFJclBINkxxQWZDU1pZc3BjODR2QUdnWmc2b29QczFxdHZRV2VoUS1VV3VUYS1aSXRrVERTNVJXN3JWZmZQUTU1R25mRzd5UQ?oc=5",
-      "date": "Fri, 04 Dec 2026 07:24:00 GMT"
+      "title": "「なんぼ払うねん」飲酒運転させ故意に事故、現金脅し取った疑いで男女3人逮捕（京都新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZRGNiZnFXWEFtNm9KS0VVeGJHOXpoajR3Z00wc1pnMmRfdHRxMWdVOXNERmlvanVJNUNJbWFvSTBtNmUxbkg4eEFlOC1NOXA4dDZEOVNpa1Jlb3dJWmt5NmFWSi0wdXZtdGZVTFllRWNhQzBMYXlJWXlUclhSbnc?oc=5",
+      "date": "Wed, 25 Nov 2026 03:27:16 GMT"
     },
     {
-      "title": "京都府の自転車絡む死亡事故「全国と逆」で減らない理由は 「違反犯さない意識がまだまだ低い」",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRUktUZjRXUi1vaWZtZEk1NWIzbXhyWG9mdkdDVzNHRjIzbHJwcDl3c2JtZHhwb2RUMEo2R3JCTG03VFFtOGhqRjQyLWIzVUtzc1pzMVd2ZXg?oc=5",
-      "date": "Fri, 04 Dec 2026 20:00:00 GMT"
+      "title": "京都市中京区に「追突多発」交差点 事故が相次ぐ背景 京都市で浮かび上がった五つの「要注意交差点」",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5HOURta0lvWnBpMzNFa0oxMUM2b0MtVTlVcU9SNXctRklvMU9maExEb2VPQTlOeVJfX2xmQkUxVkV5Y2QtRWUtXzA3V2VaX3R3b013TmtTaGs?oc=5",
+      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "死亡事故をノックアウト 佐賀市で交通安全啓発活動 ボクシング王者・京原さんら呼びかけ",

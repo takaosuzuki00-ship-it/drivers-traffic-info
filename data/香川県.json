@@ -1,69 +1,74 @@
 {
-  "generated_at": "2026-12-05T21:56:53.572215",
+  "generated_at": "2026-12-06T00:07:32.238266",
   "pref": "香川県",
   "region": "四国地方",
   "capital": "高松",
   "weather": {
-    "code": 2,
-    "weather": "晴れ時々曇",
+    "code": 63,
+    "weather": "雨",
     "temp_now": 15.1,
-    "temp_max": 16.5,
-    "temp_min": 9.4,
-    "precip_prob_max": 27,
-    "precip_sum": 0,
-    "wind_speed": 5.4,
+    "temp_max": 21.1,
+    "temp_min": 15.1,
+    "precip_prob_max": 100,
+    "precip_sum": 19.6,
+    "wind_speed": 7.4,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 10.7,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 15.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       },
       {
         "time": "03:00",
-        "temp": 11.3,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "06:00",
-        "temp": 9.5,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "09:00",
-        "temp": 12.6,
-        "weather": "晴れ",
-        "precip_prob": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 14.9,
-        "weather": "晴れ",
-        "precip_prob": 0
-      },
-      {
-        "time": "15:00",
-        "temp": 16.1,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "18:00",
-        "temp": 15.1,
+        "temp": 16.6,
         "weather": "晴れ",
         "precip_prob": 8
       },
       {
+        "time": "06:00",
+        "temp": 17.8,
+        "weather": "弱い雨",
+        "precip_prob": 75
+      },
+      {
+        "time": "09:00",
+        "temp": 19.7,
+        "weather": "霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "12:00",
+        "temp": 20.8,
+        "weather": "曇り",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 21.0,
+        "weather": "晴れ",
+        "precip_prob": 98
+      },
+      {
+        "time": "18:00",
+        "temp": 19.2,
+        "weather": "強い霧雨",
+        "precip_prob": 98
+      },
+      {
         "time": "21:00",
-        "temp": 15.0,
-        "weather": "晴れ時々曇",
-        "precip_prob": 10
+        "temp": 17.6,
+        "weather": "曇り",
+        "precip_prob": 98
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "水島港でプレジャーボートが燃料切れで航行不能に 監視取締艇が救助 水島海上保安部【岡山】",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kNUVJUjNpN1hnMlktSFU3YmZRdnhlRW90S09aTHBlRXFIRTNxelhaTmZ5V2h5V2NlaS02TkxYVUxINi1tWVpWRlpEZzk4aTEtZG1tSTllRHM4bDMzME1EUEh2MTkzMFlvQmNlenFn?oc=5",
+      "date": "Fri, 04 Dec 2026 05:24:17 GMT"
+    },
     {
       "title": "都道府県警格付けバトル!! 香川県警の「移動オービスによる公開取り締まり情報」が、なぜか太っ腹な件！【交通取締情報】",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aN0l0Y3hyTnNnTFd0Q0dmM0VnbnVZQlA5LUFUSUtTajNzcHE2RG5yVnlQTk9QSkpuWk5KcGNPTGJPMFJKSjhUck5QOUtuUQ?oc=5",
@@ -83,11 +88,6 @@
       "title": "電動キックボードなどが分類される特定小型原動機付自転車で交通違反 香川県で初めて【香川】",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUTHcwNDZ3NnFnZW9kcjZSX21jcTJyOWNkazdPRUpwZmZmNFpzMGY5UWhoeFl1YTRsMW1Nc2l2UUNxY0VZSURBOUVmYVA5djREaWhqc2JrNGx3MjN3NF9oLUFPbzEtdw?oc=5",
       "date": "Tue, 30 Jan 2024 08:00:00 GMT"
-    },
-    {
-      "title": "死亡事故相次ぐ…さぬき市で事故抑止の特別取り締まり 速度違反や信号無視など 香川 (2024年7月17日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA2T2pjMVFKbWo5b094MUNua20zMkwtd0dRUDJ3bndGandESndyNXRvbzJMWVNGakN3OTVPZm9jNGszTzF1Qlp4aWg4WXJNZVU0MDBtVk1OM0hidzhTN3c?oc=5",
-      "date": "Wed, 17 Jul 2024 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -102,14 +102,14 @@
       "date": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "ＪＲ高徳線の線路上で特急列車と衝突した男性１人が死亡 列車の乗客・乗員計３９人は無事【香川・高松市】（OHK岡山放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mX2lVY0p1UVUzYll2cmpPSWphd0loYWtFbE9VZmNlTEw1ZW03bnc1WlUxSlh2MTBYQXVGRDQtOXU0WlpsUmttaW1nVkM2bE5sVzMyd1RTUGNnTG1wd2hhNm1BbG5VeVZEMXNlQzhROGNBOXlJSUxZNS1aQXU2c1k?oc=5",
+      "date": "Thu, 03 Dec 2026 09:55:01 GMT"
+    },
+    {
       "title": "事故多発 香川県の危険な交差点ワースト５ ３か所は高松市内（2026年11月29日掲載）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5HUkhNV1R5MXhoaEpsR0NULXFyU3hIRlFic0NXLURtSENTdkt2NjVxYWVFR2M2QkZjb210YzlLdHpHblBTNkxuUktIMjRYOFV1dVJ6VmN6MnZONDQyaE15TmxWS2pIWFNBZDZ0UzFDbEhiSk5waDZmbjBWUkFDaHM?oc=5",
       "date": "Mon, 30 Nov 2026 07:50:00 GMT"
-    },
-    {
-      "title": "事故多発 香川県の危険な交差点ワースト５ ３か所は高松市内",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUYlZrSjZ3bFBFQklIWFJnRG9TRXlJMVJHeUQ5NDZZRmdxdWhYXzJlWVcxNXY3VnFvc0NvZEpwdnExTlAySGNoTUhkYw?oc=5",
-      "date": "Mon, 30 Nov 2026 09:05:59 GMT"
     },
     {
       "title": "香川県内で死亡事故が増加 新聞配達中など「二輪車」の事故に注意 香川県警（KSB瀬戸内海放送）",

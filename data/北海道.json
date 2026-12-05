@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T21:14:05.198414",
+  "generated_at": "2026-12-06T00:02:07.464020",
   "pref": "北海道",
   "region": "北海道地方",
   "capital": "札幌",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 45,
+    "weather": "霧",
+    "temp_now": -4.3,
+    "temp_max": -0.1,
+    "temp_min": -9.2,
+    "precip_prob_max": 6,
+    "precip_sum": 0,
+    "wind_speed": 1.0,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -4.3,
+        "weather": "霧",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": -7.8,
+        "weather": "霧",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": -9.0,
+        "weather": "霧",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": -6.8,
+        "weather": "霧",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": -3.4,
+        "weather": "霧",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": -2.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": -0.2,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": -0.9,
+        "weather": "曇り",
+        "precip_prob": 6
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "社説：交通取り締まり 摘発ありきで目的見失ったか",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HbmEtdnNmZEFaNUxMX0lDZ2VWOF9pZ29ZSzBFWTlwczVTdHdxV3ZzRkdUNW9CY2RSM0dxOUEtdHhxYklYV1l6NVNpVXVEdUR5REFuQUY3ZFAtVUp1Z21vLTBSMDZVYU0?oc=5",
+      "date": "Sat, 21 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "title": "北海道警察 高速道路 速度取締指針",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ua1pkTGgzQVluVlpNX2ZRWG83RHlueXo3VVdxQ280alhXSW5MX0NtcEY5dFRWeHZISkI4LTFCcVJabEMxci1ZeTN3S0p1dWxjX0x3XzhSRTNLMl9WU0s0cVc0QlJDZmM4?oc=5",
+      "date": "Thu, 28 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "速度違反を捏造、有罪判決 元道警警部補に札幌地裁",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53d3ZUWG1sWldYZHBGQi1Xd0RRcjdUN1BWMWFaUkRnYXZiQVFGOTI1WHNLTE8wUUZCUHpYeTAzZ0lwdUpsMFhRam5JSjdnSmhVM01NdXp0eTkxR1RveHR4YTZmSkMtUW1pbVdBMTU2Sy1pc01sVUE?oc=5",
+      "date": "Wed, 13 Jan 2021 08:00:00 GMT"
+    },
+    {
+      "title": "でっち上げははなぜ繰り返される？ スピード違反捏造の道警・警部補逮捕に「本当に遺憾」、小此木国家公安委員長",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE12dmdkNlE2SGozNUVlXzdLLUFZb2wwTnZDbzZXUmo3WnljWWFuY0JYeE5RTUMtUmYzRkZnUTZmb1FkakZaZ21XSEVua1YyT21BQ3c?oc=5",
+      "date": "Tue, 20 Oct 2020 07:00:00 GMT"
+    },
+    {
+      "title": "雲南省の天保検問所まで繋がる天麻高速道路が正式に開通",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QcURxVjNKV2tDTWNzWFEzeEtMSmdsYUxYaEZwRnZ5OTFVeXBVMTRYbWxWcTU3Sk52eWdPbVh6QlFDMHoydkpzSDZoeWViTGdHUklTX3BmYWZCS0RzbUdYRHRNeU1ZUHdz?oc=5",
+      "date": "Thu, 26 Nov 2026 02:42:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "複数人で協力し\"わざと\"交通事故…保険金約6500万円をだまし取った疑い＿水産関係会社の役員の男2人を逮捕＿カニやウニ積んだ大型貨物車が単独事故「積み荷に損害が出た」警察が解明進める〈北海道 紋別市〉（北海道ニュースUHB）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XZHlLdmEwQ21kVUhod3FiMjlGTVJlNzJ1LURFQjhqMkF1ak5xalVuaVQxQjRUTDR0REhRdVRKSmxQSmxCU1gteXpKWFM3anZzbEJXREpxZ1NkNVJUdnBNdlhQLWxuemNwUzJhTnBhSnh6NGFNQlVXaU1Wa2htLUU?oc=5",
+      "date": "Tue, 01 Dec 2026 05:00:02 GMT"
+    },
+    {
+      "title": "北海道が交通死亡事故多発警報 3日間で5人死亡受け 22日まで",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DN1R2MF9lenA2WFZTUTdxYU1JVGF0LThoVk0xdG1UZ0tJS09ONmt4RUJqZnVTaTZhY3pxbnI3cnZDYWxfRjFnRjU1MlZaTmhPdTg2X0phcjRrUQ?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "北海道内の交通事故死者が今年100人に 凍結路面の交差点で乗用車とダンプカーが衝突 北海道鷹栖町",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yMHByOUt5UGtiZkFRY1g0aDZXaWlNeWljbEl0eDZRekJ1dHhBYjNScXQwUnpsREdZQmFua1A3T19jM2l5WHdZUE4zbkdYc05KU0pnMFZvbw?oc=5",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "【速報】道央道で車６台が絡む事故 けが人の情報なし 現場付近は通行止めに 北海道 ｜ ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUVGclFjeFNqalpoN0RRZXJXS215Vk1uWkJJbVFGRWxMdXROM0lXSXVDanlvZ212M0dYY0NnSHBTc254WDM2b3NNTlBmaXFjR1BVWmtPU19qOWtBSlRDVklXQUxIX0ttNnlnUGdjNmZvNW0xZnlxTEpIdHUwOTFRdTRR?oc=5",
+      "date": "Fri, 27 Nov 2026 08:58:49 GMT"
+    },
+    {
+      "title": "北海道、交通死亡事故多発警報を発表 22日まで 3日間で5人死亡受け",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aM2VNOVQ4cXZvTnc2MmF6M3lIRzhjdmNYYzBsZUZGMFNEVko2S0RBeUlrQmgzYTdUeFp2bWR5OEZKQ2FNZHdLMWhhdw?oc=5",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "北海道警察 公式サイトを検索",

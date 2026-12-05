@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T21:29:05.372070",
+  "generated_at": "2026-12-06T00:03:16.767699",
   "pref": "山形県",
   "region": "東北地方",
   "capital": "山形",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 6.4,
+    "temp_max": 10.2,
+    "temp_min": 6.4,
+    "precip_prob_max": 100,
+    "precip_sum": 10.5,
+    "wind_speed": 1.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 6.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 65
+      },
+      {
+        "time": "03:00",
+        "temp": 6.5,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 7.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 7.6,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 9.0,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "15:00",
+        "temp": 10.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 22
+      },
+      {
+        "time": "18:00",
+        "temp": 9.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 8.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "11月27日（金）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzaUhBdF9mYzlVMm5NYnpFQ1lyYS1pSjR0LVJHUVBHRFd6NnczMjNNSlpod0h5OXhxZWItT3RURTExSHR5dUcySlFScndWVWYwOC1XLTBJRQ?oc=5",
+      "date": "Thu, 26 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "title": "覚醒剤を有償で譲渡、自身も使用 　福島県の男(36)を覚せい剤取締法違反で2度逮捕（山形）",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1TdFBLTmZXX19fLW5sUF94cWdtVWFsNHRESTl4ZFRBa3ROYmEzWWdCbHhaSlhkSFlLSTl3am43MVNZclVDR2hMenFVVXhaZ2wwbEUyMjktWjQwRm45N090dFp6Zy1CMDJUVHR2VjRFZ9IBdEFVX3lxTFBNSmUybS1HQmw3ekdLWlFxMDcxa1ZRWEZUT0Z3TEFMemVwWDFGYWhVcjEyUmJhNThDNzRSUnU3dTBXdlhYYlJlRmRDaDdmcW0wVHpiY19CaDlfNVdoYThHSmVDc01jSEpwZ1VCZ0RzNWpXeEMy?oc=5",
+      "date": "Thu, 03 Dec 2026 11:37:00 GMT"
+    },
+    {
+      "title": "11月27日（金）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送 (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yampfS1JHOU1PdUlUa0Rkb0FFMDkxSENweW5CRjdrSkhGeGo2dXNETkt1V2RpbHl1MDE0d0txTkVGYjlQLWhfV091ald3X2FDOXRaay1va3RpdFRqY285d3RRSFVYVjQ?oc=5",
+      "date": "Thu, 26 Nov 2026 20:00:00 GMT"
+    },
+    {
+      "title": "【山形】6歳男児が行方不明で家族がコメント 警察はきょうも検問・聞き込みを実施 川や海での捜索もこれまで有力な手掛かりなし（酒田市） | 山形のニュース│TUYテレビユー山形 (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CcFNWQnZIaElvWjhBSnZIY2JXWHNOX3h2djAzalpnMDR3OEJ6NlM2U1RsZUJja2F5SGtaY0hWem1VRGNNa3B5UmRSdmZDSFA1aV9adUtqWk5GNDNlRU5jTUVTUWxwWnc?oc=5",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "行方不明の6歳男児はいまだ見つからず 公園付近の検問や川での捜索続く（山形・酒田市）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92NkVWQnBJY2RxN3NHTVdiVk1pWE5JQTBlTmNvTlp4OXdNMEs2LUxzV0ZKREVGdWN6SkQ3ZGhDYzVWd1JrSUhtbWZUbl9neHI3bDZIRkpDS2pEN1MybElGRDBZYlRQd3c?oc=5",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "山形県庁前で高速バスと乗用車が衝突 通勤ラッシュの時間帯の事故（山形）（テレビユー山形）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rUk96T0lpQlFTWXFfbjk5YnhJMGtVS09yXzE0dG1McWdhWmNzd2oyLTRWYmhZUTZrUFV6ajNIdU9SZVZKM3R5ZWFFYkd5SGpZUFBDdlpnWGlvMFJwaFpDVWJ0eFg5R1ZVc1ZodmlfSDMybERVQzlVbjRnYkJPVEk?oc=5",
+      "date": "Thu, 03 Dec 2026 00:19:12 GMT"
+    },
+    {
+      "title": "ハイジアフルーツラインで3件ほど交通事故 スリップが原因か（山形・南陽市）",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vUkNRbkVDYVJmRDZSbXRtdm9LemZISjRLVDZyZGo4c2d3VkdTVHpDekVNam1yVk5CTmVxVUpEWDljLXZua0lESl90a2JhUklROUcyVGZSUjFiQQ?oc=5",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "「カーサービス山形」カイゼン委員会が7才児の交通事故減少に向け、酒田市・若草幼稚園の年長へ横断旗・縄跳びを寄贈",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1SX1ptTUw2SFd2c01JVUU0bmk2V1g1ZGJGQS1JLVdoaC1aV2ZSdG81dTc4aVRZVDJldmdIXzB5aVpON19sTWlsWklObHdmX1lSR2k0?oc=5",
+      "date": "Tue, 01 Dec 2026 00:03:35 GMT"
+    },
+    {
+      "title": "路面凍結によるスリップか...奥の細道紅花ロードで車2台正面衝突・けが人なし 山形市上東山｜ニュース",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9HWkkzdTNEeWxqRk5XVTY3MVFiU3Z1OGRibnBfTVE3OU1mNDl6MUtBMmppSWtFNnVrUG5OZlpnMHdYUkx5OGczWjBWZXZrZ1pMVm1tSHhMaUhGLVVtZVdXcmV5ZnU4eHpJLU9oZ2lBQUgxTnc?oc=5",
+      "date": "Mon, 30 Nov 2026 02:51:00 GMT"
+    },
+    {
+      "title": "県道でワゴン車にはねられた男性(77)が死亡 死因は多発外傷（山形・鶴岡市）",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94bldvOUQ5YmJpbFdlQkJ5LVhCRlpRQ0NidGRibGFMeHNsWUZFMjRTemxlanozS04wMWFlX1RsbFJrM3VSOXkzRnh6T0ZHV3NDcU5ibHRNMkpFdw?oc=5",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "山形県警察 公式サイトを検索",

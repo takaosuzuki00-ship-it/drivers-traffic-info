@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-05T21:56:14.106330",
+  "generated_at": "2026-12-06T00:06:53.745241",
   "pref": "和歌山県",
   "region": "近畿地方",
   "capital": "和歌山",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 18.5,
+    "temp_max": 21.5,
+    "temp_min": 17.1,
+    "precip_prob_max": 100,
+    "precip_sum": 4.8,
+    "wind_speed": 12.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 18.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 20
+      },
+      {
+        "time": "03:00",
+        "temp": 20.4,
+        "weather": "晴れ",
+        "precip_prob": 22
+      },
+      {
+        "time": "06:00",
+        "temp": 20.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 82
+      },
+      {
+        "time": "09:00",
+        "temp": 20.7,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 21.5,
+        "weather": "曇り",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 20.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 98
+      },
+      {
+        "time": "18:00",
+        "temp": 19.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 96
+      },
+      {
+        "time": "21:00",
+        "temp": 18.2,
+        "weather": "強い霧雨",
+        "precip_prob": 96
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月5日（土）【岩手県】 日中・夜間の交通取締情報",
@@ -19,6 +78,11 @@
       "title": "向精神薬など転売目的で所持か 男ら逮捕 ひとりで1年に4万錠受け取ったか 男らの自宅からは約7800錠押収 麻薬取締部",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zWWwtTFdCenlqZXRqVWU5ZjVaRE5WWmhFaW9seHkxSlFsZjdBSnVMNE0zTE5qaDU5RXhId2FaOG5RUTBtSGRqQTg3TTVlNjB2blBTZw?oc=5",
       "date": "Fri, 04 Dec 2026 23:25:00 GMT"
+    },
+    {
+      "title": "阪神高速で飲酒検問 府内の高速道路で関連事故が今年21件 去年1年間を9件上回る 飲酒の機会が増える年末に向け取り締まり強化へ 大阪府警",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hSlFyRTNNZGhoeXBkWkYySmdUOXJHYmtvUWUtNU1oTGVRY0lrVE1TeTgyV2xIUS1RaHNBQ0F1Y3JtQUtJdV9OaHZTOGVkTkI5eGRxM1JRMHhnRjRwajJMekdfSl9rYnNZRkM0Vmd3?oc=5",
+      "date": "Sat, 05 Dec 2026 03:12:24 GMT"
     },
     {
       "title": "正体判明！最新のレーザー式速度測定機LSM-200はオービスではなくネズミ捕り用だった!!",
@@ -48,9 +112,9 @@
       "date": "Thu, 19 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "意識障害がある状態で加速し死亡事故、地裁「てんかん発作によるもの」懲役５年判決…カルテに「医師が運転禁止」弁護側の無罪主張退ける",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nZGV2cURMUEhFUDFKTUh3dm56ckxCQnlPNlh4NHp1eXlHSnF4TzdqNlhzQktkRVIzTUE3a1BSeDBnTEplbGtURnpoUlFiY1BtUTlDRlVPTThCZFVOcjRxb3FhZWNqUmdTYkR0Yi1lSnc2QQ?oc=5",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT"
+      "title": "軽乗用車衝突 ミニバイク男性死亡",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45R3Z3blVCb2tYTkNLaFZheUdVOTA3RVBZLWF3VkZNMEhpZENTei1mNm5EVFFheVdENm5vNlN3ZTlqSFBvMkxrTnBGNG5DUGhURTRlY3NCUFpLMW5Bb25XVG9lVkE?oc=5",
+      "date": "Sat, 05 Dec 2026 09:37:46 GMT"
     }
   ],
   "official_links": [

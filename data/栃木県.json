@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-05T21:38:05.487416",
+  "generated_at": "2026-12-06T00:03:48.889458",
   "pref": "栃木県",
   "region": "関東地方",
   "capital": "宇都宮",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 9.2,
+    "temp_max": 13.6,
+    "temp_min": 9.1,
+    "precip_prob_max": 100,
+    "precip_sum": 3.8,
+    "wind_speed": 4.9,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 9.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 24
+      },
+      {
+        "time": "03:00",
+        "temp": 9.1,
+        "weather": "曇り",
+        "precip_prob": 20
+      },
+      {
+        "time": "06:00",
+        "temp": 9.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 76
+      },
+      {
+        "time": "09:00",
+        "temp": 10.1,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 11.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 63
+      },
+      {
+        "time": "15:00",
+        "temp": 13.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 6
+      },
+      {
+        "time": "18:00",
+        "temp": 11.5,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 10.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 10
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "栃木県警が交通違反切符等作成の専用アプリを開発",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SemU0QW5yTlZHT091el9XNkFOM21xckF5ajhVc1B4OFRQdGMxbmJXNWIyY2tIVFVOd0xkTUIwd0dSaTU2VFBLb2UzcHJuaC15RnFRWjM0MHFqVVE?oc=5",
+      "date": "Mon, 01 Jun 2020 07:00:00 GMT"
+    },
+    {
+      "title": "都道府県警察／10月の公開交通取締り情報更新、重点場所などを取締り",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42U2tVUk9xZFpsSk4xNzdKT1pjbHhNWnZ6di1jYk05MW8zTmZnSVVkQmhSTENWU1BLbEtDa1VuODdsMk11UE16NTN0ZnRSb2t6QksyRw?oc=5",
+      "date": "Thu, 09 Oct 2025 07:00:00 GMT"
+    },
+    {
+      "title": "県内14カ所で一斉検問 4時間で飲酒運転4人を摘発 運転代行員も逮捕",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9uNXZickpXNndjM0dGV1Q0dFhsNW1wY1paVzNzVFlWZE9pZHBscFFrbC1yM0hDMGxEZThUa1BBT1IwZmdaWTlEZ3JjSQ?oc=5",
+      "date": "Thu, 03 Dec 2026 04:55:00 GMT"
+    },
+    {
+      "title": "栃木・日光の走り屋スポット「いろは坂」で“無料車検”こと「不正改造車取締り」実施 5台を検挙",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORFE4ellHR1M0WGtPTFZvNTlZazFYZUMxdE1kUzU4dzBMNTRibi1VUjBuUVJiYTA4OEtCckVPLTZWX0J4ZUVLcWtNZzBPZ2NPZVlJQ1UxUEhwLWN2QTEwV19rMm5aTG1yM3A0bEhDNVg2dFNLUERHSEdReTYxLTF4TUFsWXNpTmdQ?oc=5",
+      "date": "Wed, 26 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "国土交通省が“無料車検”を実施!? 日光の走り屋スポット「いろは坂」に集結の「爆音・シャコタン・ハミタイ国産スポーツカー」5台をその場で検挙！ 「不正改造車取締り」実施",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42cnU5c1I3Ul93dXVHUENqWVJyS3hGcFRLYXE4djJtTW96dWZzNkZGTEdvTkM4R1Y3T1BhajVzMlJFSFhkRjlQSmY4Y3Z6MVcyckotdEQzdHJPcEpOVE54MDBLOVllUdIBa0FVX3lxTE5IaVRwb1lxb3lET0JxanhTUHFxVDBUUUt4S3FnSDBxYUVPTlN3US1VeDZHcDVlb3FFTlNPZ0VBOG5NZlp6RlRXRjdDMzg5b1lQeWM5alR6LUJpcGRrbm9JVVFPS0Jjd25yOG8w?oc=5",
+      "date": "Wed, 26 Aug 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "栃木で乗用車が全焼、交差点の事故後 女性2人負傷か",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hQUxOb0szbVF0Y3VDSEdCNEtUZHpzdUJWanVGREJFc1JvNmZkV1I4RUliZHhxZEhwcWNfYlpkRG5OQzlsTmpKMmZwSHFaR3ZGekpJMG1vMjV1YjA?oc=5",
+      "date": "Fri, 04 Dec 2026 03:13:00 GMT"
+    },
+    {
+      "title": "除草作業・交通誘導中の男性2人、トラックにはねられ死亡 栃木（朝日新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iMzZYcklJdmJsek5raWRtNUE2azVtTE92a1RHdi1WTmJ6dGNhT3hoRzhPOUcxZTd3b3dlaE9xa2FUUGVHTEtuZmhmNmlhSjB6YXFiazJfcWVpZXVINm41eGtham9rY1UzekFjcVhORFNINERDOEVzZzdzVzAwUU0?oc=5",
+      "date": "Thu, 03 Dec 2026 00:20:00 GMT"
+    },
+    {
+      "title": "中央分離帯の除草中に男性2人がトラックにはねられる うち1人が意識不明の重体 栃木・芳賀町",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Mc3hqUmVTSlQ2RWRaT2R3SlJ3X0hqaDFqczZVNmN2bFVLY05XcnRyQkxXU0JzeG5GN09YQXE3OXQwaFFlZVllYzNTRUVRT0d1OFU3ejVkbw?oc=5",
+      "date": "Wed, 02 Dec 2026 07:28:13 GMT"
+    },
+    {
+      "title": "除草作業と交通誘導中にトラックにはねられ意識不明の男性２人、いずれも重症頭部外傷で死亡",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CbmRVTFJFdUhyczFFVW1BX3BMT0tMX2Nrb1BiU0hJMjJ6R2FhaWRKYlJfSlhxMXJKeDgzekNtUDhhWm5ibDlqdzhCSlVGWS05czVTNlhXZUdObm92YTBYZHo5dWgzNUF4SFdaMTQyMDdxZw?oc=5",
+      "date": "Thu, 03 Dec 2026 04:01:00 GMT"
+    },
+    {
+      "title": "栃木 芳賀町 除草作業中にはねられた事故 男性2人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5hWlpCNkUyZkFuNzB5QUhlRmZLT2ZNRWM3NUhoZDEwc1IxYWxpV1RockkxS1l0WjVlODVLYnQ4WU82U0N2V0JnSVVGWGpVLXYyZHktZzZvRGk0X3VycmtN?oc=5",
+      "date": "Wed, 02 Dec 2026 08:41:52 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "栃木県警察 公式サイトを検索",

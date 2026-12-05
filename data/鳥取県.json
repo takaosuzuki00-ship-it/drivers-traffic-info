@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-05T21:56:18.801952",
+  "generated_at": "2026-12-06T00:06:59.194221",
   "pref": "鳥取県",
   "region": "中国地方",
   "capital": "鳥取",
-  "weather": {},
+  "weather": {
+    "code": 65,
+    "weather": "強い雨",
+    "temp_now": 17.2,
+    "temp_max": 18.6,
+    "temp_min": 15.1,
+    "precip_prob_max": 100,
+    "precip_sum": 18.9,
+    "wind_speed": 23.7,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 17.2,
+        "weather": "曇り",
+        "precip_prob": 57
+      },
+      {
+        "time": "03:00",
+        "temp": 16.7,
+        "weather": "強い霧雨",
+        "precip_prob": 82
+      },
+      {
+        "time": "06:00",
+        "temp": 17.6,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 17.8,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 18.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 92
+      },
+      {
+        "time": "15:00",
+        "temp": 17.3,
+        "weather": "曇り",
+        "precip_prob": 76
+      },
+      {
+        "time": "18:00",
+        "temp": 16.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 86
+      },
+      {
+        "time": "21:00",
+        "temp": 15.6,
+        "weather": "霧雨",
+        "precip_prob": 90
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "可搬式オービス取締り予定（米子市） 9月10日の予定を14日に変更 鳥取県警（2026年9月9日掲載）",
@@ -16,14 +75,14 @@
       "date": "Fri, 16 Oct 2026 07:00:00 GMT"
     },
     {
+      "title": "夏の交通安全県民運動期間中 交通事故は前年より3件多く16件 速度超過の取締は前年より25件増えて282件 鳥取県警",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUzNVQktSdGNLbWh4SFJLSVhhNjd5czlueUFsbkwwSG5ocjZGSDhFQWdJeHd2MDA5S0tRSzFJRDF5c2RydTNaLXQzZ2VfRmpTbWNpeVBrWTE5SzlmZm9fMFdwV3dHdVlIV0RBNFNTUUpoaWpDdURGQUdxZVZNM1dSYUQ4S3ZCdGs?oc=5",
+      "date": "Thu, 23 Jul 2026 07:00:00 GMT"
+    },
+    {
       "title": "可搬式オービス取締り予定 9月9日（午前）鳥取市 10日（午前）米子市 鳥取県警（2026年9月8日掲載）",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcWVRWFJzbjNKU0Y5YXZaSk9oU19mQzhsTmZ5RWpzUm9XRnE5NHRhN245Z3dlZEdzWlR6R1pYZnJoNE1zU2JhV3lhSGxqdEpFWmNhclhtUXZ5Q1Z4SWVuVnZES0FPbTRxc2llNF9ueHVrZDBkdlpzelIyNGtOeUhFRE1HS2dlS0U?oc=5",
       "date": "Tue, 08 Sep 2026 10:24:46 GMT"
-    },
-    {
-      "title": "可搬式オービス取締り予定 9月24日（午前）鳥取市 25日（午前）境港市 鳥取県警（2026年9月19日掲載）",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNFJaZVJkN0lBa19scjZRM0lSU0VpNjF4MDNOZHViYVdXaVJidlhqZmlaNnNuMUlYckNqR2NPZE5HM1hLUkhSWjlyNlRYTGdXQWtPMExXajlEQ2l6TERNN2dZZC1maWRDQVN6WllWNlUxaEg1ME1KSHQ1U1RIa3V1bms4NTh4Tmc?oc=5",
-      "date": "Sun, 20 Sep 2026 02:22:57 GMT"
     },
     {
       "title": "鳥取県倉吉署が可搬式速度違反自動取締装置で子供の見守り活動",
@@ -38,7 +97,7 @@
       "date": "Tue, 01 Dec 2026 09:47:01 GMT"
     },
     {
-      "title": "ご当地パン「マイフライ」で交通安全 事故が増える年末に向け鳥取県警がキャンペーン 鳥取県鳥取市",
+      "title": "ご当地パン「マイフライ」で交通安全 事故が増える年末に向け鳥取県警がキャンペーン 鳥取県鳥取市（2026年12月1日掲載）",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZnA5N05HZ0diRHFKRzVkZ3hyN2VnS054UlRUR0I3QVllQVNQWXZrRHpLUHF0UDRQZTVEMVJhUDVMSUJUZTVZdkVVT3NoU2xJamFMcG9qQlJYWHZkNFJueFFrRVI3dmlJSGx4clZmN2RZb3VGUFZvN3ZDVDcyRlVYbnF3TVdKT2s?oc=5",
       "date": "Tue, 01 Dec 2026 10:37:00 GMT"
     },

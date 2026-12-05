@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-05T21:55:30.361498",
+  "generated_at": "2026-12-06T00:06:09.564753",
   "pref": "愛知県",
   "region": "中部地方",
   "capital": "名古屋",
-  "weather": {},
+  "weather": {
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 11.1,
+    "temp_max": 15.3,
+    "temp_min": 10.5,
+    "precip_prob_max": 100,
+    "precip_sum": 14.0,
+    "wind_speed": 3.5,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 11.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 10
+      },
+      {
+        "time": "03:00",
+        "temp": 10.6,
+        "weather": "曇り",
+        "precip_prob": 96
+      },
+      {
+        "time": "06:00",
+        "temp": 10.8,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "09:00",
+        "temp": 12.3,
+        "weather": "弱い雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "12:00",
+        "temp": 14.2,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 15.3,
+        "weather": "晴れ",
+        "precip_prob": 92
+      },
+      {
+        "time": "18:00",
+        "temp": 14.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 65
+      },
+      {
+        "time": "21:00",
+        "temp": 14.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 67
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "自転車「青切符」開始1カ月が経過 名古屋で集中取り締まり 違反が絡む事故は全体の約8割",
@@ -14,11 +73,6 @@
       "title": "「暴走行為は許しません！！」 愛知県警の“大検問予告”に「やれやれ！」「他県も」 (オトナンサー)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTGFIYTc0eXV1LXlITGhRRDJTcnEwSlZoODJ0UTlCWTBKc0E3ZS1MUG12VEtDSG5lRE1iMG5QOGIzRnp1N3NIX3R2bGNNUkkzaWVvUXllXzFvdm1ydWttRzlVbjV1dWdZaTg5WDUtSEc3RTQ1cEFpbUlJLUpHMmdad0stS2JNRkNYTVhwOU9n?oc=5",
       "date": "Wed, 02 Dec 2026 13:02:49 GMT"
-    },
-    {
-      "title": "「暴走行為は許しません！！」　愛知県警の“大検問予告”に「やれやれ！」「他県も」",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkanVsYlRJTFlkaTA5d1RKYzhZOF9FUEtETWlBU1BiTE12WXFfZ1duaDE3NndoVkdHdVlLZnlDeEJwYlEySkVxZERoZFZ3Q3hiTm95UnJrTnZ6LXhLS0o3aVVjYmdSZm1hQmfSAWpBVV95cUxQZGp1bGJUSUxZZGkwOXdUSmM4WThfRVBLRE1pQVNQYkxNdllxX2dXbmgxNzZ3aFZHR3VZS2Z5Q3hCcGJRMkpFcWREaGRWd0N4Yk5veVJya052ei14S0tKN2lVY2JnUmZtYUJn?oc=5",
-      "date": "Wed, 02 Dec 2026 11:15:00 GMT"
     },
     {
       "title": "速度違反、移動装置で摘発 交通事故死ワーストの愛知",

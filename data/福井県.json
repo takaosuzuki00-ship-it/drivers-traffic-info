@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-05T21:55:01.071345",
+  "generated_at": "2026-12-06T00:05:27.580512",
   "pref": "福井県",
   "region": "中部地方",
   "capital": "福井",
-  "weather": {},
+  "weather": {
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 16.0,
+    "temp_max": 18.5,
+    "temp_min": 13.8,
+    "precip_prob_max": 100,
+    "precip_sum": 18.7,
+    "wind_speed": 16.3,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 16.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 71
+      },
+      {
+        "time": "03:00",
+        "temp": 16.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 17.2,
+        "weather": "雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 17.5,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 18.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 96
+      },
+      {
+        "time": "15:00",
+        "temp": 17.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 80
+      },
+      {
+        "time": "18:00",
+        "temp": 15.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 47
+      },
+      {
+        "time": "21:00",
+        "temp": 14.4,
+        "weather": "曇り",
+        "precip_prob": 88
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "飲酒運転根絶へ 年末年始を前に警察が県内一斉検問 福井",
@@ -28,14 +87,14 @@
   ],
   "accident_news": [
     {
-      "title": "交通事故が増える年末 雪道は速度を落とし早めのブレーキを 福井県内では11月末までに23人が死亡、去年1年間を上回る",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPTUJodGcwRTlERDFXT2Q3cEVVYTVVRnVsdkpkbkVPYzRVamRFUVNmb0hQSDM0NjNaZ0Jkdll6X2Zobjd1RW41dGN0Mk1QZWtKZ05lU1N1RGg2VjR6cEdmYTNFdGx2a3R3cldRTzc0Qi1QRmZlRGk0NWxOODlLZnpnUkhzRFNDY2FjclRhamRMOGJmekhnaE5QSHhPbEVFMTduV2p3MzkzNDh6V0o4Rk5TRGltczh4ajlwLTE4ajdaWkFBanpaVmVLY3Z5aGRJbUI2NlI1T0EtenRJbXhzakpGT2hSUUdubmZPLVJTclNUMEI2dDB2U1lhd2xiM2dQS21FWEFDY3NJbnh6SHhPMHNDMENTUXJwVlY4R182N1ZwaElBT0Vta2dfY19ab0Myb1YycUg2c3JkSkd6SVViSmd4alNYSWNHcmZEMEU2eUxKNk1yOG9DSjczUw?oc=5",
-      "date": "Tue, 01 Dec 2026 03:49:13 GMT"
-    },
-    {
       "title": "トンネル内で事故、国道158号が一時通行止め 福井市",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNmlSdU45UEdaNWJNLVA1NFdyREhLQmJ1UGVQc1ZMQWIzYW9xWXRQZ0ZVcGZDVEM3LUNWd3p1TEpZdy1QZGtvOWRNX0FseHJWVG85ck9lYkNTZ1BKWFE?oc=5",
       "date": "Sat, 05 Dec 2026 00:40:00 GMT"
+    },
+    {
+      "title": "交通事故が増える年末 雪道は速度を落とし早めのブレーキを 福井県内では11月末までに23人が死亡、去年1年間を上回る",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPTUJodGcwRTlERDFXT2Q3cEVVYTVVRnVsdkpkbkVPYzRVamRFUVNmb0hQSDM0NjNaZ0Jkdll6X2Zobjd1RW41dGN0Mk1QZWtKZ05lU1N1RGg2VjR6cEdmYTNFdGx2a3R3cldRTzc0Qi1QRmZlRGk0NWxOODlLZnpnUkhzRFNDY2FjclRhamRMOGJmekhnaE5QSHhPbEVFMTduV2p3MzkzNDh6V0o4Rk5TRGltczh4ajlwLTE4ajdaWkFBanpaVmVLY3Z5aGRJbUI2NlI1T0EtenRJbXhzakpGT2hSUUdubmZPLVJTclNUMEI2dDB2U1lhd2xiM2dQS21FWEFDY3NJbnh6SHhPMHNDMENTUXJwVlY4R182N1ZwaElBT0Vta2dfY19ab0Myb1YycUg2c3JkSkd6SVViSmd4alNYSWNHcmZEMEU2eUxKNk1yOG9DSjczUw?oc=5",
+      "date": "Tue, 01 Dec 2026 03:49:13 GMT"
     },
     {
       "title": "交通事故が増える年末 雪道は速度を落とし早めのブレーキを 福井県内では11月末までに23人が死亡、去年1年間を上回る",
