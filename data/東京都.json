@@ -1,69 +1,79 @@
 {
-  "generated_at": "2026-12-07T03:02:06.194861",
+  "generated_at": "2026-12-07T06:02:15.727918",
   "pref": "東京都",
   "region": "関東地方",
   "capital": "新宿",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 11.6,
-    "temp_max": 12.2,
-    "temp_min": 10.9,
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 11.4,
+    "temp_max": 12.4,
+    "temp_min": 11.2,
     "precip_prob_max": 100,
-    "precip_sum": 2.8,
-    "wind_speed": 3.3,
+    "precip_sum": 4.3,
+    "wind_speed": 5.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 11.8,
+        "temp": 11.9,
         "weather": "弱い霧雨",
         "precip_prob": 100
       },
       {
         "time": "03:00",
         "temp": 11.6,
-        "weather": "曇り",
+        "weather": "霧雨",
         "precip_prob": 65
       },
       {
         "time": "06:00",
-        "temp": 11.2,
-        "weather": "曇り",
+        "temp": 11.4,
+        "weather": "弱い霧雨",
         "precip_prob": 20
       },
       {
         "time": "09:00",
-        "temp": 11.2,
-        "weather": "弱い霧雨",
+        "temp": 11.4,
+        "weather": "晴れ時々曇",
         "precip_prob": 8
       },
       {
         "time": "12:00",
-        "temp": 12.1,
-        "weather": "晴れ時々曇",
+        "temp": 12.0,
+        "weather": "曇り",
         "precip_prob": 29
       },
       {
         "time": "15:00",
-        "temp": 12.1,
+        "temp": 12.4,
         "weather": "曇り",
         "precip_prob": 22
       },
       {
         "time": "18:00",
-        "temp": 11.6,
+        "temp": 11.9,
         "weather": "曇り",
         "precip_prob": 18
       },
       {
         "time": "21:00",
-        "temp": 11.1,
-        "weather": "弱い霧雨",
+        "temp": 11.7,
+        "weather": "曇り",
         "precip_prob": 18
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "警視庁、8月の速度違反・重点取り締まり場所一覧",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xc25qcFl4VlRBZnJCQTZ0eWczeERRU0docHdGSFVlT2tURUNoT0pacEdNQnFuT1oyN0Y0X1JIczZoY3hOVnFyeDdzU3d3LVoyUDRHMWpEYm9nX2E4d096ekExd1hpUFp3?oc=5",
+      "date": "Mon, 03 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "神奈川県警の交通取り締まり不正 違反取り消し対象者の97.7%に連絡済み…つながらないのは残り63人に",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8xNEJrelpETHBNYVlHSjJZdWR1eDRXUFVrNGpEYXdhTzliVFBpUFJmeEttMkhEc1RGYjhlR18wRERjeUNvUGc1MGYxdzF5Z3AyNkU4?oc=5",
+      "date": "Fri, 29 May 2026 07:00:00 GMT"
+    },
     {
       "title": "東京都江東区で「不正改造車」一斉取締り実施 スポーツカーなど9台に整備命令",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdm5ySU1QZ3ZPX2Y5WjZNRWJmWVVXZ2JSMnV4UVJQdmJBUDFEWXR2TGxJUGtJZi0tTXN4VEo2T1pDM3N4Zjc3YmRReXVucm9NQXFqdFAzZ19XcFludHBEQlpPYXVqNGFEcWtpdXdha3NSQlA3eDNtaFR3Y1NhQmlaZk1nVU4ySE1z?oc=5",
@@ -82,14 +92,19 @@
   ],
   "accident_news": [
     {
+      "title": "【速報】ダンプカーでひき逃げか 1人死亡 東京・江戸川区",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qYXkxSlJIdVI0c3FyU0ZMMTdWWEdiZGtPeW5jTF9LSXdZVHFkUFZDdjhadUJ2SDNXRnhoNDlfQTJ5TVBGSXVUa2NzaHhadlFMTnlPZUF6dTNjSWd0dl9ndm9FMXBORmxrcmxDUUZqbm45Zw?oc=5",
+      "date": "Fri, 04 Dec 2026 01:49:25 GMT"
+    },
+    {
       "title": "滝川クリステルさんの車が警備員と息子に衝突 港区のスーパー駐車場 [東京都]",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CQ1lzMEQ5UW9SZldSRjZoVW5uaHVpZmdmUUowMWRpZmNBWmd2dUs1aXRTYmlYOHNFdDNDS2Q3bkh4RFp0YU94dUZLeE5taTFJQkdjNEdfQ196N0d1bGJ4LTByQ09jdms?oc=5",
       "date": "Sun, 06 Dec 2026 10:15:00 GMT"
     },
     {
-      "title": "滝川クリステルさん、交通事故…息子らけが",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pWFI2UmJGWmFSTTNaN2tQYXczVGNRTmxqMmFWbjRRMmJuODV3QzZqZ0dUbVlSUENXWFZNTV9PRFJPckJtQUpKcVg4cmlvc2NGUFNGYU9OQnFvcUVUczQxd3d0eHNOcF9kYkhRMTRvbkM?oc=5",
-      "date": "Sun, 06 Dec 2026 08:43:00 GMT"
+      "title": "滝川クリステルさん スーパーマーケット駐車場で事故 警備員の男性と長男が重軽傷 男性は一時、車両の下敷きになったか 東京・港区（日テレNEWS NNN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VamJ6TDU1aWVSZlF4bjZZWjhtRkY5SElOaDFxdXVjdi1xcnRWb3F3WXNCTDNZSnVwNDZoT3kzbU9qb0JpRmk0MlJIZTU4TXdNYno4SzBnTFM1RnVSY25mbmc4dWVfYXNiZ3JzMmNFakxBcGNLQ0FZLUdrMmxUTVk?oc=5",
+      "date": "Sun, 06 Dec 2026 14:06:00 GMT"
     },
     {
       "title": "滝川クリステルさんが交通事故 6歳長男と警備員はねられ重軽傷 スーパー駐車場で 東京・港区",
@@ -97,9 +112,9 @@
       "date": "Sun, 06 Dec 2026 08:42:00 GMT"
     },
     {
-      "title": "「プラットホーム事故0（ゼロ）運動」の実施について",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWRMenY4X2o5MTJTaDlmVE5uR2ZmZW1vSlRmWjFXSExIdHRJMFNkNmJxMnJScERuRkYwdmNWLUs5ZkhVOEhNeGZiOXhDRzNjeVI3Tko2bmZtMlhZSWR4aGNyMjhKX0RfMVJISkQ5ZFFQdjVyQzFfbk5HVldCMWJpRkduZXdpNVkxdFJiVFJwMWE2N3hfbzVEV2NHQQ?oc=5",
-      "date": "Tue, 01 Dec 2026 01:06:02 GMT"
+      "title": "東京ドームシティ従業員死亡事故 「容疑者不詳」で書類送検 警視庁 [東京都]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2Qk4tY3pDWUl3RFZDd2QyVzhmd0g1Y2lDekVFNzVCWlRhTG5pQ1JySDNxRWt1SURGY3FBRVJYc0lsb2M2cXpEdEwwWThlUDJURmRLVkUyRktGY2RuN20ydlg1Rzdjalk?oc=5",
+      "date": "Sat, 05 Dec 2026 05:30:00 GMT"
     }
   ],
   "official_links": [
