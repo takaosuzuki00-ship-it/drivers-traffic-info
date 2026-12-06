@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-06T18:03:57.519445",
+  "generated_at": "2026-12-06T21:02:05.382096",
   "pref": "福井県",
   "region": "中部地方",
   "capital": "福井",
   "weather": {
     "code": 65,
     "weather": "強い雨",
-    "temp_now": 15.6,
+    "temp_now": 14.3,
     "temp_max": 17.8,
     "temp_min": 13.3,
     "precip_prob_max": 100,
-    "precip_sum": 31.7,
-    "wind_speed": 5.5,
+    "precip_sum": 29.5,
+    "wind_speed": 3.4,
     "hourly": [
       {
         "time": "00:00",
@@ -41,34 +41,29 @@
         "time": "12:00",
         "temp": 17.8,
         "weather": "弱い霧雨",
-        "precip_prob": 94
+        "precip_prob": 80
       },
       {
         "time": "15:00",
         "temp": 17.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 94
+        "weather": "曇り",
+        "precip_prob": 96
       },
       {
         "time": "18:00",
-        "temp": 15.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 27
+        "temp": 15.9,
+        "weather": "曇り",
+        "precip_prob": 20
       },
       {
         "time": "21:00",
-        "temp": 14.2,
+        "temp": 14.3,
         "weather": "弱い霧雨",
-        "precip_prob": 43
+        "precip_prob": 69
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "【交通取締情報】福井県警 ２月２４日 | 社会 | 福井のニュース",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXU0tmZXp0aFJmaHFMcV9aMHRoNGZJblJJNmRTTTlrUlVCWVdKTFNwU0RFTUd6eDFKMHVFX2FUVHZBeDRPV0Y4a0x5SzhfLVc3YmZTcDVPdTJmWnhNY1E?oc=5",
-      "date": "Tue, 24 Feb 2026 08:00:00 GMT"
-    },
     {
       "title": "飲酒運転根絶へ 年末年始を前に警察が県内一斉検問 福井",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBUZFZEenRZTkE1NjdhU1J6ZXg3UDFUVkpmLUdzYXgzdDFhdEJlUlIwMktXUVFKdW90WUZ0WVJDdWJmTzRCelhhRjJJZGk3U2pySDBEX1YwVWRBTFZVT2dn?oc=5",
@@ -88,35 +83,14 @@
       "title": "スピード違反の身代わりはできません - www.think",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52ZnVjdU96YWZGNlFKOUJZQzdXYzdZT2Y5RnpWWEV2eGR5WkMxY0sxeC1SRjNsMFFhVVFfYzFET3oxVE4xVzJ1d0lZNU81Z01GTlRGVDJPeENjcS00RGVXVGlYa3lFSHduNlNGQVJVWQ?oc=5",
       "date": "Wed, 26 Apr 2017 07:00:00 GMT"
+    },
+    {
+      "title": "４月から始まった自転車「追い抜き」新ルール 十分な距離あけず「一気に追い抜いてしまおう」は摘発の対象となる可能性",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJqX3FqTFpPOWtNUUt3SnM0QUZBZDZYcEY5SEVTQlFjc05PbmtXTk44dGo1ZDVZb090NVJMVGhoOHhkbUxBMS1oRFlVT0haa0VZcFBOVXBVbzlQT3pob250NmpUQXBTYzFVNmVINEtmRnVRSm9mTzRLMS13dEN3aTV2QlZIdHRT0gGEAUFVX3lxTE91dElRS0gwTVBLTXZCc3p6SG5mWXBRZ2pZTEZ0d2Y1dU5tZmN4b0REVHluTy01aWNkZ192Q0dzSzhNN2RhYXppc2lCUGdkV3VDc2NOY3VnUldScWVfTUtkRGtGbW43Y2VxNGRpQ3ZKaC1ucEJfNVJyM3pncGtSX2wzX19paQ?oc=5",
+      "date": "Sat, 21 Mar 2026 07:00:00 GMT"
     }
   ],
-  "accident_news": [
-    {
-      "title": "3日で死亡事故が3件 福井県内で11月に交通死亡事故が相次ぐ 犠牲者はすでに去年上回る23人 冬の注意点を県警に聞く",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMzRDRlE3amh1ZUtBUjNqVXlfMzg5UUJzNUt3YkVBWWQteDlwcnU2YzNPbzc2V0tqWWxnUDV0U2dIcGJYSXotYnFKNTdFelU1RzV2RThuTmV4aThrZG43NllDN01oSFIzMFRCdWZTOC1sdmJRanVWOWhia3R5a2VnZGxLSnh0Qm1tNmdtazN4VHVKRkRyMXdkbE8zSXJoX0R1ajJTeVJlQXNCTnRHTWtkOTdyTHZqNlBJYkVlU0paNHgtQ0RFMUQzNlZ0ZWEydzctOXRfUlltWmRTM2pmRkFoZV8xVmZxRzlYQVNjTXlWTkNsTGxiUGdXZWlYMEJnc3VrT1NrNk1idDBDWkRpQmo0TlpEbUZJbzVZT0p0dGFra285aXNWN3VKUnV5cjlWUzAwNDc2MnpNYzBMaTAxM3VYdVdIbl9mNEZXWkJzaG1vYUtjdw?oc=5",
-      "date": "Tue, 01 Dec 2026 11:34:47 GMT"
-    },
-    {
-      "title": "トンネル内で事故、国道158号が一時通行止め 福井市",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNmlSdU45UEdaNWJNLVA1NFdyREhLQmJ1UGVQc1ZMQWIzYW9xWXRQZ0ZVcGZDVEM3LUNWd3p1TEpZdy1QZGtvOWRNX0FseHJWVG85ck9lYkNTZ1BKWFE?oc=5",
-      "date": "Sat, 05 Dec 2026 00:40:00 GMT"
-    },
-    {
-      "title": "交通事故が増える年末 雪道は速度を落とし早めのブレーキを 福井県内では11月末までに23人が死亡、去年1年間を上回る",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xeXk4VW81RVVoVkNhWW9qMTh6YUZSZXVWTG9lYzhnWktCRmt0bjBzWnFVN2xQWXUyZG5CbGJLN3V1aXk2WXpFa2NUSFpTUQ?oc=5",
-      "date": "Tue, 01 Dec 2026 03:00:00 GMT"
-    },
-    {
-      "title": "バックしてきた除雪車にはねられ女性死亡 国道交差点付近で作業中 福井県勝山市",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OUDQxWWw0ZjcwdjBkcFpmUXkxcEVJQ2k0SFByeGVobkt3RVJYSUFYc19nVDA2X2RKYmRwaS1jYXl4YWk5S1JDdmxiN3hYRUhIc3BOSUNEQjJKNkRZdlE?oc=5",
-      "date": "Sun, 22 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "作業中の除雪車にはねられ、女性が死亡 福井・勝山、積雪10センチ [福井県]",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1jSTZqSTM1RlFtdHY0ZzVTbnpOQ0RQaU0zdHlLRGxkdzYzd3hRUlFWcDJZUEVmZVFjSnFkaUVfRUxnOENlTVlRRXFkYVVUSmVLcy13dkJDelVmU2lWbE04WjU5cF83YmM?oc=5",
-      "date": "Sat, 21 Nov 2026 08:00:00 GMT"
-    }
-  ],
+  "accident_news": [],
   "official_links": [
     {
       "label": "福井県警察 公式サイトを検索",
