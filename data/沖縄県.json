@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-06T21:04:23.730095",
+  "generated_at": "2026-12-07T00:04:45.383610",
   "pref": "沖縄県",
   "region": "九州・沖縄地方",
   "capital": "那覇",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 23.9,
-    "temp_max": 26.3,
-    "temp_min": 23.5,
-    "precip_prob_max": 6,
-    "precip_sum": 0,
-    "wind_speed": 15.3,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 23.5,
+    "temp_max": 26.2,
+    "temp_min": 23.4,
+    "precip_prob_max": 29,
+    "precip_sum": 0.1,
+    "wind_speed": 13.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 23.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 23.5,
+        "weather": "快晴",
+        "precip_prob": 29
       },
       {
         "time": "03:00",
-        "temp": 24.1,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 23.5,
+        "weather": "曇り",
+        "precip_prob": 18
       },
       {
         "time": "06:00",
-        "temp": 23.9,
-        "weather": "晴れ",
-        "precip_prob": 0
-      },
-      {
-        "time": "09:00",
-        "temp": 25.4,
-        "weather": "曇り",
-        "precip_prob": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 26.2,
-        "weather": "曇り",
+        "temp": 23.5,
+        "weather": "晴れ時々曇",
         "precip_prob": 2
       },
       {
-        "time": "15:00",
-        "temp": 25.8,
-        "weather": "晴れ",
+        "time": "09:00",
+        "temp": 24.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "12:00",
+        "temp": 26.1,
+        "weather": "曇り",
         "precip_prob": 0
       },
       {
+        "time": "15:00",
+        "temp": 25.9,
+        "weather": "曇り",
+        "precip_prob": 4
+      },
+      {
         "time": "18:00",
-        "temp": 24.0,
-        "weather": "快晴",
+        "temp": 24.3,
+        "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 23.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 24.1,
+        "weather": "曇り",
+        "precip_prob": 0
       }
     ]
   },
@@ -92,14 +92,14 @@
   ],
   "accident_news": [
     {
+      "title": "治療を受けていた18歳少年死亡 南風原町津嘉山のバイク事故（沖縄タイムス）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCT3pvdWpXb3prSUhkWWRROW1vQzNXWGNPT1l4Y2IzQlBhYnZUOGV0S1NmbEdDallvODNkSlhXRjYxbVYzXzNYVGpFU0VCTUhlY2dsbFE0Q29SdkJzUnpEVWMwa3N5Xy1fY2lLUU1aMnozNFJJSTBhUVNoN2RENFk?oc=5",
+      "date": "Fri, 04 Dec 2026 12:31:27 GMT"
+    },
+    {
       "title": "オートバイが縁石に衝突 運転していた男性が死亡",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80dXhxRkp4c2Y4TDQtYS1sNDE4dGgwQkdaNXVhZmtSYk0wOUtpWTdKZFdubmYtWTg3dXZqWk9Ya2hNRS1BbVRVcWRtVUVSUmRGWXVUVGdEOEdBdjRGZ3pzdUYyczU4a0U?oc=5",
       "date": "Sun, 06 Dec 2026 08:42:00 GMT"
-    },
-    {
-      "title": "治療を受けていた18歳少年死亡 南風原町津嘉山のバイク事故",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PUjVhdG92cURoeDQ0Z3B4LUVKamVWVkZyN1RSd05fRWVrYUk3RVJ3ajdFUmctZGNNQ2ZDY3A2NkpKbzRfdjNtZVA3WXdpbk9STkwtMTBaT2VlZTVrWGc?oc=5",
-      "date": "Fri, 04 Dec 2026 11:17:00 GMT"
     },
     {
       "title": "バイク事故相次ぐ 沖縄市で電柱に衝突、男性死亡 南風原では意識不明",
@@ -107,14 +107,14 @@
       "date": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "軽自動車にはねられた女性が死亡 南風原町の国道329号（琉球新報）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03LXRzU3p0eUZMZTVBWHhyem56eU9icDJTdkxKQkpRZW9aUTRUR2FfdG5sM3FGamtDY2hvYkVNWXpCNkFTZnV5cm1QSk5BYnJISG1QSDl6RFdudlNEWmdXU2xmRWJ6X0doNUY1Rm5SN1FjT0VuUEdCMVliTjB0SXc?oc=5",
-      "date": "Sun, 29 Nov 2026 07:02:00 GMT"
-    },
-    {
       "title": "軽自動車にはねられた女性が死亡 南風原町の国道329号",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zZ2s5WUZNTjkwVGFYd19kY3p4MTUxdHIyS09XcF9hNEVGRDlxRHpxZzNEbDBHblZyZmNXbTRCOHNaRW95SlNzVklkdw?oc=5",
       "date": "Fri, 27 Nov 2026 23:37:38 GMT"
+    },
+    {
+      "title": "九州・沖縄8県の交通事故多発交差点ワースト1【2026年版】｜自動車交通トピックス",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ab3c4RVpRXzlCLWlaQTdlTmlseC14bWtyTXJva3FxN2FodTdrTTBPalhMRzByZ1dWQkw4TTJ4clpNSmZGWWFBNkQxeFREU3ZYU1M4QTZkNUViVFVydEx0Y1dnYlkwT0NNdU1v?oc=5",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT"
     }
   ],
   "official_links": [
