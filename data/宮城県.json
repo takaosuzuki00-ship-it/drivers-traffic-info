@@ -1,69 +1,95 @@
 {
-  "generated_at": "2026-12-07T21:02:06.940345",
+  "generated_at": "2026-12-08T00:01:23.100888",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 8.1,
-    "temp_max": 9.2,
-    "temp_min": 6.8,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 8.3,
+    "temp_max": 12.7,
+    "temp_min": 8.1,
     "precip_prob_max": 100,
-    "precip_sum": 0,
-    "wind_speed": 3.3,
+    "precip_sum": 14.6,
+    "wind_speed": 4.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.9,
+        "temp": 8.3,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 100
       },
       {
         "time": "03:00",
-        "temp": 6.9,
-        "weather": "曇り",
-        "precip_prob": 0
+        "temp": 8.5,
+        "weather": "霧雨",
+        "precip_prob": 100
       },
       {
         "time": "06:00",
-        "temp": 7.0,
-        "weather": "曇り",
-        "precip_prob": 20
+        "temp": 9.1,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 7.6,
-        "weather": "曇り",
-        "precip_prob": 39
+        "temp": 9.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 8.5,
-        "weather": "曇り",
-        "precip_prob": 94
+        "temp": 12.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 39
       },
       {
         "time": "15:00",
-        "temp": 9.0,
-        "weather": "曇り",
-        "precip_prob": 94
+        "temp": 12.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 8.6,
-        "weather": "曇り",
-        "precip_prob": 41
+        "temp": 10.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 8.1,
-        "weather": "曇り",
-        "precip_prob": 63
+        "temp": 9.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問（tbc東北放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hR1hfZmwyODJJNXBHUkhHVzZRcHFfdmo5bEpTWkZyTkNTVGVKZVQ2VUJHYUc0SVVlVUp4c0dtNDhXNHlOYW1WbXp4RkxCcHFKM2RvQjc5eWt4Z2RKazZPbE5tWHVmM1lHeHRTUFMtQlM1WkQtS0YzVzRrQW40aTg?oc=5",
+      "date": "Sat, 05 Dec 2026 03:07:12 GMT"
+    },
+    {
+      "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoaU9mRmhPbzZEM2FiN3ItMDZGOGpUeU84QXk0Z0VKa0F3bEhMNzd1ZkxzZkxuUE56ekJKSDlaRzJUTlBqM1IwcU4xU2Znc0pvMk5VdFBxMmIzenNXZUtj?oc=5",
+      "date": "Sat, 05 Dec 2026 07:45:02 GMT"
+    },
+    {
+      "title": "飲酒機会の増える師走　宮城・石巻市で飲酒検問",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLW1naDl6a0ZLSFhtQms1OHZRRW1xT3VNTkIwdm9OVWQ4R3ExMXZGNFFXeE1HZGtGRERGVEYtQVNvTk1XOS03UTMyVl9PNlBNUXhrRWY4T1gxV1I0elJvYjdROHBCSEdfSXUxZk1nTU5CaU5xNlp6dmVqQ1FzSFM3SjZKOGTSAYQBQVVfeXFMUC1tZ2g5emtGS0hYbUJrNTh2UUVtcU91TU5CMHZvTlVkOEdxMTF2RjRRV3hNR2RrRkRERlRGLUFTb05NVzktN1EzMlZfTzZQTVF4a0VmOE9YMVdSNHpSb2I3UThwQkhHX0l1MWZNZ01OQmlOcTZaenZlakNRc0hTN0o2Sjhk?oc=5",
+      "date": "Sat, 05 Dec 2026 03:06:00 GMT"
+    },
+    {
+      "title": "ＳＮＳで話題“マコモ湯”を無許可で営業か 気仙沼市で公衆浴場経営の男らを書類送検 宮城県内で初摘発",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJWTBUTm5FdVMzeXpyNGRSOTR2R3Y1QmdtRmloa19Ld3AxaEw4REJ3NVZwX1UtNkI3bVNCaW9ZSE9JMjRmeDZBYTBET25qZw?oc=5",
+      "date": "Tue, 01 Dec 2026 10:11:00 GMT"
+    },
+    {
+      "title": "自転車\"右側通行\"で4人に指導警告\"スピード違反\"や自転車\"右側通行\"を交通安全運動最終日に取り締まり 宮城",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10RzRnQVMtekhOQlV2YXBrZS10OVhLUENkZi14QkM1R3RFUVNYbFJpeWNwTG16Z2lrV1NrLVRoQ2llWDRlaExNRUVFX0otbFI2Uk1GZTU1MW5OVnVTSXltc1IxR1otbWs?oc=5",
+      "date": "Wed, 15 Apr 2026 07:00:00 GMT"
+    }
+  ],
   "accident_news": [
     {
       "title": "小学生の女の子が軽自動車にはねられる事故 仙台市内の病院へ意識のある状態で搬送〈宮城〉",
@@ -71,9 +97,9 @@
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "丁字路交差点のガードレールに乗用車突っ込む 運転していた団体職員の54歳男性が死亡 宮城・石巻市",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EcUhiMnFRbEFWYzloT3J4SlloWEM2MUJmb2luX3ZMVnM3REVlTEo0aXBGVEs3VDdENkdEYnVLSDFFcEVHblNlVjdrX1J0Rk1QWkliaVZ5eWpPZFFoam16LXJFb3R0SFU?oc=5",
-      "date": "Sat, 05 Dec 2026 11:30:00 GMT"
+      "title": "秋の交通安全運動期間中 宮城県内の人身事故47件で2025年より1件増加 県警が早めのライト点灯や反射材着用などの徹底を促す",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wVElEZEpKbVZZRERCVFpoY1c3a1dWeWtPVTRWVmxBZUFmdVBuRXNVeUlMWVpkSXpydEcwQlN5OHNoUTF6MDE0bHZSdEcyZW5pZE5kc1h5VGJDVi1hQVhnMDh5YlhkUEE?oc=5",
+      "date": "Fri, 02 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "日没が早まる秋 夕方の交通事故に注意",
@@ -86,9 +112,9 @@
       "date": "Mon, 07 Dec 2026 09:30:00 GMT"
     },
     {
-      "title": "ペットボトルに小分けされた殺虫剤誤飲、８７歳死亡・３歳児一時意識不明…宮城・石巻市が配布中止",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBwQ096WnBOM0xZU3Vfemw4aVRFR053M1AxYVo0bmNpRnVnbGVuQjI4czRMMVV4ckxDQS13ejM0a2w3aXdTYmRJNG9XZ3Q4RWZMcmVQbEdxUXBsWGx5Y2NTUHVEWWxRd3k1a1lnWjN0S3lEUQ?oc=5",
-      "date": "Sun, 06 Dec 2026 03:14:00 GMT"
+      "title": "丁字路交差点のガードレールに乗用車突っ込む 運転していた団体職員の54歳男性が死亡 宮城・石巻市",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5EcUhiMnFRbEFWYzloT3J4SlloWEM2MUJmb2luX3ZMVnM3REVlTEo0aXBGVEs3VDdENkdEYnVLSDFFcEVHblNlVjdrX1J0Rk1QWkliaVZ5eWpPZFFoam16LXJFb3R0SFU?oc=5",
+      "date": "Sat, 05 Dec 2026 11:30:00 GMT"
     }
   ],
   "official_links": [

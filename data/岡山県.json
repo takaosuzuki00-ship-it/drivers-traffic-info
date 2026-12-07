@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-07T21:04:09.165107",
+  "generated_at": "2026-12-08T00:03:38.005172",
   "pref": "岡山県",
   "region": "中国地方",
   "capital": "岡山",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 15.6,
-    "temp_max": 18.0,
-    "temp_min": 14.6,
-    "precip_prob_max": 100,
-    "precip_sum": 5.2,
-    "wind_speed": 6.4,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 15.1,
+    "temp_max": 19.8,
+    "temp_min": 12.7,
+    "precip_prob_max": 55,
+    "precip_sum": 3.0,
+    "wind_speed": 3.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 15.4,
-        "weather": "晴れ",
-        "precip_prob": 20
+        "temp": 15.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 45
       },
       {
         "time": "03:00",
-        "temp": 14.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 27
+        "temp": 14.6,
+        "weather": "霧雨",
+        "precip_prob": 51
       },
       {
         "time": "06:00",
-        "temp": 15.0,
-        "weather": "曇り",
-        "precip_prob": 67
+        "temp": 19.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 12
       },
       {
         "time": "09:00",
-        "temp": 15.1,
-        "weather": "曇り",
-        "precip_prob": 24
+        "temp": 17.8,
+        "weather": "晴れ",
+        "precip_prob": 2
       },
       {
         "time": "12:00",
-        "temp": 16.9,
+        "temp": 19.2,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 2
       },
       {
         "time": "15:00",
-        "temp": 17.9,
-        "weather": "晴れ時々曇",
+        "temp": 18.9,
+        "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 15.9,
+        "temp": 15.7,
         "weather": "弱い霧雨",
-        "precip_prob": 24
+        "precip_prob": 14
       },
       {
         "time": "21:00",
-        "temp": 15.6,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 14.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 53
       }
     ]
   },
