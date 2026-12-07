@@ -1,89 +1,69 @@
 {
-  "generated_at": "2026-12-07T06:01:34.327874",
+  "generated_at": "2026-12-07T09:01:03.101517",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 5.0,
-    "temp_max": 7.1,
-    "temp_min": 4.7,
-    "precip_prob_max": 76,
-    "precip_sum": 2.1,
-    "wind_speed": 6.4,
+    "code": 55,
+    "weather": "強い霧雨",
+    "temp_now": 5.9,
+    "temp_max": 7.2,
+    "temp_min": 4.6,
+    "precip_prob_max": 88,
+    "precip_sum": 2.3,
+    "wind_speed": 9.7,
     "hourly": [
       {
         "time": "00:00",
         "temp": 6.1,
         "weather": "曇り",
-        "precip_prob": 55
+        "precip_prob": 71
       },
       {
         "time": "03:00",
         "temp": 5.8,
         "weather": "曇り",
-        "precip_prob": 75
+        "precip_prob": 84
       },
       {
         "time": "06:00",
-        "temp": 5.0,
+        "temp": 5.1,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 8
       },
       {
         "time": "09:00",
-        "temp": 5.8,
-        "weather": "晴れ時々曇",
+        "temp": 5.9,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 7.0,
-        "weather": "晴れ時々曇",
+        "temp": 7.1,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 6.6,
+        "temp": 6.7,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 5.8,
+        "temp": 5.9,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 6.0,
-        "weather": "霧雨",
-        "precip_prob": 2
+        "temp": 5.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 8
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcHREU2psWFRydzNhUHdscC1rX3doVVZXMkU2Sl9IRjk3czNZTl9YZHdxeVBkZFN0NkxFWFVzWGpBZjhTaUdiMFpGZzlfX2VFNG14Ri15UjgwSWtXXzBCZkRUdWFmRmtybDZaWnNZVdIBdEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo?oc=5",
-      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "12月5日（土）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ENVVNeU5Kb0xLbmJ4VVI3akFUeHp2M082d0xuWDdoNWw2OUFkSHNLcjZ1X240QnhIZjh2dFBkbFB1NDRQTUd3dGhtR1FYTzl1TnFoWUxobkV5MEdfbGFqSV90Yzl6RnpXejl6aG10MNIBdEFVX3lxTFBvakZiQzlvNEE4YTh4M3QwdWJLUWhEODkyY3BCdkZ2Ymtuck5MRUxJUDFBMFp0Mnk3aTVXNnVRV3dCaHpjbjZBalppaDgyYkpwRWpfbmhKbE1WUkpRSXg2MEU1V2NPdE9vcnh2YXBnVWVOdUp3?oc=5",
-      "date": "Fri, 04 Dec 2026 20:39:12 GMT"
-    },
-    {
-      "title": "都道府県警察／10月の公開交通取締り情報更新、重点場所などを取締り",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42U2tVUk9xZFpsSk4xNzdKT1pjbHhNWnZ6di1jYk05MW8zTmZnSVVkQmhSTENWU1BLbEtDa1VuODdsMk11UE16NTN0ZnRSb2t6QksyRw?oc=5",
-      "date": "Thu, 09 Oct 2025 07:00:00 GMT"
-    },
-    {
-      "title": "12月3日（木）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtMWVQNkZzUzRBVHZaRXVGOHVQQU13TDV2UEloOUFWZlhWa1lCT2k1S3JOaENnemM5akFMYUMtUXYyMmNwUVZJakZyTHBrUVlKUmZ3aFMxRkFIcTBZWGotbTNMd1F6bWtWUkhfRXVKd9IBdEFVX3lxTE1MUFlUbFlKYjJscmxfRnFTRHRxakhJYkg5amxqTlhkdmtGNFI5SXRZb1owTkZyX3E4S2U0MUxNM01kMjlkQi1OVDBhemlRZjBTNlRab2FPajZHbElPZVpER0xIUFZvaUtvZ0YzYTJmb0gtdHM0?oc=5",
-      "date": "Wed, 02 Dec 2026 20:00:00 GMT"
-    },
     {
       "title": "速度違反…49キロで車を運転した会社員ら逮捕、19キロオーバーの疑い　さらに反則金1万2千円など滞納、何回呼び出しても無視「許さない」　捕まった会社員ら「面倒くさい」「忙しくてお金ない」",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQUJuZ3lsVHZ4V3NGNzBYaEVERUxJWkxWclhhWW9XNFk1MFZWaUt3Y25waXZTOUUyVnJiVndzZmlSZHotNEdGYXBMMHMwU0RmeEo5c0MtZmRyMG1yNk5LblNyTWw0NUg5RnZUNTNJZzY1MzdHVnVSamJ2RHZmTXQ3LXlWRdIBiAFBVV95cUxOLWdSV1RMM0lFT3QzOWpRUnNOaWdvTVBTY0xnZThkY25YZDYzbUVucHl6eVE2SU5hZHVyYk83M2ZoU3hXLXJvSUVlTWJfRkQ1SkZhRnhtbFVzOGpqMENUZjJIcGd0NXF2djlxMHRwYlRvS0hxVUZSYVBhc2otTWhSWFFDdHZjVng5?oc=5",
@@ -92,9 +72,9 @@
   ],
   "accident_news": [
     {
-      "title": "商店街でひき逃げか 歩行者がけが あべこうじさんを警視庁が任意聴取（ABA青森朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BeDY4R2RSdTcyMkx6N29pbkdPNVpzakNBTVVJampUYTZuT1dzZFJFOTV2VE9PaWhjallUQlhyanZra2xsVGJUaWVhNllEWDdDU3lxVlVsSy1WT2NuYUJiQ0hTWTJtZkl1SnJ1YnNPcTk3cllwM20tSmVKOUVjbVU?oc=5",
-      "date": "Fri, 27 Nov 2026 11:49:08 GMT"
+      "title": "原付スクーターと衝突 85歳の女性が重傷 青森県・三沢市（青森放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRZ2JwTkE5b2NYNDRjc2RlUzlRa2prSkZPUkJvVkVicnVGZmozbzZKZ21VWkhreEd6Z1ZKU1lhdFlHQjcwQ2ItWHpPTmpUcGpSS0ZQMmxUdG1rVG1Vd0NwcE50VHgyYjE2ZGRJN2dBc21FSjVFbnJqY0JGUDlZQms?oc=5",
+      "date": "Sun, 29 Nov 2026 01:10:00 GMT"
     },
     {
       "title": "「高齢者の事故防止を徹底」青森市で交通安全県民大会を開催 今年の死者24人のうち6割超が65歳以上",

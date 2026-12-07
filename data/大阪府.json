@@ -1,47 +1,47 @@
 {
-  "generated_at": "2026-12-07T06:03:17.206728",
+  "generated_at": "2026-12-07T09:02:55.488732",
   "pref": "大阪府",
   "region": "近畿地方",
   "capital": "大阪",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 14.4,
-    "temp_max": 18.1,
-    "temp_min": 14.1,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 14.8,
+    "temp_max": 18.2,
+    "temp_min": 14.3,
     "precip_prob_max": 100,
-    "precip_sum": 9.0,
-    "wind_speed": 3.6,
+    "precip_sum": 13.5,
+    "wind_speed": 5.4,
     "hourly": [
       {
         "time": "00:00",
         "temp": 15.8,
         "weather": "弱い霧雨",
-        "precip_prob": 84
+        "precip_prob": 88
       },
       {
         "time": "03:00",
-        "temp": 15.2,
+        "temp": 15.3,
         "weather": "霧雨",
-        "precip_prob": 45
+        "precip_prob": 43
       },
       {
         "time": "06:00",
         "temp": 14.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 39
+        "weather": "曇り",
+        "precip_prob": 10
       },
       {
         "time": "09:00",
         "temp": 14.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 24
+        "precip_prob": 4
       },
       {
         "time": "12:00",
-        "temp": 17.2,
+        "temp": 17.7,
         "weather": "晴れ時々曇",
-        "precip_prob": 8
+        "precip_prob": 0
       },
       {
         "time": "15:00",
@@ -51,15 +51,15 @@
       },
       {
         "time": "18:00",
-        "temp": 16.4,
+        "temp": 16.1,
         "weather": "弱い霧雨",
-        "precip_prob": 31
+        "precip_prob": 25
       },
       {
         "time": "21:00",
-        "temp": 15.8,
-        "weather": "霧雨",
-        "precip_prob": 88
+        "temp": 15.7,
+        "weather": "弱い雨",
+        "precip_prob": 92
       }
     ]
   },
