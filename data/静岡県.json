@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-08T00:02:42.568014",
+  "generated_at": "2026-12-08T03:02:37.674617",
   "pref": "静岡県",
   "region": "中部地方",
   "capital": "静岡",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 13.8,
+    "temp_now": 14.0,
     "temp_max": 23.9,
     "temp_min": 13.4,
     "precip_prob_max": 100,
     "precip_sum": 21.2,
-    "wind_speed": 4.7,
+    "wind_speed": 3.5,
     "hourly": [
       {
         "time": "00:00",
         "temp": 13.8,
         "weather": "弱い雨",
-        "precip_prob": 90
+        "precip_prob": 100
       },
       {
         "time": "03:00",
@@ -29,13 +29,13 @@
         "time": "06:00",
         "temp": 13.5,
         "weather": "弱い霧雨",
-        "precip_prob": 98
+        "precip_prob": 100
       },
       {
         "time": "09:00",
         "temp": 19.3,
         "weather": "晴れ",
-        "precip_prob": 59
+        "precip_prob": 63
       },
       {
         "time": "12:00",
@@ -53,13 +53,13 @@
         "time": "18:00",
         "temp": 20.0,
         "weather": "快晴",
-        "precip_prob": 0
+        "precip_prob": 2
       },
       {
         "time": "21:00",
         "temp": 17.3,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 6
       }
     ]
   },
