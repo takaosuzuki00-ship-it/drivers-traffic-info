@@ -1,115 +1,94 @@
 {
-  "generated_at": "2026-12-08T21:01:14.033606",
+  "generated_at": "2026-12-09T00:01:24.012127",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 5.0,
-    "temp_max": 8.7,
-    "temp_min": 4.6,
-    "precip_prob_max": 100,
-    "precip_sum": 23.6,
-    "wind_speed": 3.6,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 4.9,
+    "temp_max": 5.3,
+    "temp_min": -0.1,
+    "precip_prob_max": 88,
+    "precip_sum": 0.5,
+    "wind_speed": 9.8,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.9,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 4.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 84
       },
       {
         "time": "03:00",
-        "temp": 7.0,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 3.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 73
       },
       {
         "time": "06:00",
-        "temp": 6.1,
-        "weather": "雨",
-        "precip_prob": 100
+        "temp": 3.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
       },
       {
         "time": "09:00",
-        "temp": 8.6,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
-      },
-      {
-        "time": "12:00",
-        "temp": 7.0,
-        "weather": "弱い霧雨",
-        "precip_prob": 98
-      },
-      {
-        "time": "15:00",
-        "temp": 6.4,
+        "temp": 3.7,
         "weather": "曇り",
-        "precip_prob": 31
-      },
-      {
-        "time": "18:00",
-        "temp": 5.6,
-        "weather": "晴れ",
         "precip_prob": 0
       },
       {
-        "time": "21:00",
-        "temp": 5.0,
+        "time": "12:00",
+        "temp": 5.3,
         "weather": "曇り",
-        "precip_prob": 8
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 3.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 4
+      },
+      {
+        "time": "18:00",
+        "temp": 1.6,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 0.3,
+        "weather": "晴れ",
+        "precip_prob": 0
       }
     ]
   },
-  "enforcement_news": [
-    {
-      "title": "12月8日（火）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOWhJQWdNUFl2ZmVHZDdwRm1jSk44czJLTWJ5SjlRcm9wSzFTcl9nWldyRHRIa29fdnZ0TzZKdzFLUlg2OXJ6RmQwNWdKZWRscnVSYmhQYWtIUlhqZl9iNTFDM2thVVBOdHdQTkZzTHVSbUVubFRVTl9SQTg4WVVVMWtB0gF0QVVfeXFMTmZOSDJjZnEyNDYyNnJNVmktRnBtTUpVV0l6NTZ1NDdFZ3AwUEhCRDN1d3hVVHQ4RENXcnNUd0pnN3d1MndHRm1XWTNDWmI5Z1VrZWJRZGRfNTA1R2Y0eUZWdHN6VzNKa0luQlkxTWo4VHQ5V2U?oc=5",
-      "date": "Mon, 07 Dec 2026 20:09:11 GMT"
-    },
-    {
-      "title": "１２月６日（日）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wZXNlV3I1UGp4ZnNMU0FpTWE4QV9xTjdOa0o4VkNIM3hDbmNGSWhLNTlJSk1ydlVlMDcwa0F0VExiWjlPSGlXZW40T1hrRGcyUHZBdThyQzlhWmJTOGhIaUY1M2xkQVZxdFNNSHEtU1hGUdIBd0FVX3lxTFBVQUtuQkNIc1ZWTnU5R2JDOWtwZHZXdk0xVDFacTdIemFXTWlXUThQZ0J6UEh5QzV5Z1d3TU53RnpyRGlISWxFeEtJeXQ2cndhVUprWVFJbTF2bTB5V1dmRU84Rkd4VlpUQ0xHcXNnT25Palh6LXBB?oc=5",
-      "date": "Sat, 05 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcHREU2psWFRydzNhUHdscC1rX3doVVZXMkU2Sl9IRjk3czNZTl9YZHdxeVBkZFN0NkxFWFVzWGpBZjhTaUdiMFpGZzlfX2VFNG14Ri15UjgwSWtXXzBCZkRUdWFmRmtybDZaWnNZVdIBdEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo?oc=5",
-      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "上海市トップを調査 重大な規律違反の疑い～中国国営メディア 中国共産党幹部の失脚相次ぐ",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HbENSYzYzUGNURDNWX2xacFQwbXl1N0ZYVHQ3SWgwLW81aVVFVmF6WkZQZ3NDSTRYTnZwYnlRWV9tR05RVXROeGw4OA?oc=5",
-      "date": "Tue, 24 Nov 2026 16:35:57 GMT"
-    }
-  ],
+  "enforcement_news": [],
   "accident_news": [
     {
-      "title": "【速報】「女性が半分沈んでいる」 川から女性が救助されるもその場で死亡確認 青森市の住宅街を流れる川（ＡＴＶ青森テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZEJOMk9kTjlRQnltNUt6THVrX0FjLWtpdndlUW9yQmVwaDZsQ0R3ZHIyNTU1VVZqZVByT2tTSjF6X3EtaENYLWhwX2k2NjF6Nm5vblpZbmhFN2JjeGtyYndybXk5QktNbmktSTBPaDVqMmV5VVktTkFqcE5RUW8?oc=5",
-      "date": "Mon, 07 Dec 2026 07:28:13 GMT"
+      "title": "原付スクーターと衝突 85歳の女性が重傷 青森県・三沢市（青森放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRZ2JwTkE5b2NYNDRjc2RlUzlRa2prSkZPUkJvVkVicnVGZmozbzZKZ21VWkhreEd6Z1ZKU1lhdFlHQjcwQ2ItWHpPTmpUcGpSS0ZQMmxUdG1rVG1Vd0NwcE50VHgyYjE2ZGRJN2dBc21FSjVFbnJqY0JGUDlZQms?oc=5",
+      "date": "Sun, 29 Nov 2026 01:10:00 GMT"
     },
     {
-      "title": "八戸死亡ひき逃げ関与か 無免許運転疑いで男逮捕 死亡ひき逃げ事件に関与したとみられる黒のハッチバックタイプの乗用車と無免許運転していた車が同じ車種",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVi1aLWxEYTlXbWZHdHpqN2o3UzFyWHFwRGZ0VVRyOTJDZXJCZ2lWMDU4WWxfYWk0aTZzQmRlcXhtdnR4VEhyVG9yV2RRc1pmMnFYT2dZUUlLMnZlRHNHLXFyb0U2WDhZd0JNYXV0YUhGZC16d21jcXlWYS1hVHVGaDc0WTYwUTg?oc=5",
-      "date": "Sat, 05 Dec 2026 03:11:00 GMT"
-    },
-    {
-      "title": "農業高校の牛舎死亡事故で県に1億1千万円余の賠償命令 青森",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByRWRieFZHTGMycWFBaTBFMzRucFN6cXg1UmtjaWFoVVJzdFVsYnY3RmFsa3MwazRCb052ZFNDWkJvRHRXSHFFQWdZMU1XVXgwcGY5WlRlUUdKVXNzNHBB?oc=5",
-      "date": "Thu, 03 Dec 2026 09:16:00 GMT"
-    },
-    {
-      "title": "現場にブレーキの跡なし 青森・南部町死亡ひき逃げ事件 送検された76歳の男は容疑否認",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Scjd5dmtOYzAtU0NUcXZPLTlKejNpRUNmOGlFU2JnQXlLaVJyVS1DSHkxVHJ1VThDc2lTcmhmRDQ2RHdvc1otaVBVZW1WTFV2MWkzV2dxbXo?oc=5",
+      "title": "7人死傷の交通事故発生など“事故多発交差点”に信号機設置 運用はじまる 「信号が設置されたからと言って事故がなくなるわけではありません」町は引き続き事故防止のため取り組み継続の考え 青森県六戸町 | 青森のニュース│ATV NEWS│青森テレビ (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15RkowNUV6cHY2VWdEQUd4cUtjMldzd1FNZlotYkZ3T01hYjV1a1dweGlQNWxGU3Q5bTFlYmowMmtzNWR0U0xSUG1QdmVTbjFMVHBHbEc1UlU0Tjk1NmN0MjlETjB3TUE?oc=5",
       "date": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "農業高校の牛舎で実習中に農具が男子生徒の頭に刺さり死亡した事故 青森県に1億1470万円の賠償を命じる判決 青森地裁 息子を失った母は…当時何があったのか聞きたい「一番の目的が果たせていない」 （ＡＴＶ青森テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNlBnalY5akRUUmpoZ2tHdVVMWVJBWmdvU3pHWkowd19iZ19pLTJ2MDlFVVZubW5seDI3Tmc3dDgwUE1vcUZOYjdyM1JqTWlDWUhPZWRCWXJVLU1adDBXX1RhdS1Ed2FiSnJDeUpSRWdNWVhETTkxc1lNZUU3RU0?oc=5",
-      "date": "Thu, 03 Dec 2026 05:18:17 GMT"
+      "title": "「高齢者の事故防止を徹底」青森市で交通安全県民大会を開催 今年の死者24人のうち6割超が65歳以上",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFZSWWR4UjdyN285Y29qVHZWTHdrdU1ZVzVKOFIzTWljN2wxbjUxNmVZdEVyb250UmpUbnRSOUxzSURJVEhJVjBjdkF5YUNSY1FSd01DTTRPWUVtLXFMdUwxNE5vcWhmMGJjSU94c29QVnNHQ1U5d1dFb0hyZzEtSS1pRkFiWjA?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "八戸でひき逃げ 女性重体｜青森ニュース｜Web東奥",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43c005Tm1KWDNLLURBdW1MU1lDTG5TaHFuMWpQUVFJNjllQ0Q0djNpa2hPR2U3UUJuR1dGMUNlYkptQS04bWZEVXNJdkNPQkxuV2lFaS15QXk?oc=5",
+      "date": "Sun, 22 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "消えた車線標示で交通事故　青森県、和解で解決金支払いへ",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DZ0hFMkFUc1lXUmVIQ0tEdE81TkU4d1dLcm9mWjBzcmRWWi1NU1Nja3gzU3VjdTdINkoxVlVrc3J4d0FrdC0ybVR1TmYyVHM0d2xiZFBncE1aNmkwamdKeWt6bEYxYlQ0RVp2eHpObVhuNHNDNlpnM1Bxa9IBgAFBVV95cUxPTmdham8takU5MlZuVlV4VkswdzBFZkRrdHFJSVNmTG82d0FpMDBWRWY5Q2hfLUlNWHZFSlNPNmZRUEJndnBXWldpYmNSX0VjZEZuRkl2YWZWVFZTSTdGZDJEVGFDbWh3XzBtX0huT0s5VWtEYklPT3ZHdUVuOWhUMQ?oc=5",
+      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
     }
   ],
   "official_links": [

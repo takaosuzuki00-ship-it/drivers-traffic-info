@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-08T21:02:56.333004",
+  "generated_at": "2026-12-09T00:03:09.997905",
   "pref": "静岡県",
   "region": "中部地方",
   "capital": "静岡",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 17.2,
-    "temp_max": 26.6,
-    "temp_min": 13.2,
+    "temp_now": 14.8,
+    "temp_max": 14.8,
+    "temp_min": 11.6,
     "precip_prob_max": 100,
-    "precip_sum": 21.3,
-    "wind_speed": 6.8,
+    "precip_sum": 12.1,
+    "wind_speed": 6.1,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 13.8,
+        "temp": 14.8,
+        "weather": "弱い雨",
+        "precip_prob": 53
+      },
+      {
+        "time": "03:00",
+        "temp": 13.3,
         "weather": "弱い雨",
         "precip_prob": 100
       },
       {
-        "time": "03:00",
-        "temp": 13.7,
-        "weather": "雨",
-        "precip_prob": 96
-      },
-      {
         "time": "06:00",
-        "temp": 13.6,
-        "weather": "晴れ",
-        "precip_prob": 98
+        "temp": 12.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 17.4,
-        "weather": "快晴",
-        "precip_prob": 24
+        "temp": 13.1,
+        "weather": "曇り",
+        "precip_prob": 39
       },
       {
         "time": "12:00",
-        "temp": 26.2,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 13.6,
+        "weather": "曇り",
+        "precip_prob": 18
       },
       {
         "time": "15:00",
-        "temp": 25.1,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 13.5,
+        "weather": "曇り",
+        "precip_prob": 39
       },
       {
         "time": "18:00",
-        "temp": 19.0,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 12.8,
+        "weather": "曇り",
+        "precip_prob": 61
       },
       {
         "time": "21:00",
-        "temp": 17.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 12.3,
+        "weather": "曇り",
+        "precip_prob": 59
       }
     ]
   },
@@ -68,6 +68,11 @@
       "title": "速度取締り指針",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnNnUzRmWDJGcVd2MVJISkZlTnp5MjA3WDNRWmwwaFpiblFOVEozV2VJOVNFc3JkS202X1BZRERUTnphdXZNd3FBSk4xRDhTTzR6TnVMdG5NU2IybzdzY2ZSQlhwU0dHMk1sR19UNGJvWm51QjdfenhHb2toWGRLdlNEYTl5dkdfSnk4UmhocEdMaDNtMlE?oc=5",
       "date": "Thu, 01 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "連休中の事故防止へ 静岡県警高速隊・交機隊が交通取締りの強化の出発式",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aTkZmTlBwNlNfOFEyTy1SVEVOMWZwZGowcWl2d3dOeFE2b05icWh6SWl5YnZ3ZVZIQm43RXdMbktOREtjU1NNOVhYalhNOHEwQjBvZUczVk1Qd0k?oc=5",
+      "date": "Mon, 25 May 2026 07:00:00 GMT"
     },
     {
       "title": "静岡県警高速隊など、東名静岡ＩＣ過積載取り締まり １件摘発",
@@ -83,11 +88,6 @@
       "title": "「秋の交通安全運動」繁華街で飲酒検問 静岡中央署と県警",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SM0FCcHZpdEIxZkFRcUUzMDNaRmlmRjdWZk96MElVZ0ZVM3M0OE5NLXh2LTNpSWY2eHF6SDVfZVRoby01c1RvSVc0V0FfUQ?oc=5",
       "date": "Tue, 29 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "飲酒運転による事故を防ごう 沼津市の繁華街近くで警察が検問を実施",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tejVlZktwLTJaM1pJRlFuSmVqblJNUFpWb3dSb2k5QVN1VHlhQU92YzhScFBQdk5INmtHZC1IcVVDRE81eHBHaGpDdS1jd2FaRFFKWkY0SVFiVnJNT3lEaA?oc=5",
-      "date": "Sat, 18 Apr 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -102,14 +102,14 @@
       "date": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "トラックにはねられたベビーカーを押す母親 事故直前にとっさの判断で2歳女児を守る 専門家が指摘する注意不足とトラックの死角=静岡市（静岡放送（SBS））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zcXdXOERkNGJIdThwZS1rSFZFbzZ5aHZETnhlYUN3Zk5XaU9wX2d4c0FNdEMxSGdBYmsyOE13dEdudFBGV3hIUGVJeFl5cFBtaFdrZC1DYWIxOTBnZWlYcUxYTVVHSjRocHRiZEx3NkdUWThvLVhrdUh2bTEzbEk?oc=5",
-      "date": "Tue, 01 Dec 2026 12:47:13 GMT"
+      "title": "右折しようとした大型トラックが横断歩道をわたっていた歩行者をはねる 高齢男性が意識不明の重体 静岡市駿河区",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NTGVpa2ZCcmJIVldXa1FaNVZkTXo1Q0JMZ0tEenNuVzNMbDZBRTdxSmFXc1hnN0wzZEdSM19SZG5aWlVoU1NpVWpFWHFWSEM1UjRMcTBTUWxzNWRqdUZDQ2FPbkZyR0c3a2NMZzljSkx2NlpwSDVMaVg3VUVjcDg?oc=5",
+      "date": "Fri, 04 Dec 2026 00:34:00 GMT"
     },
     {
-      "title": "「釣り人が落ちた」\"釣り禁止\"の橋から海へ転落 67歳男性が死亡=浜松市中央区（静岡放送（SBS））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oV2VtdEdzNi1qNVFfcGpNSldZYUdKbHlhS2tsQmMwcS00a1RKSEU5aDl0OU1tREVvcWcxMG5MQ3pKUmlnWmt4WFVNSGpSV0FqeU05S0Z5OHFrNWhzTDdYTVVnakFiQmVYcXVLOTI0NnZqREJKZFlnaXVZSnR2cU0?oc=5",
-      "date": "Sat, 05 Dec 2026 17:40:25 GMT"
+      "title": "【富士山】閉山期間中遭難事故の救助ヘリ有料化で県が｢5分1万1800円｣の手数料検討表明…今年度中条例化へ(静岡)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iVHcwanlrYVVCeUxETEFQS3Z2MXNTOTN4RC12cEUxYmFzZ2pFYk50V1R3UFVFRl9tcmFTVVJORzN5WldxbkN3NmJ3M3dyQnVKeWlfX0NtU1lQUVpIdENwQzlISUJPa1RyeFpLSF9kTWVabGNfeG51QnotVWptanc?oc=5",
+      "date": "Tue, 08 Dec 2026 08:07:00 GMT"
     },
     {
       "title": "新東名上り線で乗用車がガードレールにぶつかり横転 運転手の38歳男性が死亡=静岡・沼津市",

@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-08T21:04:21.500771",
+  "generated_at": "2026-12-09T00:04:27.941939",
   "pref": "徳島県",
   "region": "四国地方",
   "capital": "徳島",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 16.7,
-    "temp_max": 22.1,
-    "temp_min": 16.4,
-    "precip_prob_max": 94,
-    "precip_sum": 0.3,
-    "wind_speed": 4.6,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 17.9,
+    "temp_max": 18.0,
+    "temp_min": 12.4,
+    "precip_prob_max": 37,
+    "precip_sum": 0,
+    "wind_speed": 15.0,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 19.9,
-        "weather": "快晴",
-        "precip_prob": 94
+        "temp": 17.9,
+        "weather": "晴れ",
+        "precip_prob": 29
       },
       {
         "time": "03:00",
-        "temp": 17.9,
-        "weather": "快晴",
-        "precip_prob": 6
+        "temp": 17.1,
+        "weather": "晴れ",
+        "precip_prob": 4
       },
       {
         "time": "06:00",
-        "temp": 19.1,
-        "weather": "快晴",
-        "precip_prob": 92
+        "temp": 14.6,
+        "weather": "曇り",
+        "precip_prob": 2
       },
       {
         "time": "09:00",
-        "temp": 19.5,
-        "weather": "弱い霧雨",
+        "temp": 14.3,
+        "weather": "曇り",
         "precip_prob": 25
       },
       {
         "time": "12:00",
-        "temp": 22.1,
-        "weather": "晴れ",
-        "precip_prob": 22
+        "temp": 14.3,
+        "weather": "曇り",
+        "precip_prob": 37
       },
       {
         "time": "15:00",
-        "temp": 19.8,
-        "weather": "晴れ",
-        "precip_prob": 6
+        "temp": 14.1,
+        "weather": "曇り",
+        "precip_prob": 22
       },
       {
         "time": "18:00",
-        "temp": 17.7,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 13.7,
+        "weather": "曇り",
+        "precip_prob": 6
       },
       {
         "time": "21:00",
-        "temp": 16.7,
+        "temp": 12.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 10
+        "precip_prob": 0
       }
     ]
   },

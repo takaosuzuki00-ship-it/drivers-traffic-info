@@ -1,74 +1,69 @@
 {
-  "generated_at": "2026-12-08T21:04:52.533935",
+  "generated_at": "2026-12-09T00:04:51.091503",
   "pref": "佐賀県",
   "region": "九州・沖縄地方",
   "capital": "佐賀",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 15.4,
-    "temp_max": 21.1,
-    "temp_min": 13.8,
-    "precip_prob_max": 100,
+    "temp_now": 14.3,
+    "temp_max": 15.8,
+    "temp_min": 12.4,
+    "precip_prob_max": 41,
     "precip_sum": 0,
-    "wind_speed": 8.3,
+    "wind_speed": 7.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 21.1,
-        "weather": "晴れ時々曇",
-        "precip_prob": 100
+        "temp": 14.3,
+        "weather": "晴れ",
+        "precip_prob": 2
       },
       {
         "time": "03:00",
-        "temp": 19.1,
-        "weather": "晴れ時々曇",
-        "precip_prob": 8
-      },
-      {
-        "time": "06:00",
-        "temp": 17.6,
-        "weather": "晴れ",
-        "precip_prob": 0
-      },
-      {
-        "time": "09:00",
-        "temp": 17.9,
+        "temp": 13.1,
         "weather": "晴れ時々曇",
         "precip_prob": 2
       },
       {
+        "time": "06:00",
+        "temp": 12.9,
+        "weather": "曇り",
+        "precip_prob": 8
+      },
+      {
+        "time": "09:00",
+        "temp": 13.8,
+        "weather": "曇り",
+        "precip_prob": 29
+      },
+      {
         "time": "12:00",
-        "temp": 21.0,
-        "weather": "晴れ",
-        "precip_prob": 12
+        "temp": 15.5,
+        "weather": "曇り",
+        "precip_prob": 20
       },
       {
         "time": "15:00",
-        "temp": 19.6,
+        "temp": 15.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 41
+      },
+      {
+        "time": "18:00",
+        "temp": 13.9,
         "weather": "晴れ時々曇",
         "precip_prob": 14
       },
       {
-        "time": "18:00",
-        "temp": 17.4,
-        "weather": "曇り",
-        "precip_prob": 39
-      },
-      {
         "time": "21:00",
-        "temp": 15.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 10
+        "temp": 12.8,
+        "weather": "晴れ",
+        "precip_prob": 2
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月8日（火）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWmhVUlBIdS0zTXlFQlUzMmo0SDdZSkhZSjlLRkx6UVd1QmlPVHMyZjQtbmo1ODdrTTAtSV9Qc29oUHl2RjItblpxYjV0ZkpXX0RxeWFVT0o5ZjVaWkRYdVotc1UyT28?oc=5",
-      "date": "Mon, 07 Dec 2026 20:02:00 GMT"
-    },
     {
       "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IbUV5X3IxaWhKekZYaWxEYkp6SExWUURaTmN0NkoxRHhjdmQ3YnZUQjcwUE42bFRVLWR1Q3RFLTJ4R3pWdHJHTjFrVWJEdU43Y0F3OTMwMFd3QzV3aURhQlNuci1HbEE?oc=5",
@@ -88,6 +83,11 @@
       "title": "佐賀県下一斉飲酒運転取り締まり 夜間に県内12カ所で、摘発はゼロ 福岡・海の中道大橋3児死亡事故20年で実施",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kTDJ5S2J0OGR2Q3B2N3owelpsc3kwdmJVZEZXYmtWbmZ0ckpOYWdtbGN4clFxd3ZWZDgxaW9FUGpEb1Y0ZGdvdm1Tek5PUk5Eb0FmSEtR?oc=5",
       "date": "Wed, 26 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "検問で酒の臭い、車内にこもって飲酒検知を５０分拒否…助手席側の窓ガラス割って２２歳女の容疑者逮捕",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52TXZES0NONWlXQUJwWEpaX3dIWkc1RVU1Z185RG4tc2U0czJTa3ZUOGoteW1MUU5Na0pUdktPbzBrazRUZ1Q4czJEWnROUjZVSE5uYmdlT3duRk5za1kzR2lYTHlDbXpIWUI5TVpkclVHQQ?oc=5",
+      "date": "Tue, 25 Aug 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -102,19 +102,19 @@
       "date": "Tue, 08 Dec 2026 08:15:00 GMT"
     },
     {
+      "title": "実物大に近い警察官の幕「見守りポリス」がお目見え 佐賀県警、県内24カ所で交通事故抑止へ | 行政・社会 | 佐賀県のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UEJWcGNuTDEwSGNiMFl6MDZLRWVud1lUT0hwZ2o0X3c3eG1ZWHFqQUlsZ3cwMm5kYWhqQzl4blhnSFNGN2ZaTmlaa3V1cGpmZmpMNTN3?oc=5",
+      "date": "Tue, 08 Dec 2026 12:40:00 GMT"
+    },
+    {
       "title": "電信柱に「見守りポリス」 24時間勤務で事故防止 佐賀県内24カ所に設置",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZTZUUm9SXzdJeTJNU1h5dUw3S0h5dThSWk8yQzVxbXBhQkJndklFYjBGS2hOaVM4emJRaDdLVnVKcjVhMVZubmRycmRXYm12UGIyckJ5b2N0NmFHM2lOMmp5Rk9femlyeG83Rk9R?oc=5",
       "date": "Tue, 08 Dec 2026 02:46:00 GMT"
     },
     {
-      "title": "年末年始に向け事故防止を強化 佐賀北署で「警戒始め式」 パトカーや白バイなど約30台がパトロールへ",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtMEh1cVc3SlZPM2hleFFoVHlacFQ1bjdkNElVbW9DbDhKcnZsVWo5U3ZSM2k1OWw0ZTJYYkttaFJ2dHNKZ1VERWJkdTdQX2xQaWtTQzdn?oc=5",
-      "date": "Tue, 01 Dec 2026 11:40:00 GMT"
-    },
-    {
-      "title": "交通事故の現場で救急車が不具合、搬送32分遅れる 業者の点検作業が原因か 佐賀県白石町（佐賀新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NDFRWmZOS2NFS0hzZ0k1WmdhMk9iZXdxX3lQV2xIQTZtdm1Ta0FLZm9zQWhqU0VIX0l6YlFXdWFmVDktcEkwVDF2TmRhUDdvZ2pHY01DYjJCUWtBYTlOQjQzbXU0RnA0MjFMRV85QnJ3YTMzZG0wMG5sQVpHYkU?oc=5",
-      "date": "Fri, 04 Dec 2026 23:12:20 GMT"
+      "title": "電信柱に「見守りポリス」 24時間勤務で事故防止 佐賀県内24カ所に設置（KBC九州朝日放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d19SMEU4RDU5akk5NjdqaEliaUF5NG42ZzdZeGx2TWpEVElOR3Z2bnNXa2pHQ0NjLXk4Z0hRVHc4VHJ1STQ2d2QzeTdCQmhWR1BWbkxyZE5DZVM5WjVHV3QwOF82V25Rd0pLYXZyYmM1bDhtcUtxWlg0NXp2SGs?oc=5",
+      "date": "Tue, 08 Dec 2026 03:30:03 GMT"
     }
   ],
   "official_links": [
