@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-08T09:07:00.444050",
+  "generated_at": "2026-12-08T12:03:58.658517",
   "pref": "鹿児島県",
   "region": "九州・沖縄地方",
   "capital": "鹿児島",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 21.5,
+    "temp_max": 22.9,
+    "temp_min": 18.0,
+    "precip_prob_max": 99,
+    "precip_sum": 5.5,
+    "wind_speed": 12.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 22.9,
+        "weather": "霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "03:00",
+        "temp": 21.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 47
+      },
+      {
+        "time": "06:00",
+        "temp": 20.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 20.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "12:00",
+        "temp": 21.5,
+        "weather": "曇り",
+        "precip_prob": 20
+      },
+      {
+        "time": "15:00",
+        "temp": 20.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 35
+      },
+      {
+        "time": "18:00",
+        "temp": 19.3,
+        "weather": "霧雨",
+        "precip_prob": 94
+      },
+      {
+        "time": "21:00",
+        "temp": 18.7,
+        "weather": "晴れ",
+        "precip_prob": 88
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "鹿児島県下一斉飲酒運転取締りで16件摘発 酒気帯び運転2件、速度違反5件など 県警「取り締り強化していく」",
@@ -19,6 +78,11 @@
       "title": "【写真】今月始まった自転車「青切符」制度、鹿児島県内で初摘発――ながら運転と一時不停止 指導・警告は400件以上",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PUWFxTFpnbmdWbnlubXNQQzAtWE5KVmlTQjR6Z3JBSmRCb3lsOEt4YTBQT1lycmlxbFN2ek9JVXMxSURNWFlFcm9UamVtZlRsS0lfQ0FB?oc=5",
       "date": "Tue, 28 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "title": "国内最大スカウトトップを逮捕 鹿児島・奄美で確保、暴排条例違反容疑―グループ全容解明へ・警視庁",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKYU82WUs0aEw2cGJYX0R0eEpVdC1RaHJsZkQxeEQyVXgzX1oyUDBkSEhKeVhEUDJGUEFsaWFJaFdiOVhRT0l1UW5JTkktTWlkRGFodXlWRTE5Rjh5UURXOF9Hdw?oc=5",
+      "date": "Tue, 27 Jan 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -28,19 +92,19 @@
       "date": "Fri, 04 Dec 2026 01:24:00 GMT"
     },
     {
+      "title": "交通死亡事故多発警報の発令について",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV25KSEMtQndaUnVyLVBDZEtNMktRSHd0VjJ5RzEyT0ptNEtaYUxxaExNLUJ0a3hWeHdvQmtHRUFseGVKM2haTVZaSldpQjJOUEl5aWNlcFZ0SmlsVkhnZEpubUVzVWNkeGVuUnd6cjYxUGM0bDhWQlZYbjY4Y3hTbGlENWlxdw?oc=5",
+      "date": "Tue, 30 Jun 2026 07:00:00 GMT"
+    },
+    {
       "title": "濃霧の東九州道で車10台絡む事故 2人搬送 約5時間にわたり通行止め 鹿児島・曽於市",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE13eFV4YV91VENTQTBPZjMtU2NXNlhidTFfaUIySkozVTMzbXA1NXFjS0dyWnBPLXAxUVRnSTNxUktxQ2hGQVZYRzB4dmdqQ01wSWs3YlFIX2NFUXV2NlNEeXZmWkNweGVFdm95SzNxQXJvdDV0QUluVmtyVzlpNzQ?oc=5",
       "date": "Fri, 04 Dec 2026 09:49:01 GMT"
     },
     {
-      "title": "令和8年度「年末年始の交通事故防止運動」の実施について",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUJrMG9yc01RcVJxOERvUXZTdjA5UXZYLWQzQTdEOVpHY3BaWldQS2xKTlIxbVVDV2xSOXZmNTVPVkxoQk5fZkZuM0ZOSTh4TUxzRXRzdlAweHhkcGJ2SERldl92dG5sTGN0d01sejNjdHZ2WXo0TTNBMmNEbDhPdkRzVEhKR2dwRlZsRTUtVmI4MFVnTWVF?oc=5",
-      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "4か月で3人死亡…登山シーズンに相次ぐ事故 登山ガイドが注意喚起「体を3点で支え登るとより安全」 鹿児島（MBC南日本放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TMkNJVkNQSFpBa3dQWWNTQV9QTE5vWDZwWXk5X19OWkJuM2pQd3R3M3d1UExOS0pEYzRJcG96NF9LeXFfd0VzZjJoYTlTSGxYU1pmLWN1QVJKUllNV1RhNkhKM0dqZ09YdkJZSFpDYzRVWkZfU3g4ampkdVpJdzQ?oc=5",
-      "date": "Mon, 30 Nov 2026 10:50:26 GMT"
+      "title": "軽乗用車がのり面に衝突 運転手の男性（72）死亡 現場にブレーキ痕なし 鹿児島（MBC南日本放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FMDd1NE1sWUMzbnNfMDlIdDU5dVEySVdJYjQzSGdfOWs5MXA0c0ZicGRkdE1abjRmeTF4U0tCMWNCNGU0Q0lYSnNYNTJ4Y2ttdEttSFBvOVFzLWNYMWJ2clV2MkhPcVdNM19YajM1aGtHbG5DVkNxeDN0d1d1dzQ?oc=5",
+      "date": "Thu, 03 Dec 2026 03:09:16 GMT"
     },
     {
       "title": "電柱に衝突、77歳男性死亡 鹿児島県志布志市",
