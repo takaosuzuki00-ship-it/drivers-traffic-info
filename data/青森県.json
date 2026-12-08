@@ -1,94 +1,100 @@
 {
-  "generated_at": "2026-12-09T00:01:24.012127",
+  "generated_at": "2026-12-09T03:01:22.604608",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 4.9,
-    "temp_max": 5.3,
-    "temp_min": -0.1,
-    "precip_prob_max": 88,
-    "precip_sum": 0.5,
-    "wind_speed": 9.8,
+    "temp_now": 3.9,
+    "temp_max": 5.5,
+    "temp_min": -0.2,
+    "precip_prob_max": 100,
+    "precip_sum": 0.3,
+    "wind_speed": 6.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 4.9,
+        "temp": 5.4,
         "weather": "弱い霧雨",
-        "precip_prob": 84
+        "precip_prob": 100
       },
       {
         "time": "03:00",
-        "temp": 3.4,
+        "temp": 3.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 73
+        "precip_prob": 96
       },
       {
         "time": "06:00",
         "temp": 3.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 16
+        "precip_prob": 49
       },
       {
         "time": "09:00",
-        "temp": 3.7,
+        "temp": 3.5,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 10
       },
       {
         "time": "12:00",
-        "temp": 5.3,
+        "temp": 5.5,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 3.9,
+        "temp": 4.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 4
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 1.6,
+        "temp": 1.8,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 0.3,
+        "temp": 0.2,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 18
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "七戸町長と町議を公職選挙法違反の疑いで書類送検 去年の町長選挙巡り事前運動などの疑い",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGZFWmdnVmhxakJpdFlYN19DTGw4TVJ1RFotUnM4azY2eU1oTGxJWFFmQ3dHeml1LUlsSXZnSFN1eWFEdW1oeUJzNzV5WWNkRnhiVXFqS1Ryc3d2WFEwdHQ5QjVCSTNsOVJqOFNwb1BCdm9aSk51ZldveXliZDZyamlINmhDVGha?oc=5",
+      "date": "Mon, 07 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "上海市トップを調査 重大な規律違反の疑い～中国国営メディア 中国共産党幹部の失脚相次ぐ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HbENSYzYzUGNURDNWX2xacFQwbXl1N0ZYVHQ3SWgwLW81aVVFVmF6WkZQZ3NDSTRYTnZwYnlRWV9tR05RVXROeGw4OA?oc=5",
+      "date": "Tue, 24 Nov 2026 16:35:57 GMT"
+    }
+  ],
   "accident_news": [
     {
-      "title": "原付スクーターと衝突 85歳の女性が重傷 青森県・三沢市（青森放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRZ2JwTkE5b2NYNDRjc2RlUzlRa2prSkZPUkJvVkVicnVGZmozbzZKZ21VWkhreEd6Z1ZKU1lhdFlHQjcwQ2ItWHpPTmpUcGpSS0ZQMmxUdG1rVG1Vd0NwcE50VHgyYjE2ZGRJN2dBc21FSjVFbnJqY0JGUDlZQms?oc=5",
-      "date": "Sun, 29 Nov 2026 01:10:00 GMT"
+      "title": "「私的な訓練」に参加の弘前駐屯地所属の20代の男性3等陸尉が死亡 遺体は全身に傷 竹刀などを使って暴行を受けた可能性も… 警察が傷害致死容疑などを視野に捜査（ＡＴＶ青森テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUi1LTG83LUN0bEpsZDF1bWhLRWllc0M4cHg3Y2pBVnpCZEJ3YXdLQWY1UHFlOXN3bXBTYzJQM2VnM1Q0Vm1NcVp0SzVtSV9xSWhwV213ekdtdEhRVnE1dWFpdmgtRnVwMWVRLUgwTXRfVVh6STlWQTNaeHBjUXM?oc=5",
+      "date": "Tue, 08 Dec 2026 13:00:32 GMT"
     },
     {
-      "title": "7人死傷の交通事故発生など“事故多発交差点”に信号機設置 運用はじまる 「信号が設置されたからと言って事故がなくなるわけではありません」町は引き続き事故防止のため取り組み継続の考え 青森県六戸町 | 青森のニュース│ATV NEWS│青森テレビ (1ページ)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15RkowNUV6cHY2VWdEQUd4cUtjMldzd1FNZlotYkZ3T01hYjV1a1dweGlQNWxGU3Q5bTFlYmowMmtzNWR0U0xSUG1QdmVTbjFMVHBHbEc1UlU0Tjk1NmN0MjlETjB3TUE?oc=5",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+      "title": "八戸死亡ひき逃げ関与か 無免許運転疑いで男逮捕 死亡ひき逃げ事件に関与したとみられる黒のハッチバックタイプの乗用車と無免許運転していた車が同じ車種",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVi1aLWxEYTlXbWZHdHpqN2o3UzFyWHFwRGZ0VVRyOTJDZXJCZ2lWMDU4WWxfYWk0aTZzQmRlcXhtdnR4VEhyVG9yV2RRc1pmMnFYT2dZUUlLMnZlRHNHLXFyb0U2WDhZd0JNYXV0YUhGZC16d21jcXlWYS1hVHVGaDc0WTYwUTg?oc=5",
+      "date": "Sat, 05 Dec 2026 03:11:00 GMT"
     },
     {
-      "title": "「高齢者の事故防止を徹底」青森市で交通安全県民大会を開催 今年の死者24人のうち6割超が65歳以上",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFZSWWR4UjdyN285Y29qVHZWTHdrdU1ZVzVKOFIzTWljN2wxbjUxNmVZdEVyb250UmpUbnRSOUxzSURJVEhJVjBjdkF5YUNSY1FSd01DTTRPWUVtLXFMdUwxNE5vcWhmMGJjSU94c29QVnNHQ1U5d1dFb0hyZzEtSS1pRkFiWjA?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+      "title": "農業高校の牛舎死亡事故で県に1億1千万円余の賠償命令 青森",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByRWRieFZHTGMycWFBaTBFMzRucFN6cXg1UmtjaWFoVVJzdFVsYnY3RmFsa3MwazRCb052ZFNDWkJvRHRXSHFFQWdZMU1XVXgwcGY5WlRlUUdKVXNzNHBB?oc=5",
+      "date": "Thu, 03 Dec 2026 09:16:00 GMT"
     },
     {
-      "title": "八戸でひき逃げ 女性重体｜青森ニュース｜Web東奥",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43c005Tm1KWDNLLURBdW1MU1lDTG5TaHFuMWpQUVFJNjllQ0Q0djNpa2hPR2U3UUJuR1dGMUNlYkptQS04bWZEVXNJdkNPQkxuV2lFaS15QXk?oc=5",
-      "date": "Sun, 22 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "消えた車線標示で交通事故　青森県、和解で解決金支払いへ",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DZ0hFMkFUc1lXUmVIQ0tEdE81TkU4d1dLcm9mWjBzcmRWWi1NU1Nja3gzU3VjdTdINkoxVlVrc3J4d0FrdC0ybVR1TmYyVHM0d2xiZFBncE1aNmkwamdKeWt6bEYxYlQ0RVp2eHpObVhuNHNDNlpnM1Bxa9IBgAFBVV95cUxPTmdham8takU5MlZuVlV4VkswdzBFZkRrdHFJSVNmTG82d0FpMDBWRWY5Q2hfLUlNWHZFSlNPNmZRUEJndnBXWldpYmNSX0VjZEZuRkl2YWZWVFZTSTdGZDJEVGFDbWh3XzBtX0huT0s5VWtEYklPT3ZHdUVuOWhUMQ?oc=5",
-      "date": "Fri, 20 Nov 2026 08:00:00 GMT"
+      "title": "【速報】死亡ひき逃げ事件に関与か 無免許運転の男を逮捕 青森・八戸市",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzdXlfSUI0SXpWYno0RkRyMmlxb3BVMXFXU0dtei1lWkxKNmdFT1puRVNYb3ZNYS1hSFhZWkg5c1FGcmFoajBZQXAxcXBLSzJTVmg4UEVUMA?oc=5",
+      "date": "Sat, 05 Dec 2026 01:14:00 GMT"
     }
   ],
   "official_links": [
