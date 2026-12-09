@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-09T06:03:32.900120",
+  "generated_at": "2026-12-09T09:03:52.923378",
   "pref": "山口県",
   "region": "中国地方",
   "capital": "山口",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 14.2,
+    "temp_now": 14.1,
     "temp_max": 15.0,
-    "temp_min": 11.2,
-    "precip_prob_max": 34,
+    "temp_min": 10.9,
+    "precip_prob_max": 71,
     "precip_sum": 0,
-    "wind_speed": 6.8,
+    "wind_speed": 9.2,
     "hourly": [
       {
         "time": "00:00",
         "temp": 15.0,
         "weather": "曇り",
-        "precip_prob": 8
-      },
-      {
-        "time": "03:00",
-        "temp": 14.1,
-        "weather": "曇り",
         "precip_prob": 12
       },
       {
+        "time": "03:00",
+        "temp": 14.4,
+        "weather": "曇り",
+        "precip_prob": 10
+      },
+      {
         "time": "06:00",
-        "temp": 14.2,
+        "temp": 14.1,
         "weather": "晴れ時々曇",
-        "precip_prob": 27
+        "precip_prob": 39
       },
       {
         "time": "09:00",
-        "temp": 14.2,
-        "weather": "晴れ",
-        "precip_prob": 33
+        "temp": 14.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 35
       },
       {
         "time": "12:00",
-        "temp": 14.3,
+        "temp": 13.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 33
+        "precip_prob": 55
       },
       {
         "time": "15:00",
-        "temp": 13.0,
+        "temp": 12.6,
         "weather": "曇り",
-        "precip_prob": 25
+        "precip_prob": 71
       },
       {
         "time": "18:00",
-        "temp": 11.9,
+        "temp": 11.5,
         "weather": "曇り",
-        "precip_prob": 16
+        "precip_prob": 47
       },
       {
         "time": "21:00",
-        "temp": 11.4,
+        "temp": 11.1,
         "weather": "曇り",
-        "precip_prob": 14
+        "precip_prob": 10
       }
     ]
   },

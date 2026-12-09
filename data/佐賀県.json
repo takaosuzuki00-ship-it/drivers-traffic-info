@@ -1,69 +1,74 @@
 {
-  "generated_at": "2026-12-09T06:03:57.366009",
+  "generated_at": "2026-12-09T09:04:16.664405",
   "pref": "佐賀県",
   "region": "九州・沖縄地方",
   "capital": "佐賀",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 12.7,
-    "temp_max": 15.4,
+    "temp_now": 13.5,
+    "temp_max": 15.2,
     "temp_min": 12.5,
-    "precip_prob_max": 41,
+    "precip_prob_max": 55,
     "precip_sum": 0,
-    "wind_speed": 4.0,
+    "wind_speed": 2.8,
     "hourly": [
       {
         "time": "00:00",
         "temp": 14.3,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 12.9,
-        "weather": "晴れ",
-        "precip_prob": 2
+        "temp": 13.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 12.7,
-        "weather": "曇り",
-        "precip_prob": 8
+        "temp": 12.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
       },
       {
         "time": "09:00",
-        "temp": 13.2,
+        "temp": 13.5,
         "weather": "曇り",
-        "precip_prob": 29
+        "precip_prob": 47
       },
       {
         "time": "12:00",
-        "temp": 14.3,
+        "temp": 14.4,
         "weather": "曇り",
-        "precip_prob": 20
+        "precip_prob": 14
       },
       {
         "time": "15:00",
         "temp": 15.1,
         "weather": "曇り",
-        "precip_prob": 41
+        "precip_prob": 53
       },
       {
         "time": "18:00",
-        "temp": 13.7,
+        "temp": 13.6,
         "weather": "晴れ時々曇",
-        "precip_prob": 14
+        "precip_prob": 45
       },
       {
         "time": "21:00",
-        "temp": 12.9,
+        "temp": 12.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "precip_prob": 8
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月8日（火）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fWmhVUlBIdS0zTXlFQlUzMmo0SDdZSkhZSjlLRkx6UVd1QmlPVHMyZjQtbmo1ODdrTTAtSV9Qc29oUHl2RjItblpxYjV0ZkpXX0RxeWFVT0o5ZjVaWkRYdVotc1UyT28?oc=5",
+      "date": "Mon, 07 Dec 2026 20:02:00 GMT"
+    },
     {
       "title": "12月3日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IbUV5X3IxaWhKekZYaWxEYkp6SExWUURaTmN0NkoxRHhjdmQ3YnZUQjcwUE42bFRVLWR1Q3RFLTJ4R3pWdHJHTjFrVWJEdU43Y0F3OTMwMFd3QzV3aURhQlNuci1HbEE?oc=5",
@@ -75,19 +80,14 @@
       "date": "Fri, 27 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "「白タク行為」佐賀・江北町の運転手を道路運送法違反容疑で逮捕 県内初",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtLW5BU3dJcDlBaTRhTWszcUhtTUQ1UmM4NWJ0VlZ1RUlSUkxDeElObG94TlpkUk15RnNjZnVJb1NjU0hyNDVHRHRDQkFFMnZUMER4Y3dR?oc=5",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "佐賀県下一斉飲酒運転取り締まり 夜間に県内12カ所で、摘発はゼロ 福岡・海の中道大橋3児死亡事故20年で実施",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kTDJ5S2J0OGR2Q3B2N3owelpsc3kwdmJVZEZXYmtWbmZ0ckpOYWdtbGN4clFxd3ZWZDgxaW9FUGpEb1Y0ZGdvdm1Tek5PUk5Eb0FmSEtR?oc=5",
       "date": "Wed, 26 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "「法定速度30キロ引き下げ」で初摘発 通学路でスピード違反 9月に生活道路のルール変更 熊本",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TYmRwZnAzcWhJMGRJSFVNak93TFNBOXpoMkRKVTBFMEppMHUwbWxRU3I2OEktbGgwX0hOdGZWX1gzVU5FTGtMUGJtNExDNW5RUW9PQlNxWHJ3dw?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+      "title": "「白タク行為」佐賀・江北町の運転手を道路運送法違反容疑で逮捕 県内初",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtLW5BU3dJcDlBaTRhTWszcUhtTUQ1UmM4NWJ0VlZ1RUlSUkxDeElObG94TlpkUk15RnNjZnVJb1NjU0hyNDVHRHRDQkFFMnZUMER4Y3dR?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -102,6 +102,11 @@
       "date": "Tue, 08 Dec 2026 08:15:00 GMT"
     },
     {
+      "title": "佐賀県警：交通事故多発地点の柱に「見守りポリス」…夜でもライトに反射「警察官がいるように見える」",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01OG95M2pURFNYWmc2S2U4RjZDazM4SG5tOGxWeEl5OUZEQVhYdklVeG9DRDJUTDhGc3NjaVFNcFlWOTQwT2p1U1lyQnZLclZPUzhzTnpLNG5RQmpvWkVhY3JUWDRCZw?oc=5",
+      "date": "Tue, 08 Dec 2026 23:14:00 GMT"
+    },
+    {
       "title": "実物大に近い警察官の幕「見守りポリス」がお目見え 佐賀県警、県内24カ所で交通事故抑止へ | 行政・社会 | 佐賀県のニュース",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UEJWcGNuTDEwSGNiMFl6MDZLRWVud1lUT0hwZ2o0X3c3eG1ZWHFqQUlsZ3cwMm5kYWhqQzl4blhnSFNGN2ZaTmlaa3V1cGpmZmpMNTN3?oc=5",
       "date": "Tue, 08 Dec 2026 12:40:00 GMT"
@@ -110,11 +115,6 @@
       "title": "電信柱に「見守りポリス」 24時間勤務で事故防止 佐賀県内24カ所に設置",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xZTZUUm9SXzdJeTJNU1h5dUw3S0h5dThSWk8yQzVxbXBhQkJndklFYjBGS2hOaVM4emJRaDdLVnVKcjVhMVZubmRycmRXYm12UGIyckJ5b2N0NmFHM2lOMmp5Rk9femlyeG83Rk9R?oc=5",
       "date": "Tue, 08 Dec 2026 02:46:00 GMT"
-    },
-    {
-      "title": "電信柱に「見守りポリス」 24時間勤務で事故防止 佐賀県内24カ所に設置（KBC九州朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d19SMEU4RDU5akk5NjdqaEliaUF5NG42ZzdZeGx2TWpEVElOR3Z2bnNXa2pHQ0NjLXk4Z0hRVHc4VHJ1STQ2d2QzeTdCQmhWR1BWbkxyZE5DZVM5WjVHV3QwOF82V25Rd0pLYXZyYmM1bDhtcUtxWlg0NXp2SGs?oc=5",
-      "date": "Tue, 08 Dec 2026 03:30:03 GMT"
     }
   ],
   "official_links": [
