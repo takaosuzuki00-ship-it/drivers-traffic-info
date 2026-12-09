@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T12:01:12.280224",
+  "generated_at": "2026-12-09T15:02:18.082371",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 4.9,
+    "temp_now": 4.7,
     "temp_max": 5.4,
-    "temp_min": -0.7,
+    "temp_min": -0.1,
     "precip_prob_max": 100,
     "precip_sum": 0.4,
-    "wind_speed": 6.2,
+    "wind_speed": 7.4,
     "hourly": [
       {
         "time": "00:00",
@@ -33,7 +33,7 @@
       },
       {
         "time": "09:00",
-        "temp": 4.1,
+        "temp": 3.7,
         "weather": "曇り",
         "precip_prob": 8
       },
@@ -46,24 +46,29 @@
       {
         "time": "15:00",
         "temp": 4.7,
-        "weather": "曇り",
+        "weather": "晴れ時々曇",
         "precip_prob": 4
       },
       {
         "time": "18:00",
         "temp": 2.7,
-        "weather": "晴れ時々曇",
+        "weather": "晴れ",
         "precip_prob": 12
       },
       {
         "time": "21:00",
-        "temp": 0.5,
+        "temp": 0.7,
         "weather": "晴れ",
         "precip_prob": 31
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQWJsbG9IOS1DaUEtMURaRzJiOFpkOGhUVGtiR0NGNEZaVWxoQmdlZk5iQTdKd3ltU3NSTDNjSzItMjM0SlZzNS1keFlpNnhjRDlFRm0zaTc3TUdyNG1LZm1lLWZUVFZqb2d1TDVYRdIBdEFVX3lxTE5ETzhDaWQyUkVBTFJMbkk3SXgwQ3oxWGpUVHprbUd0MzRxYnRfNUk2SG1DNzFucGtfM0VINjh4Y05DV2dEdnp5SXBVS2Jyd0NTMnBjSGxjOVV0WVV3VnJxX3k5aFBPWlhjbGhKRkU2SFhtMUVQ?oc=5",
+      "date": "Tue, 08 Dec 2026 20:00:00 GMT"
+    },
     {
       "title": "12月9日（水）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aSDZWdmRCNEdiSnBscmhZVGtpSWduMkx2Nll5VlVGOTZ0UnluSDZhNmd5My1jNU1KYzhaZ1ZhVmhFNHhCX1dKUnBwSWMyX19HMFRzT291Q2xpejJ1WFZ6T1dHemFJSFVPUklpYW91VdIBdEFVX3lxTE03MHk5U3FudEg2Tl9UazRNOGpJRWlqZHVyZ3NxUnNRNkllT01rckVxellBUXV0T3NleXRQUUdGWDhXem4yVDRmWmExNUx0MEJZdk16Q01VcDRYZHJJT3I1aE5kek1DRnotUWlmMHB3VVdISWp0?oc=5",
@@ -80,11 +85,6 @@
       "date": "Mon, 07 Dec 2026 20:09:11 GMT"
     },
     {
-      "title": "12月5日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xcHREU2psWFRydzNhUHdscC1rX3doVVZXMkU2Sl9IRjk3czNZTl9YZHdxeVBkZFN0NkxFWFVzWGpBZjhTaUdiMFpGZzlfX2VFNG14Ri15UjgwSWtXXzBCZkRUdWFmRmtybDZaWnNZVdIBdEFVX3lxTE1lX0ZmVE93WkdMZXJFTGRGeTRwemJaQV9qZi1kVTZzZWhRcWFIQThHYXAwQ1JwMWVTZWtBY0loOHlFNFptc0ltMHpsZ05VU0NndDZlYTlzWUpaVWlCUWFncE00VXRZb3FXb09qUDB0TVF6SVRo?oc=5",
-      "date": "Fri, 04 Dec 2026 20:02:00 GMT"
-    },
-    {
       "title": "上海市トップを調査 重大な規律違反の疑い～中国国営メディア 中国共産党幹部の失脚相次ぐ",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HbENSYzYzUGNURDNWX2xacFQwbXl1N0ZYVHQ3SWgwLW81aVVFVmF6WkZQZ3NDSTRYTnZwYnlRWV9tR05RVXROeGw4OA?oc=5",
       "date": "Tue, 24 Nov 2026 16:35:57 GMT"
@@ -92,19 +92,29 @@
   ],
   "accident_news": [
     {
+      "title": "急ブレーキ、急ハンドルは事故のもと 12月11日～20日は冬の交通安全県民運動 青森市で街頭キャンペーン",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXJDZVFWeTNJQVJyb0hfbkVmYk0yN1FueGcyRkZyMWpaLTlZaGM1REM1UzN3RHlTUlhlVXBRRDZ6elhHWEVsdzdQa01NUkc1OGM4T3FCdTVOOE5sZjZJRWYtQ0lNWEw4aXBYVzBZVTNmWkdtSVJxbnQwNnd1VXhHQU1kUnVmUzQ?oc=5",
+      "date": "Wed, 09 Dec 2026 02:57:00 GMT"
+    },
+    {
+      "title": "青森県七戸町の国道で車同士の衝突する事故 １０人けが | 青森のニュース│ATV NEWS│青森テレビ (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14TzM2SWozZTZGU0hpcGlMclNvaE9UUHFmcmxmaDktRmQ1NUNZMFFqMF9QSEpfRWVWakRVUU1sdDd2UkZDdWpaUUpkWkpHVjE4cnFwTG4wS3ZsSnZ6UGlhbFlSSEJpb00?oc=5",
+      "date": "Sat, 15 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "青森市で乗用車と自転車の事故 80代男性 救急搬送 | ABAニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VcHB5QkZwMU8xWUhQRXYxLVgxd2M0YW9YYmhWQnhETkpfX0RwX1lEVnFiUFRuSzdUR2hZVFo2V3ZmNjdqX0xCcklrSUwxbWJwdEk2M1pVbzI?oc=5",
+      "date": "Thu, 29 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "「私的」訓練で死亡した陸自3尉の遺族が9日夜に会見 代理人明かす",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9rUnhIUWFGUkw2THF5bU9KUlZsRUpFUVJid0V0STdrT0pjVF8ybjJ3SVNMMHg1bkF1U29peDAtN25idmdLeG5xWnJkVjNlazZYQlZITVNpc19xWFp1Z2QyYTZ5LV9nRUU?oc=5",
+      "date": "Wed, 09 Dec 2026 02:33:10 GMT"
+    },
+    {
       "title": "「私的な訓練」に参加の弘前駐屯地所属の20代の男性3等陸尉が死亡 遺体は全身に傷 竹刀などを使って暴行を受けた可能性も… 警察が傷害致死容疑などを視野に捜査（ＡＴＶ青森テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5XUi1LTG83LUN0bEpsZDF1bWhLRWllc0M4cHg3Y2pBVnpCZEJ3YXdLQWY1UHFlOXN3bXBTYzJQM2VnM1Q0Vm1NcVp0SzVtSV9xSWhwV213ekdtdEhRVnE1dWFpdmgtRnVwMWVRLUgwTXRfVVh6STlWQTNaeHBjUXM?oc=5",
       "date": "Tue, 08 Dec 2026 13:00:32 GMT"
-    },
-    {
-      "title": "死亡ひき逃げ事件に関与か 無免許運転の疑いで男を宮城県内で逮捕 青森・八戸市",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfcS1xc3M2NHVkLUJXQUhwT3FsQ3didnJHQ2l2Ynd2czgtNXNGempJM0QyYWNfdEZiTm9VOXZ6WHVfNERmYmtUaUwxc19DOHI2dkFrWXhQWGtlVXdXN1lFTUJfZ2U4dEE?oc=5",
-      "date": "Sat, 05 Dec 2026 03:08:00 GMT"
-    },
-    {
-      "title": "【速報】「女性が半分沈んでいる」 川から女性が救助されるもその場で死亡確認 青森市の住宅街を流れる川（ＡＴＶ青森テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPZEJOMk9kTjlRQnltNUt6THVrX0FjLWtpdndlUW9yQmVwaDZsQ0R3ZHIyNTU1VVZqZVByT2tTSjF6X3EtaENYLWhwX2k2NjF6Nm5vblpZbmhFN2JjeGtyYndybXk5QktNbmktSTBPaDVqMmV5VVktTkFqcE5RUW8?oc=5",
-      "date": "Mon, 07 Dec 2026 07:28:13 GMT"
     }
   ],
   "official_links": [
