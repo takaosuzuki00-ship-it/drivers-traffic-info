@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:04:29.041944",
+  "generated_at": "2026-12-09T12:04:42.214286",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
@@ -8,10 +8,10 @@
     "weather": "弱い霧雨",
     "temp_now": 16.7,
     "temp_max": 17.7,
-    "temp_min": 14.0,
-    "precip_prob_max": 100,
+    "temp_min": 14.2,
+    "precip_prob_max": 99,
     "precip_sum": 0.2,
-    "wind_speed": 10.8,
+    "wind_speed": 15.4,
     "hourly": [
       {
         "time": "00:00",
@@ -27,37 +27,37 @@
       },
       {
         "time": "06:00",
-        "temp": 16.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 6
+        "temp": 16.2,
+        "weather": "晴れ",
+        "precip_prob": 25
       },
       {
         "time": "09:00",
         "temp": 16.7,
         "weather": "晴れ時々曇",
-        "precip_prob": 33
+        "precip_prob": 0
       },
       {
         "time": "12:00",
         "temp": 16.7,
         "weather": "曇り",
-        "precip_prob": 18
+        "precip_prob": 31
       },
       {
         "time": "15:00",
-        "temp": 16.0,
+        "temp": 16.4,
         "weather": "晴れ時々曇",
-        "precip_prob": 33
+        "precip_prob": 47
       },
       {
         "time": "18:00",
-        "temp": 14.6,
+        "temp": 14.7,
         "weather": "弱い霧雨",
-        "precip_prob": 98
+        "precip_prob": 88
       },
       {
         "time": "21:00",
-        "temp": 14.4,
+        "temp": 14.5,
         "weather": "曇り",
         "precip_prob": 98
       }
@@ -65,14 +65,19 @@
   },
   "enforcement_news": [
     {
-      "title": "12月6日（日）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUeDZNM282dzEwdV91b0lqeGFYeVNRa1pNTnlIZElLMUl4cWRpVG1ZTk1fRXhBSmZsVFowUjhRWGVlS1RZVkF1RVdoTzFBZ2FtcDNRTllfcFZTZUVnZHQ1X1BLaWVlX3BoTjY0RmdDZ9IBdEFVX3lxTE9yZFZQWVBjSGE5cmQ4ZDBpYlhWOVlIbVYyVmRWd240NDE4SThNQldjci1zNjF4Nms4bjduYjc2c0xTLU42bkpkaDJ1dlY0THNHOHRhcmIyN3gtWUVRRUhvS1RZUTVfUDNja3VqMURHS3FMOTZC?oc=5",
-      "date": "Sat, 05 Dec 2026 20:00:00 GMT"
+      "title": "１２月９日（水）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsSlNLTWRRUVV3bkt3aFFZdmV6bFFkRUhNNEhGTU9TVjRlSlF4eHJHemZpdWszdThGNGtHRHY5djNwRVJHeVZleE5PNzNuRWdoWGZid192ZGsxOVRWeXU1UUhHZ1had0RKYmstTU5wT3dtd9IBd0FVX3lxTE9TZWZVSUlJRFRTNXVLZVlkaUxuQkZhaWNTaHlTQ0hUMm1zcDFrSFBTanlZd3FDd2czUnd3ZVJRZkNwelA1dGNDRVZBOXgwblh0bXFTVEQxc3BjcE9Xa1pzSE1kUmtVck1yMlZIUllocS0zY0hIYnFn?oc=5",
+      "date": "Tue, 08 Dec 2026 20:48:58 GMT"
     },
     {
       "title": "11月30日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wWG1ZbVNoX1hHeDNHTHJNcFZ5QmVxb3JnbFBFbFFwLXFlcWl6X1pKQjc2SFh1WDBNTHlhbjJ6NnV1ZjB1Y2VIa3VPZ0pJeFkwNFJ3ZVc0OC1EdnR0QjYzYy1DN01IR2c?oc=5",
       "date": "Sun, 29 Nov 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月6日（日）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUeDZNM282dzEwdV91b0lqeGFYeVNRa1pNTnlIZElLMUl4cWRpVG1ZTk1fRXhBSmZsVFowUjhRWGVlS1RZVkF1RVdoTzFBZ2FtcDNRTllfcFZTZUVnZHQ1X1BLaWVlX3BoTjY0RmdDZ9IBdEFVX3lxTE9yZFZQWVBjSGE5cmQ4ZDBpYlhWOVlIbVYyVmRWd240NDE4SThNQldjci1zNjF4Nms4bjduYjc2c0xTLU42bkpkaDJ1dlY0THNHOHRhcmIyN3gtWUVRRUhvS1RZUTVfUDNja3VqMURHS3FMOTZC?oc=5",
+      "date": "Sat, 05 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "県内での摘発ゼロ 生活道路30キロ引き下げから1か月 「出会い頭」事故は多発…安全確認を 大分",
@@ -83,11 +88,6 @@
       "title": "れいわ・山本太郎代表、大分市の高速道を時速149キロで走行 速度超過で摘発…罰金9万円、90日の運転免許停止処分",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQbU8zaGYwbnFJWnoyWjlnYWpWQTFqV0ZOT1czUWZ2Vk4tUm5XTnEyWnRCTzdSbTZqNVB6M3JyWDVWUTRDaWVCczFMU2FzU1pFQW1qWDB3?oc=5",
       "date": "Fri, 03 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "title": "速度違反摘発で虚偽書類か 神奈川県警、書類送検へ（共同通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxaVFSOHdOMXhRRWtBTXZRRTdSRVJFT3FFSjBNZnRnM3VJVVpSZ1NuMWRkNW5KdUxHLTh3cjRNY2VSYjAyWmkwb2xpR1doOGY3V3ZLdVFSc3pEWXBkQ0VDa01NVEFNekd0dDc1V3RVd0R5bUpQN3c2NTkwY2VWTGs?oc=5",
-      "date": "Sat, 14 Feb 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [

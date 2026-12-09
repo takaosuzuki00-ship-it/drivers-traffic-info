@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T09:02:25.199334",
+  "generated_at": "2026-12-09T12:02:31.417777",
   "pref": "石川県",
   "region": "中部地方",
   "capital": "金沢",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
+    "code": 51,
+    "weather": "弱い霧雨",
     "temp_now": 10.1,
     "temp_max": 11.3,
     "temp_min": 8.7,
     "precip_prob_max": 100,
-    "precip_sum": 2.9,
-    "wind_speed": 15.8,
+    "precip_sum": 1.7,
+    "wind_speed": 16.5,
     "hourly": [
       {
         "time": "00:00",
@@ -27,39 +27,39 @@
       },
       {
         "time": "06:00",
-        "temp": 10.6,
+        "temp": 10.2,
         "weather": "弱い霧雨",
-        "precip_prob": 98
+        "precip_prob": 100
       },
       {
         "time": "09:00",
+        "temp": 10.3,
+        "weather": "曇り",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
         "temp": 10.1,
         "weather": "弱い霧雨",
         "precip_prob": 100
       },
       {
-        "time": "12:00",
-        "temp": 9.6,
-        "weather": "霧雨",
+        "time": "15:00",
+        "temp": 9.3,
+        "weather": "弱い霧雨",
         "precip_prob": 100
       },
       {
-        "time": "15:00",
-        "temp": 9.1,
-        "weather": "弱い霧雨",
-        "precip_prob": 98
-      },
-      {
         "time": "18:00",
-        "temp": 8.8,
-        "weather": "晴れ時々曇",
+        "temp": 8.7,
+        "weather": "弱い霧雨",
         "precip_prob": 90
       },
       {
         "time": "21:00",
-        "temp": 8.9,
+        "temp": 9.0,
         "weather": "曇り",
-        "precip_prob": 39
+        "precip_prob": 24
       }
     ]
   },
