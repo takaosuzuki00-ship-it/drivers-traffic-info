@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-09T21:03:32.859626",
+  "generated_at": "2026-12-10T00:01:48.522683",
   "pref": "山形県",
   "region": "東北地方",
   "capital": "山形",
   "weather": {
     "code": 53,
     "weather": "霧雨",
-    "temp_now": 3.2,
-    "temp_max": 7.9,
-    "temp_min": 2.3,
-    "precip_prob_max": 100,
-    "precip_sum": 3.8,
-    "wind_speed": 4.1,
+    "temp_now": 2.4,
+    "temp_max": 5.4,
+    "temp_min": 0.2,
+    "precip_prob_max": 96,
+    "precip_sum": 2.2,
+    "wind_speed": 5.0,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 7.9,
+        "temp": 2.4,
+        "weather": "晴れ",
+        "precip_prob": 14
+      },
+      {
+        "time": "03:00",
+        "temp": 1.2,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
-        "time": "03:00",
-        "temp": 7.3,
-        "weather": "晴れ",
-        "precip_prob": 6
-      },
-      {
         "time": "06:00",
-        "temp": 5.9,
-        "weather": "弱い霧雨",
-        "precip_prob": 16
+        "temp": 0.4,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 5.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 73
+        "temp": 1.9,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 5.1,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 4.5,
+        "weather": "晴れ",
+        "precip_prob": 2
       },
       {
         "time": "15:00",
         "temp": 5.0,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "weather": "晴れ時々曇",
+        "precip_prob": 67
       },
       {
         "time": "18:00",
-        "temp": 4.4,
+        "temp": 3.5,
         "weather": "弱い霧雨",
-        "precip_prob": 100
+        "precip_prob": 94
       },
       {
         "time": "21:00",
-        "temp": 3.2,
-        "weather": "晴れ",
-        "precip_prob": 88
+        "temp": 3.0,
+        "weather": "弱い霧雨",
+        "precip_prob": 94
       }
     ]
   },
@@ -90,33 +90,7 @@
       "date": "Thu, 10 Sep 2026 07:00:00 GMT"
     }
   ],
-  "accident_news": [
-    {
-      "title": "車3台が絡む事故で4人死傷 31歳男を過失運転傷害の疑いで現行犯逮捕 男が赤信号を見落としたか（山形・鶴岡市）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kaUdqVEpFTm1RaVpDYkVUV01pNHhPMmhXcDFqOXpFY1FROFAxR0R0QUhCNWFmaDdUdExnTmVJNC1aR2M5MDRPMVU3cmVkVnFqUWxKQVk4QkZSMHFLNHBTeDNQTm1iUnM?oc=5",
-      "date": "Tue, 06 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "交通事故乗り越え好演誓う ファイナル初出場ゆなすみ",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZFJQTjlWU3N3SGJRNWRQSUhWYnRJaC03bzl4bkVjLWZfYXFwdVRFbnJzS25LdjJYQlB2VlNoQ1daRnlJZUVMbEFLY0Vsb3BjY1VsUGhKSDFWZ3p4MEplRkFQbFVsM2kxRVNkbG9pcWxhU0tJMTdweXhsbUlDbE13b3RzNlROUU5H?oc=5",
-      "date": "Tue, 08 Dec 2026 08:55:00 GMT"
-    },
-    {
-      "title": "山形県庁前で高速バスと乗用車が衝突 通勤ラッシュの時間帯の事故（山形）（テレビユー山形）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rUk96T0lpQlFTWXFfbjk5YnhJMGtVS09yXzE0dG1McWdhWmNzd2oyLTRWYmhZUTZrUFV6ajNIdU9SZVZKM3R5ZWFFYkd5SGpZUFBDdlpnWGlvMFJwaFpDVWJ0eFg5R1ZVc1ZodmlfSDMybERVQzlVbjRnYkJPVEk?oc=5",
-      "date": "Thu, 03 Dec 2026 00:19:12 GMT"
-    },
-    {
-      "title": "「消せない記憶」交通事故で娘を失った母の30年（2026年11月5日掲載）｜YBC NEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaHJTYzRnclRpaUw0dzRhU0lpOEYxeUhvS0tBeFBCY3hDd2dJeDBUbEp5T25jUWlsTUtFa29GOWtOd0g2aURXYzE0ZjB5QXB0c0x2U3VsT05IYV9SRlZpYnhlbkttOWZCeHlyc0xzdGFUTWtjcUw1SHM3UFAtV0dGVjRhTkFXNWM?oc=5",
-      "date": "Thu, 05 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "酒田市で道路を横断中の66歳女性がはねられ死亡（山形）（テレビユー山形）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5uWmVGc2p6SWJfejZGYk05bmM4NlpTWm9ERUFjVDNTX1cxakl2alBBRFJuaUtuWXZsbl9XWnBwYUdPbl82bWNBa3lmb0RoT1R1QWVYdWNPUHh0SDl4TmJYTVNmQTJGWV8yeUJQanRoMnFpYXpTdEVwZW11SkplMDQ?oc=5",
-      "date": "Sun, 06 Dec 2026 01:15:29 GMT"
-    }
-  ],
+  "accident_news": [],
   "official_links": [
     {
       "label": "山形県警察 公式サイトを検索",

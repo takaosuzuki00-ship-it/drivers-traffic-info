@@ -1,96 +1,75 @@
 {
-  "generated_at": "2026-12-09T21:02:58.933950",
+  "generated_at": "2026-12-10T00:01:24.817046",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 0.3,
-    "temp_max": 5.4,
-    "temp_min": -0.2,
-    "precip_prob_max": 100,
-    "precip_sum": 0.4,
-    "wind_speed": 5.2,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": -0.4,
+    "temp_max": 3.1,
+    "temp_min": -1.8,
+    "precip_prob_max": 14,
+    "precip_sum": 0,
+    "wind_speed": 7.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 5.4,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": -0.4,
+        "weather": "快晴",
+        "precip_prob": 14
       },
       {
         "time": "03:00",
-        "temp": 3.9,
+        "temp": -1.1,
         "weather": "晴れ",
-        "precip_prob": 98
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 3.0,
-        "weather": "晴れ",
-        "precip_prob": 51
+        "temp": -1.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 3.7,
+        "temp": -0.6,
         "weather": "曇り",
-        "precip_prob": 8
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 4.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 22
+        "temp": 2.4,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 4.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 20
+        "temp": 3.1,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 2.3,
+        "temp": 1.2,
         "weather": "晴れ",
-        "precip_prob": 6
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 0.3,
-        "weather": "晴れ",
-        "precip_prob": 12
+        "temp": 1.3,
+        "weather": "快晴",
+        "precip_prob": 0
       }
     ]
   },
-  "enforcement_news": [
-    {
-      "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQWJsbG9IOS1DaUEtMURaRzJiOFpkOGhUVGtiR0NGNEZaVWxoQmdlZk5iQTdKd3ltU3NSTDNjSzItMjM0SlZzNS1keFlpNnhjRDlFRm0zaTc3TUdyNG1LZm1lLWZUVFZqb2d1TDVYRdIBdEFVX3lxTE5ETzhDaWQyUkVBTFJMbkk3SXgwQ3oxWGpUVHprbUd0MzRxYnRfNUk2SG1DNzFucGtfM0VINjh4Y05DV2dEdnp5SXBVS2Jyd0NTMnBjSGxjOVV0WVV3VnJxX3k5aFBPWlhjbGhKRkU2SFhtMUVQ?oc=5",
-      "date": "Tue, 08 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "12月7日（月）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tRlVGejVxWlhMM2VvbW1CSnJMOG9iZDhoa0F5LUNlM0pPaE8zVUY4RDdGQmxRWlFHYWZKbkROOHZpQVA0U3RFbU4wbk52djNLQnlLY3dWbVQwTUR5dEdjdDFBZHEzeXZrVWNJS05kUdIBdEFVX3lxTFBUbkhzb3M1NzFIOTZYRWxCaGRPTW9BQUF5TlFaNVkydEVTTkdVRDllOWpLOHZWVXJZMFRxank1M2h5aFd2a0Jqa0JYVHlYOVR3TmE1VnpzYkJPX2NNQTdPT0F4Z2JWSjlycU9uRHB5RG5TMHdC?oc=5",
-      "date": "Sun, 06 Dec 2026 20:11:21 GMT"
-    },
-    {
-      "title": "12月6日（日）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUeDZNM282dzEwdV91b0lqeGFYeVNRa1pNTnlIZElLMUl4cWRpVG1ZTk1fRXhBSmZsVFowUjhRWGVlS1RZVkF1RVdoTzFBZ2FtcDNRTllfcFZTZUVnZHQ1X1BLaWVlX3BoTjY0RmdDZ9IBdEFVX3lxTE9yZFZQWVBjSGE5cmQ4ZDBpYlhWOVlIbVYyVmRWd240NDE4SThNQldjci1zNjF4Nms4bjduYjc2c0xTLU42bkpkaDJ1dlY0THNHOHRhcmIyN3gtWUVRRUhvS1RZUTVfUDNja3VqMURHS3FMOTZC?oc=5",
-      "date": "Sat, 05 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "都道府県警察／10月の公開交通取締り情報更新、重点場所などを取締り",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42U2tVUk9xZFpsSk4xNzdKT1pjbHhNWnZ6di1jYk05MW8zTmZnSVVkQmhSTENWU1BLbEtDa1VuODdsMk11UE16NTN0ZnRSb2t6QksyRw?oc=5",
-      "date": "Thu, 09 Oct 2025 07:00:00 GMT"
-    },
-    {
-      "title": "七戸町長と町議を公職選挙法違反の疑いで書類送検 去年の町長選挙巡り事前運動などの疑い",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGZFWmdnVmhxakJpdFlYN19DTGw4TVJ1RFotUnM4azY2eU1oTGxJWFFmQ3dHeml1LUlsSXZnSFN1eWFEdW1oeUJzNzV5WWNkRnhiVXFqS1Ryc3d2WFEwdHQ5QjVCSTNsOVJqOFNwb1BCdm9aSk51ZldveXliZDZyamlINmhDVGha?oc=5",
-      "date": "Mon, 07 Sep 2026 07:00:00 GMT"
-    }
-  ],
+  "enforcement_news": [],
   "accident_news": [
+    {
+      "title": "「『急』がつく運転をしないことを心がけて」冬の高速道路での事故を防ごうと警察官などがドライバーに安全運転を呼びかけ 青森県内の高速道路と自動車専用道路での冬の交通事故は昨季186件発生（ＡＴＶ青森テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRk1vanpjakNnN3RPNTg4dDNpUUNfMThFd3NSUHY1SkN0Njk4QUVFV05nYnpORkQtS1cyRVBSczdSRTllZzRDdmhNdU1ydVFWQTVLOFg1REYzeF9TcWp1eWcxa0lJVTNEbWdRMUtTdm5mYV90U1dtd0t1YVBTWXM?oc=5",
+      "date": "Wed, 09 Dec 2026 12:12:15 GMT"
+    },
     {
       "title": "急ブレーキ、急ハンドルは事故のもと 12月11日～20日は冬の交通安全県民運動 青森市で街頭キャンペーン",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXJDZVFWeTNJQVJyb0hfbkVmYk0yN1FueGcyRkZyMWpaLTlZaGM1REM1UzN3RHlTUlhlVXBRRDZ6elhHWEVsdzdQa01NUkc1OGM4T3FCdTVOOE5sZjZJRWYtQ0lNWEw4aXBYVzBZVTNmWkdtSVJxbnQwNnd1VXhHQU1kUnVmUzQ?oc=5",
@@ -107,14 +86,9 @@
       "date": "Wed, 09 Dec 2026 02:33:10 GMT"
     },
     {
-      "title": "浜田敬子氏 陸自3尉が私的訓練後死亡、むちや竹刀で集団暴行の疑いに「ただでさえ今、志願者は減って」（スポニチアネックス）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xdXlJZ19CcFNBMTNEMWtFejVqZWlwV2c4cURvTXdKU3NjNTY1dTFfRGRweURtUTdaOHI0VUJwckFTZ3U0WWpSWWFzOGpHb1Rfc1VFV2trMEpQQi1aWjBxd1NCN1VmWnJyLWJ5SkZGV05NeUZLMmlUVVhhckg1RXM?oc=5",
-      "date": "Wed, 09 Dec 2026 01:13:47 GMT"
-    },
-    {
-      "title": "【更新中】「私的な訓練」参加後に陸自男性隊員死亡 松本駐屯地からムチと竹刀押収 指導役の隊員「忍耐力や精神力を鍛えるための訓練」 遺体の全身に傷 兵庫県の会社代表と現役隊員が一方的に暴行か",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00M3Vmdl95dTJJRE1vcDJrVldhUEVub0tmcUhlUlNKV1pqUEo3Y25GQjNsMVVGQ2JMMWYxRFc1OWw5SG9vNHVuQXl1X0djdVZTb1NlT0xZdk82elRpLXM0czlSVWRwWThuN3pTODlIVDc1Zw?oc=5",
-      "date": "Wed, 09 Dec 2026 07:00:00 GMT"
+      "title": "「私的な訓練」 むちと竹刀を押収 弘前駐屯地 陸上自衛隊男性が死亡（ABA青森朝日放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GSWxaR0hJengwTkxtRElHT05SbG5EWklQRDRSTTlRU25Tdm5NUW13blp1R0x1X1RaRGxUX3RpUHRhRnlQMFZ5NGxCbTc5cWlCNFlXNzhCV085dDZ4akNQc3R2ZVcxUUlfZzFoUjk5cDdXN1RqWXNSMHdJVVRvLW8?oc=5",
+      "date": "Wed, 09 Dec 2026 10:45:08 GMT"
     }
   ],
   "official_links": [
