@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-11T21:02:38.908876",
+  "generated_at": "2026-12-12T00:04:43.333874",
   "pref": "栃木県",
   "region": "関東地方",
   "capital": "宇都宮",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 8.0,
-    "temp_max": 12.0,
-    "temp_min": 3.6,
-    "precip_prob_max": 100,
-    "precip_sum": 1.0,
-    "wind_speed": 3.7,
+    "temp_now": 7.4,
+    "temp_max": 12.3,
+    "temp_min": 4.3,
+    "precip_prob_max": 36,
+    "precip_sum": 0.8,
+    "wind_speed": 4.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 3.6,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": 7.4,
+        "weather": "曇り",
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 3.9,
-        "weather": "弱い霧雨",
-        "precip_prob": 35
+        "temp": 6.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       },
       {
         "time": "06:00",
-        "temp": 4.4,
+        "temp": 6.1,
         "weather": "晴れ",
-        "precip_prob": 29
+        "precip_prob": 25
       },
       {
         "time": "09:00",
-        "temp": 6.1,
+        "temp": 7.7,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 35
       },
       {
         "time": "12:00",
-        "temp": 10.2,
+        "temp": 10.8,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 33
       },
       {
         "time": "15:00",
         "temp": 11.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 6
       },
       {
         "time": "18:00",
-        "temp": 10.0,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 6.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 6
       },
       {
         "time": "21:00",
-        "temp": 8.0,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 5.7,
+        "weather": "晴れ",
+        "precip_prob": 4
       }
     ]
   },

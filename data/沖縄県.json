@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-11T21:06:56.657914",
+  "generated_at": "2026-12-12T00:08:45.295806",
   "pref": "沖縄県",
   "region": "九州・沖縄地方",
   "capital": "那覇",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 21.0,
-    "temp_max": 22.3,
-    "temp_min": 20.7,
-    "precip_prob_max": 39,
-    "precip_sum": 0.2,
-    "wind_speed": 15.3,
+    "code": 81,
+    "weather": "強いにわか雨",
+    "temp_now": 20.9,
+    "temp_max": 23.1,
+    "temp_min": 20.4,
+    "precip_prob_max": 47,
+    "precip_sum": 13.0,
+    "wind_speed": 12.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 21.3,
+        "temp": 20.9,
         "weather": "曇り",
-        "precip_prob": 4
+        "precip_prob": 20
       },
       {
         "time": "03:00",
-        "temp": 21.4,
+        "temp": 20.8,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 10
       },
       {
         "time": "06:00",
-        "temp": 20.7,
-        "weather": "曇り",
-        "precip_prob": 0
+        "temp": 21.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 16
       },
       {
         "time": "09:00",
-        "temp": 21.7,
+        "temp": 21.0,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 16
       },
       {
         "time": "12:00",
-        "temp": 21.8,
+        "temp": 23.1,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 2
       },
       {
         "time": "15:00",
-        "temp": 22.0,
-        "weather": "晴れ",
-        "precip_prob": 10
+        "temp": 22.5,
+        "weather": "曇り",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
         "temp": 21.4,
         "weather": "曇り",
-        "precip_prob": 37
+        "precip_prob": 12
       },
       {
         "time": "21:00",
-        "temp": 21.0,
-        "weather": "曇り",
-        "precip_prob": 33
+        "temp": 22.0,
+        "weather": "弱い霧雨",
+        "precip_prob": 27
       }
     ]
   },

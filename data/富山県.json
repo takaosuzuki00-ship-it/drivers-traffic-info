@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-11T21:03:25.642348",
+  "generated_at": "2026-12-12T00:05:24.305825",
   "pref": "富山県",
   "region": "中部地方",
   "capital": "富山",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 9.2,
-    "temp_max": 11.1,
-    "temp_min": 7.7,
-    "precip_prob_max": 100,
-    "precip_sum": 12.2,
-    "wind_speed": 5.2,
+    "code": 55,
+    "weather": "強い霧雨",
+    "temp_now": 8.9,
+    "temp_max": 10.7,
+    "temp_min": 6.4,
+    "precip_prob_max": 94,
+    "precip_sum": 5.7,
+    "wind_speed": 4.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 7.7,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 8.9,
+        "weather": "曇り",
+        "precip_prob": 10
       },
       {
         "time": "03:00",
-        "temp": 7.8,
-        "weather": "霧雨",
-        "precip_prob": 98
+        "temp": 8.2,
+        "weather": "曇り",
+        "precip_prob": 8
       },
       {
         "time": "06:00",
-        "temp": 7.8,
+        "temp": 7.9,
         "weather": "弱い霧雨",
-        "precip_prob": 100
+        "precip_prob": 49
       },
       {
         "time": "09:00",
-        "temp": 8.6,
-        "weather": "弱い雨",
-        "precip_prob": 98
+        "temp": 8.4,
+        "weather": "霧雨",
+        "precip_prob": 45
       },
       {
         "time": "12:00",
-        "temp": 10.8,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": 10.7,
+        "weather": "霧雨",
+        "precip_prob": 76
       },
       {
         "time": "15:00",
-        "temp": 10.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 96
+        "temp": 9.3,
+        "weather": "霧雨",
+        "precip_prob": 94
       },
       {
         "time": "18:00",
-        "temp": 9.6,
+        "temp": 8.9,
         "weather": "曇り",
-        "precip_prob": 29
+        "precip_prob": 49
       },
       {
         "time": "21:00",
-        "temp": 9.2,
-        "weather": "曇り",
-        "precip_prob": 22
+        "temp": 7.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       }
     ]
   },

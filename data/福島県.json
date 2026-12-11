@@ -1,69 +1,95 @@
 {
-  "generated_at": "2026-12-11T21:02:21.590911",
+  "generated_at": "2026-12-12T00:04:22.645265",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 6.0,
-    "temp_max": 7.9,
-    "temp_min": 1.2,
-    "precip_prob_max": 100,
-    "precip_sum": 5.6,
-    "wind_speed": 2.2,
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 5.1,
+    "temp_max": 7.2,
+    "temp_min": 4.5,
+    "precip_prob_max": 62,
+    "precip_sum": 5.1,
+    "wind_speed": 4.0,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 1.2,
-        "weather": "雨",
-        "precip_prob": 100
+        "temp": 5.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 2.1,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": 4.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 2.9,
+        "temp": 5.1,
         "weather": "晴れ時々曇",
-        "precip_prob": 86
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 4.4,
-        "weather": "晴れ",
-        "precip_prob": 39
+        "temp": 6.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
       },
       {
         "time": "12:00",
-        "temp": 7.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 14
+        "temp": 6.7,
+        "weather": "強い霧雨",
+        "precip_prob": 49
       },
       {
         "time": "15:00",
-        "temp": 7.9,
-        "weather": "弱い霧雨",
-        "precip_prob": 24
+        "temp": 7.2,
+        "weather": "霧雨",
+        "precip_prob": 61
       },
       {
         "time": "18:00",
-        "temp": 6.4,
-        "weather": "曇り",
-        "precip_prob": 4
+        "temp": 5.3,
+        "weather": "快晴",
+        "precip_prob": 18
       },
       {
         "time": "21:00",
-        "temp": 6.0,
-        "weather": "晴れ時々曇",
+        "temp": 4.6,
+        "weather": "快晴",
         "precip_prob": 0
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "12月9日（水）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aZFNHQTB4NmNFVmVuMXFSX3YyN1B1UmZpRkVVeTlVUG5XZXUtMnVWdVdiYk1QdjdsVjJ5LUtBVGdsSXN5M2stX19aQ3U2VUk5bm0yZlctbw?oc=5",
+      "date": "Tue, 08 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月10日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vV0QwRURBSENKSjVEX01rM3lwRG5KbzNTcWR1TndYV0YwQXBZM2VvaTh5QldBYUlKeDNoN1hGTTNBbFB6NjZDX0pYUHBWbTgxblkzNnpBc2tYeENvN1hLN1QwTUtfUG1BYWdIaU9TRdIBdEFVX3lxTFAwcU1Pam9pT0Nia2lSc3RVcUM3UW1CLWNWcFdaX1ZpWkc1RXV2bjFaN25PNlVlYzZBNGE5bU1oZktveUdEYURSRkxNNkR3TktQYm84WmF3WGpDZ3lRNzNyTHhDcnViSzBEQnE4RFcwSUZEX2Yz?oc=5",
+      "date": "Wed, 09 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月8日（火）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jVmtTODc4TEdhazktRjd2RVF3dl8tWmdxM3lBQlhXMDJBWmhLcENzbWthOEloUm9hV0U3d2hVd1JVYjRrSE5XdW1ENW9kRU1yVi1tX3pRNGlZRnUxRkdaOWtRbHVjRDgwOFFlS3hOTdIBdEFVX3lxTFBpSlljSEV2SGUtNVdQb1g4SGlBRjhQTVpQcWJhelhtTlRVRllVdTdRengwNzEwbE9vR08zdHBZaFdUX0pHYWtZVTYwaWlPOE9WeUE5MFFWRzQtSlgzZ1ZwM3Qxb294Q0t2cUNSVlM5eFpiaWFu?oc=5",
+      "date": "Mon, 07 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "キプロス、検問所新設合意 国連総長と南北首脳会談:国際",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjOVhTNUFjYXZqeE1wY25uaklOMzRsTVlmTDJGSDFfUks3bnZDQnR4MGhpcmJmWTVhazNLZzBBMFRPMGpHQzlUbmRFY3RvY2FpUkJuZkxERG5xcUtHQzdPMjZuMThSUUhuaUE?oc=5",
+      "date": "Fri, 11 Dec 2026 05:38:00 GMT"
+    },
+    {
+      "title": "国道４号で夜間検問実施 須賀川署",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUWlWdlVEelhiRWFYdWNfRFdPYkRfMmhsalVCZC1UcXM1cXpvUmo4QkZPd0FRZkJzajBtdjE5dkRxbnVkUW1sdjJUV2Z1dEU?oc=5",
+      "date": "Thu, 23 Jul 2026 07:00:00 GMT"
+    }
+  ],
   "accident_news": [
     {
       "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委:福島ニュース",
@@ -76,14 +102,14 @@
       "date": "Thu, 10 Dec 2026 23:52:00 GMT"
     },
     {
-      "title": "福島市の国道115号で交通事故 50代男性が死亡・福島（2026年11月16日掲載）",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlhqRUthTHNIa1BDTE5EMW4xSG1LTEZ0UE4zRWxVZnJjTUZ2X3hJOFUzbGtIYVlTd3YyWHJQc0Nkc2xlTWRYaHdidngxeE80ZVRCMGF5QkhpbnljdUFDVjJjMDUtbWJ6T1NGVmwxSlAzZDYtNGFmOWk1R1lDNjFObGVQMi1NN0E?oc=5",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "交通事故多発7地点に対策 福島県道路環境整備技術調査委 (福島民友新聞)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZUdZYmpGRmxOTG5UMlREd3prazN3SDZVRldDU2VZRWd1RE5UekpRN0FmUGdIdVE0YlBueUluNnVUQVg2cnlZUklQd19hTUpld2JCMXRJS0swcW9HZzEyTHVWbXEtSkRMVzU0dDFaUnd4a1hGNDdjcTRLU1pOYU5abi1Ta2JxQXdZVHRFc3pn?oc=5",
       "date": "Tue, 08 Dec 2026 23:46:35 GMT"
+    },
+    {
+      "title": "福島市の国道115号で交通事故 50代男性が死亡・福島（2026年11月16日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlhqRUthTHNIa1BDTE5EMW4xSG1LTEZ0UE4zRWxVZnJjTUZ2X3hJOFUzbGtIYVlTd3YyWHJQc0Nkc2xlTWRYaHdidngxeE80ZVRCMGF5QkhpbnljdUFDVjJjMDUtbWJ6T1NGVmwxSlAzZDYtNGFmOWk1R1lDNjFObGVQMi1NN0E?oc=5",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委",
