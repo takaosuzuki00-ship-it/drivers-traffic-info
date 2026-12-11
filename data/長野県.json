@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-11T12:02:59.077422",
+  "generated_at": "2026-12-11T15:03:39.497592",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
-  "weather": {},
+  "weather": {
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 8.9,
+    "temp_max": 10.1,
+    "temp_min": 5.8,
+    "precip_prob_max": 100,
+    "precip_sum": 0.7,
+    "wind_speed": 9.5,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 6.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 7.0,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 6.3,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 7.7,
+        "weather": "晴れ",
+        "precip_prob": 41
+      },
+      {
+        "time": "12:00",
+        "temp": 9.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 8.9,
+        "weather": "曇り",
+        "precip_prob": 88
+      },
+      {
+        "time": "18:00",
+        "temp": 7.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 24
+      },
+      {
+        "time": "21:00",
+        "temp": 6.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 53
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "【生活道路の法定速度・30キロに引き下げ】「オービス・速度違反自動取締装置」設置して長野県警が違反の取り締まり「速度抑止によって交通事故をなくす、これが一番のねらい」 | SBC NEWS | 長野のニュース | SBC信越放送",
@@ -21,14 +80,14 @@
       "date": "Fri, 10 Jul 2026 07:37:30 GMT"
     },
     {
+      "title": "キプロス、検問所新設合意 国連総長と南北首脳会談",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaNU9heTZkZnotRVZWOFJTUmRvQUlfczZzM2xjNWxoOGlNQndjNHNfUlFOdVdOSndFYV9qRl9uby1FTU5zc0pSenNRcTdMOERIWkp4WDRCcE1KV19TV0ZTRzRXZ0RfaHdBRG1Z?oc=5",
+      "date": "Fri, 11 Dec 2026 05:38:51 GMT"
+    },
+    {
       "title": "飲酒運転撲滅へ 警察が一斉検問 長野県内での飲酒運転の摘発は300件超 事故は去年より増加 「飲酒運転は犯罪」 自覚を持ってハンドル握って【長野】（テレビ信州）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lhNkV3ZnJyQTQwLXdEUVFjdDNwZUo2ZnRDS0lWTjJlRlNSYml2WFNPeW1OeEljRGJUZkRyc0lpNUd3UkJWNE5qbk9DNFJmTTlDYlpKR0ltcHRMaXltTTM3cGxZNVdZc013Z2ZEOHFFRHFnODRHM2FqWHk5Wnc?oc=5",
       "date": "Thu, 15 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "大阪府警が飲酒運転の一斉検問 阪神高速で７月に起きた死亡事故を受け ４日までに２件の飲酒運転を検挙",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0SUtZU2hWbEpIOVVUSDZUMEJmSk1vdmUyRkIxaWhwVzZpRVM4NmIwc3BFM3FJZEItdVJna2duV1NIbE54Z3MwcC1CV3d2TVdybDdoT0J2ZmNud2tydy1rY0Jn?oc=5",
-      "date": "Wed, 05 Aug 2026 05:53:32 GMT"
     }
   ],
   "accident_news": [
@@ -38,24 +97,24 @@
       "date": "Thu, 10 Dec 2026 01:27:00 GMT"
     },
     {
-      "title": "「私的訓練」で陸尉死亡、居合わせた隊員「いじめのようだった」…背中にえぐられたような痕も",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45ZzZ0dE95TUpNUEZady1nbzI0dkMwZDJDRDJmcHRVaHdNZEZIYkhmbDZFNmltVVBQN3hSNVY5Q3M3akgtUTZNSWNmNEo1dTZmcUxhczRjV2JGQ0xUTXBhVHdaVjJoWTF4aVBkRXBYN2pOdw?oc=5",
-      "date": "Thu, 10 Dec 2026 20:00:00 GMT"
+      "title": "年末の交通事故防止運動(12月1日～31日)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10d2RpYW1ZVjFRQTBNNE8talJmRUlTVUdVV2JCalVhV3AtQi1wT2hST0NuX09Yal9GRmJYZVJ4OThqRW1lc1BNdGtjVEtydUlaaDRWLVJleDNMLUJfWTFFT2tfUEl0amRkM29B?oc=5",
+      "date": "Wed, 25 Nov 2026 01:59:13 GMT"
     },
     {
-      "title": "陸自隊員死亡「私的な訓練」 頭に袋かぶせ尋問に耐える訓練も | NHKニュース | 防衛省・自衛隊、長野県、防衛",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTU0JxRThDREZLc2ZLOWRJX0lvangxLXVtQTUzTFlQQlgtQjJtbGV5MWloNVhKZDdBS2hrdkEwVE9PZlF3ZzVTNVN4MXNCM2VUQnVaT090Qk9xajRoWVF3?oc=5",
-      "date": "Thu, 10 Dec 2026 09:33:00 GMT"
+      "title": "明徳義塾・馬淵監督が一日署長 「交通事故ゼロ、完全試合を」",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sZ09hcVAxNUgyVGp3ZGJZMWltdGRVbGQ5U1pXM2dLZUxBMF9sWS1VM0w3bHJQdl9fa0d2djQyYzJaU19qbHpNd3pyUnpYSEgxWjhyT0ZmYm0wRHM5UElXV3JoNHYxUWZmQmdN?oc=5",
+      "date": "Thu, 10 Dec 2026 09:29:09 GMT"
     },
     {
-      "title": "私的「訓練」参加の3等陸尉が死亡 暴行受けた可能性、長野県警捜査",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qdzlBR1FJbUVNTEk0bHlXQXd1RXBwdlpTYUN2SHpTSFJtZTFGVFB1MEprM1h6NWFXRU40SUpEQjBlU1dwOGhBc0NqLWV4QTROalNQOFZSSEFmcEl1WTRhWUNoY1ZxalE?oc=5",
-      "date": "Tue, 08 Dec 2026 04:58:00 GMT"
+      "title": "車同士が衝突…男が車を残し逃走中 20代女性をドクターヘリで搬送 長野・岡谷市の国道でひき逃げか 逃げた男は黒っぽいパーカー、薄いグレーのズボン、黒いリュックサック姿",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lMHdUa1ZNbGZlTHV0WW1rTVMySjAwTzRJN3lGODhuZkJNZWF0bVd4T3k0SWg4VWhFZnRrRDdLRVVZbEVhNWdRUEFJaDRja1ViOVR1TUE4QWVta2EyMlE?oc=5",
+      "date": "Fri, 04 Dec 2026 09:39:53 GMT"
     },
     {
-      "title": "山中で「私的な訓練」参加の20代男性隊員が死亡 全身に傷…竹刀などで暴行受けた可能性 陸自トップ「事実関係に基づき適切に対応」 長野",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE10eWpQZW5nQWtIYTA0OE5YQ3FGUjd6dnVVZGI5UW5PM2I4V1lzeEx6Q0lHakZEYWl4YW9QR2FrZ2wyS2dneDAtMVBWaXJKeWV3Z3FKNGUwYw?oc=5",
-      "date": "Tue, 08 Dec 2026 09:25:33 GMT"
+      "title": "【更新中】4日間の「私的な訓練」後に陸自隊員死亡 病院からの通報で発覚 遺体の全身に傷、駐屯地からムチと竹刀押収 遺族「毎日とてもつらい」",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE00M3Vmdl95dTJJRE1vcDJrVldhUEVub0tmcUhlUlNKV1pqUEo3Y25GQjNsMVVGQ2JMMWYxRFc1OWw5SG9vNHVuQXl1X0djdVZTb1NlT0xZdk82elRpLXM0czlSVWRwWThuN3pTODlIVDc1Zw?oc=5",
+      "date": "Fri, 11 Dec 2026 03:30:00 GMT"
     }
   ],
   "official_links": [
