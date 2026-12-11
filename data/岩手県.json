@@ -1,13 +1,72 @@
 {
-  "generated_at": "2026-12-11T15:01:42.675676",
+  "generated_at": "2026-12-11T18:01:17.273057",
   "pref": "岩手県",
   "region": "東北地方",
   "capital": "盛岡",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 3.0,
+    "temp_max": 4.9,
+    "temp_min": 0.4,
+    "precip_prob_max": 100,
+    "precip_sum": 16.5,
+    "wind_speed": 4.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 0.4,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 0.6,
+        "weather": "強い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 0.8,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 2.5,
+        "weather": "霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "12:00",
+        "temp": 3.4,
+        "weather": "霧雨",
+        "precip_prob": 84
+      },
+      {
+        "time": "15:00",
+        "temp": 4.9,
+        "weather": "晴れ",
+        "precip_prob": 59
+      },
+      {
+        "time": "18:00",
+        "temp": 3.0,
+        "weather": "快晴",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 2.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
-      "title": "12月11日（金）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aOHRUZ2xVMnFfc1p4VDc5eTlZam1pM3VUYWIzMm1nLWtYOVU4RGs4d0FyWTNzYUNVWGZQZmRrNWdKYXRLM0FvemR2TGRVaGZ0Z2ZUZVcwVFZMUQ?oc=5",
+      "title": "12月11日（金）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LX2RWamZFRmxTaVhOcGtYRUR4X3luYXhWQ0xoVENqOTFLUHRzdElaUk1jMVgzNHE5MWxuZGZKMDhaY194TGhjRHdWWk5qWnVwd3hzNmxOQQ?oc=5",
       "date": "Thu, 10 Dec 2026 20:00:00 GMT"
     },
     {
@@ -17,35 +76,35 @@
     },
     {
       "title": "12月10日（木）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QYTBCVWdMM2E2VmpuMDlsN2FsQXZCOUtXWEdWeVBUTXB5ZS1xQkk0aGpIQmtvaUFRNUtjUzJfd1dnQ2dLRWt3djRqZUc0a2FwaGNDTmRHSQ?oc=5",
+      "date": "Wed, 09 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月10日（木）【岩手県】 日中・夜間の交通取締情報",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tdTVwN1JqNE9tbTdlaUR5bzBPeTN2Q1VNRWdGczVzTl9vY2l2VklmajVfa01MWjhyOVpLMjRFUXRXek8xbWRWU0NNelpQYzlsSXlEYWRDQjE0Tkdob1ZDSFFFT0lvMXQzdFhaU2Q0c9IBdEFVX3lxTE9SaXhvU3dnMU9xWk91NGY1R1Vzak1jeFc2MUQ0cGhncFNsd2NZbXhNanRadFhWdHV1X3F1cW9Fc1RFVFE1R2xmRU9OVGZBWVd2OTJSb1VDMzlFT01NdHpRbkhpc0ZzaktvZVh0bWRoQWwzTm1W?oc=5",
       "date": "Wed, 09 Dec 2026 20:07:13 GMT"
     },
     {
-      "title": "12月8日（火）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZVctRENHS3hKV253ZG50djNyeXNxU1IyN1FMZlJtV2VtU096UGJHMlI2LWlYdGNiRGN5XzlsczlETVR0VUNhUkxjSHFobHRWUzktbGtWMA?oc=5",
-      "date": "Mon, 07 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "12月7日（月）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vMUNMUDVVMXpqcTdWVkdNLWg5U3hYSjRLVWtmNDU4NHY0NnFCZTRFZzRsT3NqbEtnaDRGX01PXzIyZTNPSk5hUzhHZ0tmR1ZESU8xUEtIVFpCaktQMnY4S0F4b1REZFNmalNVMFFFb21ncnd2b3JrbkpzYncwbDQ?oc=5",
-      "date": "Sun, 06 Dec 2026 20:00:35 GMT"
+      "title": "12月11日（金）【岩手県】 日中・夜間の交通取締情報 (IBC岩手放送)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUk0OVpvMGd1aVZvcFQ5TUpiSXViYlpyTXBtS2YwOE5yNUIzOFhSeTcxQVQtRFJTbDdCYWNRWmdFVlZNc0dmNDIwLXFUTW53ZVRQNzI0MC1PTVNoeUhwLTh5UnNsUHE4MUM1MVctWmxKU3B6a1A4cUx3OGduR010QUhFRFpqdURKQTY0a3lR?oc=5",
+      "date": "Thu, 10 Dec 2026 20:55:54 GMT"
     }
   ],
   "accident_news": [
-    {
-      "title": "運転していた男性の死因は『交通事故による頸髄損傷』と判明 東北自動車道の多重事故 岩手県",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0xsb044YXp0NGF5TV84XzZ5M0xySzdvc18tOG1BWFJYWk1ZcTZReW4wT3lSQWR0LWd1bXBhR2F5bzQ0dDdYcTNLa3NnNHJsSGVKYXYwSXlGb1RWY0x5cUJBcTRqQWJ4R3RtU0dMckhhNTF5cWswYlE2T181LVFZSml1T2I3QVk?oc=5",
-      "date": "Thu, 03 Dec 2026 15:00:00 GMT"
-    },
     {
       "title": "国道を渡っていた男性（63）が車にはねられ死亡 現場は信号機ある横断歩道 警察が運転女性に話聞く 盛岡市（IBC岩手放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93VVNoV2JPYWp3SlZPQjVyVURKQUFZTi1oakdFWkJGd0x5b1FSRzFMcEFUVVlzbWFRdXkyWndLc1lMUjFreTNQcWpFUndHUlBYdXRHOUJYZnpUa3h3SVVHX2RhMm1rQ0lJcTlwVUpmYnFLTDQ3OU1vY1k3YnVmeGM?oc=5",
       "date": "Tue, 08 Dec 2026 05:53:00 GMT"
     },
     {
-      "title": "盛岡市の国道4号で交通事故、付近が渋滞",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XU2otWVBUV1djSmVha1ZhdllEc2FJb2VRbUZnclZDVVMxS0hQSVI0TkQxNXRYcmlwRmtZalBaWW1yVGNiLVhzNDdSQXA3Z1c2RG1mSl9JU0x2YjMtTUVpdA?oc=5",
-      "date": "Mon, 30 Nov 2026 23:57:00 GMT"
+      "title": "盛岡市の国道 横断中の63歳男性はねられ死亡 岩手県（2026年12月5日掲載）｜TVI NEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnU3ZHQzT3R0aVFfeS1JTUJzbENBeTNFYmh0bE50WHNCclJXN0o5QzhMSE1yZ09oSS10SHZWNXA2OEdmczNOWlRNaDRDZk9mY1VKZUVpUGo0Ti1zekZGVnZha1RYZjU5dXVJSnV4U1VVTl9TWVRhbDB5YVdqZWh4dk0yd1F3am8?oc=5",
+      "date": "Sun, 06 Dec 2026 02:47:00 GMT"
+    },
+    {
+      "title": "盛岡市 軽乗用車にはねられ６３歳男性死亡 岩手県",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZdVhCZ3lsd2U0V05LSldJUnpteGx2djRUQ2JTWDg0WlVfSC1fdW1FX1lXZTBndkpKRmk4REZMZUZGSU9oZ3NhcFdCa1hfdw?oc=5",
+      "date": "Sun, 06 Dec 2026 09:30:00 GMT"
     },
     {
       "title": "横断歩道で軽自動車にはねられる ６３歳男性死亡【岩手・盛岡市】",
@@ -53,9 +112,9 @@
       "date": "Sun, 06 Dec 2026 02:23:29 GMT"
     },
     {
-      "title": "盛岡市の国道 横断中の63歳男性はねられ死亡 岩手県（2026年12月5日掲載）｜TVI NEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnU3ZHQzT3R0aVFfeS1JTUJzbENBeTNFYmh0bE50WHNCclJXN0o5QzhMSE1yZ09oSS10SHZWNXA2OEdmczNOWlRNaDRDZk9mY1VKZUVpUGo0Ti1zekZGVnZha1RYZjU5dXVJSnV4U1VVTl9TWVRhbDB5YVdqZWh4dk0yd1F3am8?oc=5",
-      "date": "Sun, 06 Dec 2026 02:47:00 GMT"
+      "title": "岩手県内で死亡事故増加、県警が花巻市と金ケ崎町で啓発活動 薄暮時の道路横断に注意を",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vUE9xdG1DVHpzTUJINDhyQWFLT1FCRVRKT3R0NjlOY1JzTS1uc3lGWmNTNHJYUHYxUnVtSGxFWUltbTEtenJ2Y0ZROHU2WnZ5ZVItUmxia3B1eWlaWUFwdg?oc=5",
+      "date": "Fri, 04 Dec 2026 07:00:00 GMT"
     }
   ],
   "official_links": [

@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T15:01:26.730043",
+  "generated_at": "2026-12-11T18:01:13.297293",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
     "code": 61,
     "weather": "弱い雨",
-    "temp_now": 6.7,
-    "temp_max": 6.8,
+    "temp_now": 4.6,
+    "temp_max": 7.4,
     "temp_min": 2.7,
     "precip_prob_max": 100,
     "precip_sum": 4.0,
-    "wind_speed": 2.9,
+    "wind_speed": 6.9,
     "hourly": [
       {
         "time": "00:00",
@@ -39,32 +39,84 @@
       },
       {
         "time": "12:00",
-        "temp": 5.6,
-        "weather": "晴れ",
+        "temp": 5.2,
+        "weather": "晴れ時々曇",
         "precip_prob": 80
       },
       {
         "time": "15:00",
-        "temp": 6.7,
-        "weather": "晴れ時々曇",
+        "temp": 7.2,
+        "weather": "晴れ",
         "precip_prob": 6
       },
       {
         "time": "18:00",
         "temp": 4.6,
-        "weather": "晴れ",
+        "weather": "快晴",
         "precip_prob": 2
       },
       {
         "time": "21:00",
-        "temp": 3.7,
+        "temp": 4.2,
         "weather": "晴れ時々曇",
         "precip_prob": 29
       }
     ]
   },
-  "enforcement_news": [],
-  "accident_news": [],
+  "enforcement_news": [
+    {
+      "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SM2lxOUxnYzA4SVJ2a3BjM1lBd3ZJMWZJU3BYN3RhcXFrWEtTbllkUk52VGM0V1pLMFNmYjNHanQ1M2FpS3JrWWNIU3JmLTRaS1FiOTJpUQ?oc=5",
+      "date": "Tue, 08 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05ZXBGU1g0Z3JDUWhhU191WnlpUUVubWxXQnA5b2dXa1dUUnpBNGRrLWUtRnhOTE1qcUU5emNmaElNVGo0OF9QYzVDVTFURlZHR3BqZEJVbWVVdw?oc=5",
+      "date": "Tue, 08 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月6日（日）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpOTQtWjBGTi0zMkQzWWllc29rMVNDMUZuUGhDOXR2cnBCeGhCN2lGME9EV09heWJOU0VyQ1R6TTdVUXZTRlJnbFFNMGoyS2VWalUxMXpwaEtjaVhTX1d4UWdNNndIMldGMmEySHZzONIBdEFVX3lxTE8tLXFOZEUtSDQ4eFhfNHlfTG5tUFV2TEZJZmFJOWNfY3cwbzJVTlBjOTZ6M2IybjU5QlB2dXVZLTJxNlZJbFU1R1dZbC1QZE9DYzRlYmltT3Z3NEd3eVRROWFINmdQb0FVVXVlOFRTSnNCN0k2?oc=5",
+      "date": "Sat, 05 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "留置中の男性死亡 覚醒剤取締法違反容疑で現行犯逮捕され青森警察署に留置 青森県警察本部発表（2026年8月12日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uZThuWjgteG9NT2podWVaSzBsenpjZDdVY3htSkhWd2F2aDZZUVBjQWctZWVRc2xmZ29xcEtjem5MaUlkRmhwSjE0bEZmcnVhQ3FLeVEwazBITktiTVlkdXNXZ0xFaGp6Z2VBM19tcVdDbXNoYndoZ21EWWMwbFU?oc=5",
+      "date": "Thu, 13 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "都道府県警察／10月の公開交通取締り情報更新、重点場所などを取締り",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE42U2tVUk9xZFpsSk4xNzdKT1pjbHhNWnZ6di1jYk05MW8zTmZnSVVkQmhSTENWU1BLbEtDa1VuODdsMk11UE16NTN0ZnRSb2t6QksyRw?oc=5",
+      "date": "Thu, 09 Oct 2025 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "急ブレーキ、急ハンドルは事故のもと 12月11日～20日は冬の交通安全県民運動 青森市で街頭キャンペーン",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXJDZVFWeTNJQVJyb0hfbkVmYk0yN1FueGcyRkZyMWpaLTlZaGM1REM1UzN3RHlTUlhlVXBRRDZ6elhHWEVsdzdQa01NUkc1OGM4T3FCdTVOOE5sZjZJRWYtQ0lNWEw4aXBYVzBZVTNmWkdtSVJxbnQwNnd1VXhHQU1kUnVmUzQ?oc=5",
+      "date": "Wed, 09 Dec 2026 02:57:00 GMT"
+    },
+    {
+      "title": "「『急』がつく運転をしないことを心がけて」冬の高速道路での事故を防ごうと警察官などがドライバーに安全運転を呼びかけ 青森県内の高速道路と自動車専用道路での冬の交通事故は昨季186件発生（ＡＴＶ青森テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HRk1vanpjakNnN3RPNTg4dDNpUUNfMThFd3NSUHY1SkN0Njk4QUVFV05nYnpORkQtS1cyRVBSczdSRTllZzRDdmhNdU1ydVFWQTVLOFg1REYzeF9TcWp1eWcxa0lJVTNEbWdRMUtTdm5mYV90U1dtd0t1YVBTWXM?oc=5",
+      "date": "Wed, 09 Dec 2026 12:12:15 GMT"
+    },
+    {
+      "title": "7人死傷の交通事故発生など“事故多発交差点”に信号機設置 運用はじまる 「信号が設置されたからと言って事故がなくなるわけではありません」町は引き続き事故防止のため取り組み継続の考え 青森県六戸町 | 青森のニュース│ATV NEWS│青森テレビ (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15RkowNUV6cHY2VWdEQUd4cUtjMldzd1FNZlotYkZ3T01hYjV1a1dweGlQNWxGU3Q5bTFlYmowMmtzNWR0U0xSUG1QdmVTbjFMVHBHbEc1UlU0Tjk1NmN0MjlETjB3TUE?oc=5",
+      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "陸尉死亡 検視要請で事件発覚",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04NVRIUE80T1U4NHFMTUpjcEZrR0FuTnFudjRGd3lBSTVDYnh1X0lRZEY5OERzRnB5NWkwaW1WYW1vNnpSU21Qb052NV92Wmpv?oc=5",
+      "date": "Fri, 11 Dec 2026 02:32:15 GMT"
+    },
+    {
+      "title": "陸自3尉死亡「検視要請」で事件発覚 青森の医療機関が県警に、集団暴行を受けた可能性",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FX3V3VnVORTh2a0h0a0hPX0p1dndoanhnSXZqWkdYXzZ0VElXeXItUXNGdUFMamw4ei1iUGFDTGhuZkFwam5PWWpwV0FiQVlwT3hvUHFHNzBUTDNKQ29jakphblhueVN2Mm5BR3ZtRHJwMC1VdVE?oc=5",
+      "date": "Thu, 10 Dec 2026 21:48:04 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "青森県警察 公式サイトを検索",
