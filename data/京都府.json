@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-11T06:32:41.840905",
+  "generated_at": "2026-12-11T09:03:23.761522",
   "pref": "京都府",
   "region": "近畿地方",
   "capital": "京都",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 10.2,
-    "temp_max": 16.0,
-    "temp_min": 10.1,
-    "precip_prob_max": 96,
+    "temp_now": 12.0,
+    "temp_max": 15.6,
+    "temp_min": 10.2,
+    "precip_prob_max": 98,
     "precip_sum": 0.6,
-    "wind_speed": 3.6,
+    "wind_speed": 2.6,
     "hourly": [
       {
         "time": "00:00",
         "temp": 10.9,
         "weather": "弱い霧雨",
-        "precip_prob": 96
+        "precip_prob": 98
       },
       {
         "time": "03:00",
-        "temp": 10.3,
+        "temp": 10.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 65
+        "precip_prob": 25
       },
       {
         "time": "06:00",
-        "temp": 10.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 10.7,
+        "weather": "曇り",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 11.5,
+        "temp": 12.0,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 15.0,
+        "temp": 15.5,
         "weather": "晴れ",
-        "precip_prob": 12
-      },
-      {
-        "time": "15:00",
-        "temp": 15.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 6
-      },
-      {
-        "time": "18:00",
-        "temp": 13.0,
-        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
+        "time": "15:00",
+        "temp": 15.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 14
+      },
+      {
+        "time": "18:00",
+        "temp": 12.9,
+        "weather": "曇り",
+        "precip_prob": 8
+      },
+      {
         "time": "21:00",
-        "temp": 11.8,
+        "temp": 11.6,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       }

@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-11T06:33:07.228917",
+  "generated_at": "2026-12-11T09:03:43.932699",
   "pref": "鳥取県",
   "region": "中国地方",
   "capital": "鳥取",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 11.9,
-    "temp_max": 14.6,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 12.7,
+    "temp_max": 14.1,
     "temp_min": 10.3,
-    "precip_prob_max": 93,
-    "precip_sum": 2.4,
-    "wind_speed": 5.5,
+    "precip_prob_max": 100,
+    "precip_sum": 1.1,
+    "wind_speed": 13.0,
     "hourly": [
       {
         "time": "00:00",
         "temp": 12.0,
         "weather": "晴れ",
-        "precip_prob": 75
+        "precip_prob": 80
       },
       {
         "time": "03:00",
-        "temp": 10.7,
+        "temp": 10.6,
         "weather": "快晴",
-        "precip_prob": 25
+        "precip_prob": 4
       },
       {
         "time": "06:00",
-        "temp": 11.2,
+        "temp": 10.8,
         "weather": "晴れ",
-        "precip_prob": 25
+        "precip_prob": 14
       },
       {
         "time": "09:00",
-        "temp": 13.2,
-        "weather": "晴れ",
-        "precip_prob": 88
+        "temp": 12.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 75
       },
       {
         "time": "12:00",
-        "temp": 14.5,
+        "temp": 14.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 98
+      },
+      {
+        "time": "15:00",
+        "temp": 13.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "18:00",
+        "temp": 12.6,
         "weather": "晴れ時々曇",
         "precip_prob": 90
       },
       {
-        "time": "15:00",
-        "temp": 13.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 86
-      },
-      {
-        "time": "18:00",
-        "temp": 12.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 67
-      },
-      {
         "time": "21:00",
-        "temp": 12.2,
+        "temp": 12.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 35
+        "precip_prob": 73
       }
     ]
   },
