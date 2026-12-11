@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-11T18:01:09.911282",
+  "generated_at": "2026-12-11T21:01:41.501920",
   "pref": "北海道",
   "region": "北海道地方",
   "capital": "札幌",
   "weather": {
     "code": 73,
     "weather": "雪",
-    "temp_now": -3.4,
+    "temp_now": -2.2,
     "temp_max": -0.2,
     "temp_min": -11.8,
-    "precip_prob_max": 85,
+    "precip_prob_max": 100,
     "precip_sum": 2.4,
-    "wind_speed": 1.5,
+    "wind_speed": 3.6,
     "hourly": [
       {
         "time": "00:00",
@@ -41,25 +41,25 @@
         "time": "12:00",
         "temp": -4.3,
         "weather": "晴れ時々曇",
-        "precip_prob": 27
+        "precip_prob": 53
       },
       {
         "time": "15:00",
         "temp": -3.4,
         "weather": "曇り",
-        "precip_prob": 18
+        "precip_prob": 22
       },
       {
         "time": "18:00",
         "temp": -3.4,
         "weather": "雪",
-        "precip_prob": 37
+        "precip_prob": 98
       },
       {
         "time": "21:00",
         "temp": -2.2,
         "weather": "雪",
-        "precip_prob": 84
+        "precip_prob": 96
       }
     ]
   },
