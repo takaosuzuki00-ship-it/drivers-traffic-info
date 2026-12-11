@@ -1,10 +1,74 @@
 {
-  "generated_at": "2026-12-12T00:04:05.444484",
+  "generated_at": "2026-12-12T03:01:21.563567",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
-  "weather": {},
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 3.6,
+    "temp_max": 6.8,
+    "temp_min": 2.2,
+    "precip_prob_max": 92,
+    "precip_sum": 2.6,
+    "wind_speed": 3.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 3.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "03:00",
+        "temp": 3.6,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 3.2,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 4.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "12:00",
+        "temp": 5.7,
+        "weather": "霧雨",
+        "precip_prob": 61
+      },
+      {
+        "time": "15:00",
+        "temp": 6.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 92
+      },
+      {
+        "time": "18:00",
+        "temp": 4.7,
+        "weather": "快晴",
+        "precip_prob": 20
+      },
+      {
+        "time": "21:00",
+        "temp": 3.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
+    {
+      "title": "１２月８日（火）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5VWdTcG9wT2g2RDFtd3dTemtyVUN0S0tEV0ZlbGJVbTZCV2Q1MTFuMDZtVWZOaS1nbXI3bURTM3dVanI4VUxvdnQ1b3I4MGVIYjZUbG05MzRTTzRzb2lFWVplTWlGa1dXTnFKTlNR?oc=5",
+      "date": "Mon, 07 Dec 2026 20:11:20 GMT"
+    },
     {
       "title": "自転車\"右側通行\"で4人に指導警告\"スピード違反\"や自転車\"右側通行\"を交通安全運動最終日に取り締まり 宮城",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OdGdibkh4Zk9nV0M4VXV6TlhKVHBTcGJPU1JVWHVJdTlvZFVpcmVodERZdTlhcGRiT24tdERpN2s5YzVIOGFmX1lOelVWQUNQVUVnSHRWSQ?oc=5",
@@ -24,38 +88,28 @@
       "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問（tbc東北放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hR1hfZmwyODJJNXBHUkhHVzZRcHFfdmo5bEpTWkZyTkNTVGVKZVQ2VUJHYUc0SVVlVUp4c0dtNDhXNHlOYW1WbXp4RkxCcHFKM2RvQjc5eWt4Z2RKazZPbE5tWHVmM1lHeHRTUFMtQlM1WkQtS0YzVzRrQW40aTg?oc=5",
       "date": "Sat, 05 Dec 2026 03:07:12 GMT"
-    },
-    {
-      "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoaU9mRmhPbzZEM2FiN3ItMDZGOGpUeU84QXk0Z0VKa0F3bEhMNzd1ZkxzZkxuUE56ekJKSDlaRzJUTlBqM1IwcU4xU2Znc0pvMk5VdFBxMmIzenNXZUtj?oc=5",
-      "date": "Sat, 05 Dec 2026 07:45:02 GMT"
     }
   ],
   "accident_news": [
     {
       "title": "中古車販売店などでつくるJU宮城 募金を大和町などに寄贈「一件でも交通事故が無くなり、地域の人に還元できれば」",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FOS1mZEcxeXV2eUYyTWlJeTFsZFc4LTdkWlhyajZRT0VNOHhmdFhrY1pVZWt4SFlEZ1dKQVhXall5ZVBFMTNYRmVkbXp3TG5mcnlROGRkSTJRMFVsM1VMWTliYzRtZWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBcExYeEJFQ1Rqb2lQdVR2d0V0WWZKZjNCYkROVTVYbHVVYnVKTGpuV3VpRk1odTFJaXVsNElLNC1ZSEozSk0ydFEzS2JPUk9tUTdWYkVadkQ0eXNWQWpsMWVsQXFhYWZpeXhfSG00X1IyVFpUcnE1aGRmdTRNb3M?oc=5",
+      "date": "Fri, 11 Dec 2026 06:54:17 GMT"
+    },
+    {
+      "title": "「事故防止に役立てて」JU宮城 集めた募金計110万円を寄付",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1saldtN0dvMnQyeHAwTFEtbjJER2k5NklNTTZleTFTajJ0VHI5cWd4V0tMY1ZrZ2NWTG1RT3Z5WE9FX1h0NWpELVNldnduSk0xaTNSWl8tYw?oc=5",
       "date": "Fri, 11 Dec 2026 06:53:00 GMT"
     },
     {
       "title": "日没が早まる秋 夕方の交通事故に注意",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vWkp6MG13QnhoVzNkOVpBRmkyWGRPelVQcEhvYVUzbU5jbDhHX1l1c01KNmJ6OHFUMXBfSURCQU52bTVSYms4TFVVTFA4UzQ?oc=5",
-      "date": "Tue, 06 Oct 2026 09:42:01 GMT"
+      "date": "Tue, 06 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "小学生の女の子が軽自動車にはねられる事故 仙台市内の病院へ意識のある状態で搬送〈宮城〉",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9adXBKQjYxOTM4R3Y2VGJOYnNSdjhYUDdYWFkxazRwcFRYM3BTeUh1M2FZX3FHaHRiQ255YUVWZlJXVlFEbFptMENFSHdHZw?oc=5",
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "乗用車が突き当りのガードレールに衝突 54歳男性が死亡＜宮城・石巻市＞（2026年12月5日掲載）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XVEpKQm1YN0pOano0aGo3bTQ2cXFXLW9DTkZOVjJpYVE3cnhXLUZldUpnMEd6NV9qZF9iTUxobmhIcG42T2c2SGx1RE1iYm5OX2xhOUw5dlRsbHVPbFNlbnpzRHVNVE4xdmpETWZ2QzU5VHc0Y1hwYkZiNWVQSzA?oc=5",
-      "date": "Sat, 05 Dec 2026 23:52:00 GMT"
-    },
-    {
-      "title": "宮城・石巻の交差点で54歳男性の車がガードレールに衝突、死亡（河北新報）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kUVFTcElHX2dJeXRBR0VBUzFlWU84Vm9Jbi0teE04dngwTjhzNE9DZEcxSTBUQ0JHbURidVlaVmhKX3A1S0hoSzM2cVNKMmRfRDhhMFFHRUpEc084dEZyUzJtNkNxRUNkN0MtRmdfaGZtc3VHSUVkemZqTEFsMmM?oc=5",
-      "date": "Sun, 06 Dec 2026 01:52:46 GMT"
     }
   ],
   "official_links": [
