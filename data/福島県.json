@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T12:02:11.246098",
+  "generated_at": "2026-12-12T15:02:31.793631",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 6.0,
-    "temp_max": 6.5,
-    "temp_min": 2.7,
+    "temp_now": 5.0,
+    "temp_max": 6.7,
+    "temp_min": 2.5,
     "precip_prob_max": 100,
-    "precip_sum": 11.1,
-    "wind_speed": 4.0,
+    "precip_sum": 15.5,
+    "wind_speed": 4.4,
     "hourly": [
       {
         "time": "00:00",
@@ -33,37 +33,63 @@
       },
       {
         "time": "09:00",
-        "temp": 5.8,
-        "weather": "曇り",
+        "temp": 5.6,
+        "weather": "晴れ時々曇",
         "precip_prob": 8
       },
       {
         "time": "12:00",
-        "temp": 6.0,
-        "weather": "弱い雨",
+        "temp": 6.7,
+        "weather": "雨",
         "precip_prob": 94
       },
       {
         "time": "15:00",
-        "temp": 5.2,
-        "weather": "霧雨",
+        "temp": 5.0,
+        "weather": "雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 4.3,
-        "weather": "快晴",
+        "temp": 4.0,
+        "weather": "晴れ",
         "precip_prob": 20
       },
       {
         "time": "21:00",
-        "temp": 2.8,
+        "temp": 2.7,
         "weather": "快晴",
         "precip_prob": 0
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GRUxtb3lxZW93SUF6dFhCMk1seW4wSVo2UUt2SVhwcjBxakVvQ0N3Z1FPS2FBamhobkFnTHUydF8yS29weXhGZjRreUg0YUxEcTdlR3lLdw?oc=5",
+      "date": "Fri, 11 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94Y3o0Q2ZYenpFb2JnMURtQ0ZWM052dFJLeW55WW16M05UdEM2RWRURWZ0UHhmLWRUM2JNcjIwUEl6MHc1RU1MYVU1cmZUY2F3WVpqSVJpUVNwOTJMUXdJRnpGbC1qSmpLMndEajJUONIBdEFVX3lxTFBVVEN5WE5oRGJBX29fN2tFZUl4ZnRyaDh2cXBfUmNUWmFZUnoyeGJyczh0Y2REOUhvZG1sMEZfRmlyS1k1Y1piTFV4R0tvYzhqd2pDY1JfMERpd1lBZjVPYUhIeGd0R28tUlFuSmJ3VF9JU0FF?oc=5",
+      "date": "Fri, 11 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月9日（水）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aZFNHQTB4NmNFVmVuMXFSX3YyN1B1UmZpRkVVeTlVUG5XZXUtMnVWdVdiYk1QdjdsVjJ5LUtBVGdsSXN5M2stX19aQ3U2VUk5bm0yZlctbw?oc=5",
+      "date": "Tue, 08 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "１２月１２日（土）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tS0x3ZHh5MjNJYUQzNGJva1UwSTlwTVdjRDhQcVZRaXNKWko4SDlqekc3TXJxRGE1dmxQb2JMZVZSNkR3Ry1hZy02RFZ0aHZ6N0VrbXZtMkd1bng3RkJzeDlkN21oX2FQeE5rbTBSRkVLd9IBd0FVX3lxTE1yRnVyME5BNThmRGZ0ZGUtcVNaUGlFdk8xanJlS0FmWU1SSlR0YW9xNDhibzBlbmZJTE92V0IyZjZSYndSZ21pRTc2R1JWVVBUZDFBdGlHaThTQ1JSa3BsbDZ6TlhIZHo2ZHFpSUE1OFdlVlhTeTd3?oc=5",
+      "date": "Fri, 11 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "キプロス、検問所新設合意 国連総長と南北首脳会談:国際",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjOVhTNUFjYXZqeE1wY25uaklOMzRsTVlmTDJGSDFfUks3bnZDQnR4MGhpcmJmWTVhazNLZzBBMFRPMGpHQzlUbmRFY3RvY2FpUkJuZkxERG5xcUtHQzdPMjZuMThSUUhuaUE?oc=5",
+      "date": "Fri, 11 Dec 2026 05:38:00 GMT"
+    }
+  ],
   "accident_news": [
     {
       "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委:福島ニュース",
@@ -76,14 +102,14 @@
       "date": "Tue, 08 Dec 2026 23:46:35 GMT"
     },
     {
-      "title": "事故防止努力たたえる アトックス福島復興支社 県安管協",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xeHZSQ2YwWUhjcFdUYVhsb1lvX0hjYlpqUjlpdUNrRW4xUVN0WUJXUjNEblV3WkN5WV9NMERnSVg4YkU0QTNZTUtYWVh4TXM?oc=5",
-      "date": "Fri, 11 Dec 2026 20:10:00 GMT"
-    },
-    {
       "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RdktjMWRJbmlERUNhemt4TlZzNzhJMEEtQ2s4ejkzT2JjcnNlM3NqVkZNTEZGbGY2TTRkOTgycXZkekxRRzM4OWZuOA?oc=5",
       "date": "Tue, 08 Dec 2026 22:35:00 GMT"
+    },
+    {
+      "title": "事故防止努力たたえる アトックス福島復興支社 県安管協",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xeHZSQ2YwWUhjcFdUYVhsb1lvX0hjYlpqUjlpdUNrRW4xUVN0WUJXUjNEblV3WkN5WV9NMERnSVg4YkU0QTNZTUtYWVh4TXM?oc=5",
+      "date": "Fri, 11 Dec 2026 20:10:00 GMT"
     },
     {
       "title": "福島市の国道115号で交通事故 50代男性が死亡・福島（2026年11月16日掲載）",
