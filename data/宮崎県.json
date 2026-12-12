@@ -1,74 +1,69 @@
 {
-  "generated_at": "2026-12-12T21:05:34.755139",
+  "generated_at": "2026-12-13T00:04:32.196290",
   "pref": "宮崎県",
   "region": "九州・沖縄地方",
   "capital": "宮崎",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 15.2,
-    "temp_max": 16.6,
-    "temp_min": 11.2,
-    "precip_prob_max": 33,
-    "precip_sum": 0,
-    "wind_speed": 12.4,
+    "code": 65,
+    "weather": "強い雨",
+    "temp_now": 12.0,
+    "temp_max": 18.9,
+    "temp_min": 10.9,
+    "precip_prob_max": 100,
+    "precip_sum": 48.0,
+    "wind_speed": 4.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 12.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 12.0,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 11.9,
-        "weather": "曇り",
-        "precip_prob": 33
+        "temp": 11.4,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 11.8,
-        "weather": "曇り",
+        "temp": 11.0,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 12.5,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 12.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 37
       },
       {
         "time": "12:00",
-        "temp": 15.9,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 12.3,
+        "weather": "霧雨",
+        "precip_prob": 55
       },
       {
         "time": "15:00",
-        "temp": 16.4,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 15.1,
+        "weather": "弱い雨",
+        "precip_prob": 51
       },
       {
         "time": "18:00",
-        "temp": 16.1,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 17.8,
+        "weather": "雨",
+        "precip_prob": 92
       },
       {
         "time": "21:00",
-        "temp": 15.2,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 17.3,
+        "weather": "雨",
+        "precip_prob": 100
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "１２月１１日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9QVjVQSzFwNFlSbjVvaTktdTZlcVluckprLXc2YVJIbHFJS1MzaWdOVGNNbDFVNW9oWkM3ekhRTHBXNHFiQy15cE1sUnA2S3NMdkpFamY4NS1TZThTUzB5S1hkd210MDZDWUJfUWlR?oc=5",
-      "date": "Thu, 10 Dec 2026 20:11:14 GMT"
-    },
     {
       "title": "自転車”青切符”取り締まり開始を前に 宮崎県警で自転車安全指導取締隊の出発式 飲酒運転はどうなる?",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95Sk1fcV9MX3FZcUtFR3ZXdVZ5ekxQdkJsekxBRGVPbW5yLUZOUGdHN3JFeFFUUnR6ZmhsZ0RSZlR6VnI2czd3bWpCV20wc0IxNHhudzU5NlJrbkJjOVUtb1VlWURvY00?oc=5",
@@ -83,6 +78,11 @@
       "title": "「二日酔い運転も飲酒運転」今月からアルコールチェックの義務化 \"5類\"移行後初の忘年会シーズン 警察の飲酒運転取締りに密着 | MRTニュース ｜ ＭＲＴ宮崎放送 (3ページ)",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfOWRmMlA5ZFlCbHZXa3hJckdidjMxX2ZMUHBGNWtNeHJRLUtJaDF0Y09pNDZqWkRTVC0xUmtTSlZGelFRcEV4ak9GTFFMSDluQXhFYTdiakFhaFVCX2FsRGp3?oc=5",
       "date": "Wed, 06 Dec 2023 08:00:00 GMT"
+    },
+    {
+      "title": "連休中事故防止 県警が合同検問を実施",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mN2Q3R0FJYl83OTdlWXdvZ01GWGstVDRQVXFlb01uUFN2NEs0bl9XTVk0aXE1c1p4WDkwSGJvZFVBYldVMmNSYm9HOWlaNXk4WERCblNHa1dWTlEtM3dzY2ZzU3E2R2puckNRRTRB?oc=5",
+      "date": "Mon, 01 May 2023 07:00:00 GMT"
     },
     {
       "title": "【速報】れいわの山本太郎代表が法定速度違反で摘発",
@@ -107,14 +107,14 @@
       "date": "Mon, 07 Dec 2026 03:00:00 GMT"
     },
     {
-      "title": "全国交通事故多発交差点マップを公開中",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBUZHBtX3BneEh6TktCa01tbUFwN2taTXN1ako4NVZ5azNlVGdLRUNSOVAxV0dIQzFzU0IyRG01MXFKS2ZZOUd4Z082WkxmS2J5azUtMDNmc3FObW9mdXBnZVFrSXphQkw2VXNEUzNsZlQ2dw?oc=5",
-      "date": "Tue, 08 Dec 2026 05:00:00 GMT"
+      "title": "オートバイが転倒し24歳男性が死亡　延岡市で交通死亡事故",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Uakg3NFduZEJHVWNmWGc4WXdZMTZWcWQ4c29ZODQtZktHekd2bEtfMWdpQzFicUwwc1VLeGlBaGRnazdQZU5LYzZjVWg0UmpNY0xYRElDdTV3U056T2lZN3BPMGpTdXUxaFlBaNIBckFVX3lxTE1MamJKLVczNF9oSHo1dW83WVI1YzB5TjVIVHdGNnM2STYzdVNONy1VVERDVHBxZERDRmVOUDE5bVFPeHV6bE53Y0NvRXpzOV8tRzJDaGpKaWZmN2RoWmplR21LMDZndWQ2dnU4NTM4VTFLUQ?oc=5",
+      "date": "Sat, 12 Dec 2026 09:25:00 GMT"
     },
     {
-      "title": "小林市で男性が車にひかれ死亡 ひき逃げ事件として逃げた車の行方を捜査｜ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wenlwQUs1Zi1DZXAwYldTYUJkZzVSVmNEQTBGdGRud28zRU9vNjIwU1RPNEdDTXJhb2ZmVEpaOHVPTEJYM1E2VHRmNlV0a3EtQW1LMUhkNUxWeEdtUHhn?oc=5",
-      "date": "Sun, 06 Dec 2026 09:13:00 GMT"
+      "title": "延岡市でバイクが転倒 24歳の男性が死亡 | MRTニュース ｜ ＭＲＴ宮崎放送",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50MEdJYzB5dGpGNmN2TmJlVXlfbkg5am5SN2dwM2hoRC1zOVI3NUMxMEg3cDBHY055V1ZkSVN6dU85Y05qVVpLeEl4NFQwUjZkUWtxeTBUZU9Cdw?oc=5",
+      "date": "Sat, 12 Dec 2026 09:36:00 GMT"
     }
   ],
   "official_links": [

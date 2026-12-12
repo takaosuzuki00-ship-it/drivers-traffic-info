@@ -1,69 +1,74 @@
 {
-  "generated_at": "2026-12-12T21:03:16.498023",
+  "generated_at": "2026-12-13T00:02:28.994537",
   "pref": "岐阜県",
   "region": "中部地方",
   "capital": "岐阜",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 9.3,
-    "temp_max": 15.5,
-    "temp_min": 7.4,
-    "precip_prob_max": 6,
-    "precip_sum": 0,
-    "wind_speed": 3.9,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 6.9,
+    "temp_max": 11.3,
+    "temp_min": 4.9,
+    "precip_prob_max": 68,
+    "precip_sum": 0.5,
+    "wind_speed": 4.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 11.2,
-        "weather": "曇り",
+        "temp": 6.9,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 10.6,
-        "weather": "曇り",
+        "temp": 5.3,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 10.1,
+        "temp": 4.9,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 11.4,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 15.3,
-        "weather": "快晴",
-        "precip_prob": 6
-      },
-      {
-        "time": "15:00",
-        "temp": 14.7,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "18:00",
-        "temp": 11.4,
+        "temp": 6.5,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
-        "time": "21:00",
-        "temp": 9.3,
-        "weather": "快晴",
+        "time": "12:00",
+        "temp": 10.0,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 11.3,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 10.2,
+        "weather": "曇り",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 9.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 29
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "令和8年 速度取締り指針【海津警察署】",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xQmFQb2ZxNWNCdTdUc3ZZdF9TMjNVWWMxdnBXcXBoUF9lYkFJVnZsNW1QM3VCTVEwVHVoZ1NMdXBxTzVjZEdXUWZEZURyR2hBdUJOMDNzTS1YVVhrUEpOeGwtV2E?oc=5",
+      "date": "Wed, 28 Jan 2026 07:43:41 GMT"
+    },
     {
       "title": "忘年会シーズンを前に…岐阜県警が飲酒運転の一斉取締り 岐阜市内など県内4カ所で約140人態勢で行われる（東海テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzb1VYM2o2SlVmY2Q2LVdqczlTNHI3NGxxRUZGc0xacFpCUHRBM21iRGYxWmhRQmczWkRaT3VOWE9xTkc4LWRhT2FkRGxlUEM0Zk4zaWNGLTgyX3E1QVpqSE80SUdiSExXZWdSTWsya0x5WThkUGZpTUQ1UFhGT2c?oc=5",
@@ -83,11 +88,6 @@
       "title": "飲酒運転根絶へ 岐阜県警が県内一斉取締り",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XVkc5MUtXNG44cXRoOV91WXRUbXFKcjhycE14OU1QSF9OT1pzeUJ3aElXWmxyTzJLOFdINlFSYnRpSWtnRjJnczBqcWVXd1RIU0JOQ05oWFpycnFjQW5r?oc=5",
       "date": "Mon, 30 Nov 2026 07:18:00 GMT"
-    },
-    {
-      "title": "【速報】れいわの山本太郎代表が法定速度違反で摘発",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xWHd3QXhPQ0dIN0dNS3J3dHhDWWRIWUp3dEJfTGJrdmZmRVFxby1QTHRkd2lpaFhEREEtQ0N2Y0JndVpPMkpncHdCUQ?oc=5",
-      "date": "Fri, 03 Jul 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -102,11 +102,6 @@
       "date": "Fri, 11 Dec 2026 10:12:00 GMT"
     },
     {
-      "title": "トラック同士で正面衝突 運転手の男性が意識不明の重体 岐阜県関ケ原町（ぎふチャンDIGITAL）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKa3VjTlJRUTdRT2FxMll5WGdIdmxsc3A5ZDZDcVAyajdqQU5aN2lqUFVrS3ktd05ITWwyMjVSbVFkaF95SUw1RmFGQVB3TG40WWxOMHlUREdVN3dlM1g2Tzh2cEUxZmVZSURQQUlsa1YySWJEYkNIMGFRR0lETlU?oc=5",
-      "date": "Thu, 10 Dec 2026 04:03:00 GMT"
-    },
-    {
       "title": "岐阜県大野町麻生を通るときはこの場所に注意！ 今年だけで19件の交通事故があった交差点、原因は…",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MZXpHUjJkLVNGaUtVVnhNWHl0WHUxbGJLZXZ1WXU0UGUzTEhwZDJYVTFLWnR5LWRWa205NVdCNllkb2pjdFBoWl9uYWlrR3NKQ0FTUQ?oc=5",
       "date": "Fri, 11 Dec 2026 02:00:00 GMT"
@@ -115,6 +110,11 @@
       "title": "今年3件の死亡事故…『魔の交差点』を県や警察等が現地調査 「交差点が認識しづらい」今後の対策を検討（東海テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JVGRGNmIzTFFsYk1rdUllRmMzYnV5V09QRk1rX1ppN0VZQ1hzWHdiMnIzdTh6a0hXbGJVNHlZbDZVaHFfaTBsUUJxLU1HOHFIbW9xRzROeWt1bVdLWEJObWI5N09KRDlwaE13T1ptMHNzTVN1UFg1RUdyNmVCODQ?oc=5",
       "date": "Thu, 10 Dec 2026 10:06:39 GMT"
+    },
+    {
+      "title": "岐阜・白川町 ダンプが川に転落し男性死亡（2026年12月10日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTVMwN1pyekhFb1NxdEdhLW8yc0tCMW05amJ1LXlEWUNRRjlubXE1aS0tZ2tySlNtQW9yOFhPdXFscUpYYjZfcXR0Sm9fU25aUG1rVUota1Z3dzNvUW9TYmZGX1V4UTIwd1VNSTJvV25ZaF9PWUYxbGN4V01BOG15ZkM0ZlhhcnM?oc=5",
+      "date": "Thu, 10 Dec 2026 22:20:00 GMT"
     }
   ],
   "official_links": [

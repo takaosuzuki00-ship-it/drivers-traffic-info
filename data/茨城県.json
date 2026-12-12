@@ -1,69 +1,84 @@
 {
-  "generated_at": "2026-12-12T21:02:02.769131",
+  "generated_at": "2026-12-13T00:01:30.661824",
   "pref": "茨城県",
   "region": "関東地方",
   "capital": "水戸",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 6.9,
-    "temp_max": 12.5,
-    "temp_min": 5.7,
-    "precip_prob_max": 22,
-    "precip_sum": 0.6,
-    "wind_speed": 6.1,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 6.0,
+    "temp_max": 9.8,
+    "temp_min": 3.7,
+    "precip_prob_max": 93,
+    "precip_sum": 0.8,
+    "wind_speed": 4.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 7.6,
+        "temp": 6.0,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 6.6,
+        "temp": 5.1,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 6.7,
-        "weather": "晴れ時々曇",
-        "precip_prob": 6
+        "temp": 4.0,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 9.9,
+        "temp": 6.3,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 12.4,
-        "weather": "晴れ",
-        "precip_prob": 18
+        "temp": 9.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 12.0,
+        "temp": 9.7,
         "weather": "晴れ",
-        "precip_prob": 4
+        "precip_prob": 12
       },
       {
         "time": "18:00",
-        "temp": 8.9,
-        "weather": "霧雨",
-        "precip_prob": 22
+        "temp": 8.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 73
       },
       {
         "time": "21:00",
-        "temp": 6.9,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 6.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 90
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "銚子大橋で「合同飲酒検問」 銚子・神栖両警察署が県境で連携（みんなの経済新聞ネットワーク）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRHZ4dUJLN205QlpUZVdNa1FQeG0zVHhKR2VsenN2UkYwbWpITmsyMzdkVzl4djd5VzlLb25acEFpT1M5Q3ozTkNhS3NuRmpTd2JXVlpJUmpyaEw0bTRzUW9TY21MNjd0ZlJocTdzdFdpbGNHR2xVS3JQaDFCdGM?oc=5",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "年末の飲酒運転、許さない 銚子大橋で合同検問",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pTGN0WWhaSE1SQ3dkbHBfbEc2dXN1Y3paMHFfbU5FcW9JanFtMS1rQU5qYXU2SnlwZWtwdkJwcDloMHlTNjJlU2tIWQ?oc=5",
+      "date": "Sun, 22 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "年末の飲酒運転、許さない 銚子大橋で合同検問",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZbGNNZ0Fkelc3REpHcEkzVVpTQzVMdTdNaTM2cWlYWURXTUw0em85NWdGeEFOemtqQ2dfRkQwTks1OHBpOVRCcGtxYi1HMm9EbUVXN216WDA1djZ5R1Zz?oc=5",
+      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
+    },
     {
       "title": "茨城内26か所で検問実施 311件検挙 つくばでは自動車盗の防犯対策呼びかける | 社会 | ニュース一覧",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5TNGxsUFFTRHRGdkxrZmliZU4yQWpUelpCcFdFQ1JSWXNXckVHQ0x2bFJVdVM5NlViYURHQUxzV0wtOGY5S0JacU5jbzJlUHN3SU15eWF3?oc=5",
@@ -73,11 +88,6 @@
       "title": "４月から始まった自転車「追い抜き」新ルール 十分な距離あけず「一気に追い抜いてしまおう」は摘発の対象となる可能性",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJqX3FqTFpPOWtNUUt3SnM0QUZBZDZYcEY5SEVTQlFjc05PbmtXTk44dGo1ZDVZb090NVJMVGhoOHhkbUxBMS1oRFlVT0haa0VZcFBOVXBVbzlQT3pob250NmpUQXBTYzFVNmVINEtmRnVRSm9mTzRLMS13dEN3aTV2QlZIdHRT0gGEAUFVX3lxTE91dElRS0gwTVBLTXZCc3p6SG5mWXBRZ2pZTEZ0d2Y1dU5tZmN4b0REVHluTy01aWNkZ192Q0dzSzhNN2RhYXppc2lCUGdkV3VDc2NOY3VnUldScWVfTUtkRGtGbW43Y2VxNGRpQ3ZKaC1ucEJfNVJyM3pncGtSX2wzX19paQ?oc=5",
       "date": "Sat, 21 Mar 2026 07:00:00 GMT"
-    },
-    {
-      "title": "「検挙しました！」 超キケンな\"残土爆積み\"ダンプ＆「改造大型トラック」をその場で摘発！ 国道4号で「一斉取り締まり」実施し\"悪質違反者\"を排除！ 茨城県警が街頭検査を公開",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9LbzAtMEVtYkZJVUJYX1Q2YXM0SHJ1WXQwMl9WclZtd0dPa3J3dVRmWUNlUlZPRkNLS3BYTF9UNlBsd2lSYTg1a1hn?oc=5",
-      "date": "Mon, 06 Oct 2025 07:00:00 GMT"
     }
   ],
   "accident_news": [
