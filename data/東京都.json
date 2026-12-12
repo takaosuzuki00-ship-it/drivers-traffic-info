@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T18:03:34.190717",
+  "generated_at": "2026-12-12T21:02:30.015625",
   "pref": "東京都",
   "region": "関東地方",
   "capital": "新宿",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 11.9,
+    "temp_now": 9.8,
     "temp_max": 14.3,
     "temp_min": 7.8,
-    "precip_prob_max": 29,
+    "precip_prob_max": 43,
     "precip_sum": 0,
-    "wind_speed": 3.8,
+    "wind_speed": 6.3,
     "hourly": [
       {
         "time": "00:00",
@@ -41,11 +41,11 @@
         "time": "12:00",
         "temp": 13.4,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 8
       },
       {
         "time": "15:00",
-        "temp": 14.2,
+        "temp": 14.0,
         "weather": "晴れ",
         "precip_prob": 0
       },
@@ -53,13 +53,13 @@
         "time": "18:00",
         "temp": 11.9,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 6
       },
       {
         "time": "21:00",
-        "temp": 9.7,
+        "temp": 9.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 29
+        "precip_prob": 43
       }
     ]
   },
