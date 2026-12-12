@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-12T09:03:49.719137",
+  "generated_at": "2026-12-12T12:03:45.269651",
   "pref": "石川県",
   "region": "中部地方",
   "capital": "金沢",
   "weather": {
-    "code": 55,
-    "weather": "強い霧雨",
-    "temp_now": 9.9,
-    "temp_max": 10.4,
-    "temp_min": 7.6,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 13.2,
+    "temp_max": 13.7,
+    "temp_min": 7.7,
     "precip_prob_max": 100,
-    "precip_sum": 4.4,
-    "wind_speed": 10.0,
+    "precip_sum": 7.2,
+    "wind_speed": 18.4,
     "hourly": [
       {
         "time": "00:00",
@@ -21,49 +21,59 @@
       },
       {
         "time": "03:00",
-        "temp": 9.5,
-        "weather": "曇り",
+        "temp": 9.8,
+        "weather": "晴れ時々曇",
         "precip_prob": 12
       },
       {
         "time": "06:00",
-        "temp": 9.1,
-        "weather": "晴れ時々曇",
-        "precip_prob": 59
+        "temp": 10.5,
+        "weather": "晴れ",
+        "precip_prob": 63
       },
       {
         "time": "09:00",
-        "temp": 9.9,
-        "weather": "霧雨",
-        "precip_prob": 86
+        "temp": 12.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 92
       },
       {
         "time": "12:00",
-        "temp": 10.2,
-        "weather": "強い霧雨",
+        "temp": 13.2,
+        "weather": "弱い霧雨",
         "precip_prob": 96
       },
       {
         "time": "15:00",
-        "temp": 9.3,
-        "weather": "弱い霧雨",
+        "temp": 9.6,
+        "weather": "雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 8.8,
-        "weather": "曇り",
-        "precip_prob": 75
+        "temp": 7.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 88
       },
       {
         "time": "21:00",
         "temp": 8.0,
-        "weather": "晴れ",
-        "precip_prob": 4
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月7日（月）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DbFhuY2xmczVYYTVSTUZnNEVtVEl4cjc1Q2xja3ExVDd4OGpCZ2pkOV9ubk4yVmFzMDFfamxwb0Z6OE9DLXU1Y3h3d28yTmw5cTB4cVBYcnQ3Zw?oc=5",
+      "date": "Sun, 06 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月11日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0M1RnRFZkNFNlNFNBZHpGa0JLNlFDZTlGcWZDR1V6V3dncG5ydXoxbEc0aWYtRG5JanVjSS1qUGs1UERNWW5TRXZaNU51aXJIOFdNRGh5MGRtN1pFd2M3NERpQ24wbUVzN244TVhHZ9IBdEFVX3lxTFBMc1NlT050NzhGeHFUcEhTdkdsSDhoU25laDhUN203dVBZb0hDa1U3RzRCT21FSW5FcnI2TzlWQUNPRG8yYWV3MjIzb1dwN3FEWTNOcUVqTF9UbU4wX1cwOC05dnhiZlgxWXFXbmpCbHFrc3F5?oc=5",
+      "date": "Thu, 10 Dec 2026 20:02:00 GMT"
+    },
     {
       "title": "12月8日（火）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDSjVkQ2dHSUppckRqLU1KaHo5b0g4dG1TRExTSWRkU0xTd1JPa283RjJFbzVjLTlFWTIydE1Bc0lISTZGNS1pTHBkbEVOaWI5V2ZUWnBrVUxPdw?oc=5",
@@ -73,16 +83,6 @@
       "title": "12月9日（水）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9aSDZWdmRCNEdiSnBscmhZVGtpSWduMkx2Nll5VlVGOTZ0UnluSDZhNmd5My1jNU1KYzhaZ1ZhVmhFNHhCX1dKUnBwSWMyX19HMFRzT291Q2xpejJ1WFZ6T1dHemFJSFVPUklpYW91VdIBdEFVX3lxTE03MHk5U3FudEg2Tl9UazRNOGpJRWlqZHVyZ3NxUnNRNkllT01rckVxellBUXV0T3NleXRQUUdGWDhXem4yVDRmWmExNUx0MEJZdk16Q01VcDRYZHJJT3I1aE5kek1DRnotUWlmMHB3VVdISWp0?oc=5",
       "date": "Tue, 08 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "12月7日（月）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DbFhuY2xmczVYYTVSTUZnNEVtVEl4cjc1Q2xja3ExVDd4OGpCZ2pkOV9ubk4yVmFzMDFfamxwb0Z6OE9DLXU1Y3h3d28yTmw5cTB4cVBYcnQ3Zw?oc=5",
-      "date": "Sun, 06 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "繁華街の交通違反 ＫＴ４が行く！ 取り締まりチーム 金沢中署で出動式",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IOHRLT2J1bWc5cllYWGoxUGFURFJkMkFTWDJfelRCb0NhcW5abkFmb0pmcXE5bUNqel84X0dDaFo2aE5tZnZVaG5EaVpwX1RiQ1RlUg?oc=5",
-      "date": "Fri, 12 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "飲酒運転根絶へ 石川署が夜間検問",
