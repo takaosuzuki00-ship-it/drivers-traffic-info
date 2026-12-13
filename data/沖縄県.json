@@ -1,69 +1,74 @@
 {
-  "generated_at": "2026-12-13T21:06:49.167303",
+  "generated_at": "2026-12-14T00:06:26.217270",
   "pref": "沖縄県",
   "region": "九州・沖縄地方",
   "capital": "那覇",
   "weather": {
-    "code": 95,
-    "weather": "雷雨",
-    "temp_now": 24.4,
-    "temp_max": 26.6,
-    "temp_min": 21.8,
-    "precip_prob_max": 96,
-    "precip_sum": 8.9,
-    "wind_speed": 20.8,
+    "code": 80,
+    "weather": "にわか雨",
+    "temp_now": 24.3,
+    "temp_max": 25.1,
+    "temp_min": 21.5,
+    "precip_prob_max": 99,
+    "precip_sum": 10.9,
+    "wind_speed": 19.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 23.3,
-        "weather": "曇り",
-        "precip_prob": 20
-      },
-      {
-        "time": "03:00",
-        "temp": 23.1,
-        "weather": "晴れ時々曇",
+        "temp": 24.3,
+        "weather": "晴れ",
         "precip_prob": 14
       },
       {
+        "time": "03:00",
+        "temp": 24.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 25
+      },
+      {
         "time": "06:00",
-        "temp": 21.9,
-        "weather": "雷雨",
-        "precip_prob": 88
+        "temp": 23.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 47
       },
       {
         "time": "09:00",
-        "temp": 23.8,
+        "temp": 24.1,
         "weather": "弱い霧雨",
-        "precip_prob": 92
+        "precip_prob": 63
       },
       {
         "time": "12:00",
-        "temp": 26.3,
-        "weather": "弱い霧雨",
-        "precip_prob": 96
+        "temp": 23.9,
+        "weather": "霧雨",
+        "precip_prob": 94
       },
       {
         "time": "15:00",
-        "temp": 26.4,
-        "weather": "曇り",
-        "precip_prob": 88
+        "temp": 23.0,
+        "weather": "霧雨",
+        "precip_prob": 94
       },
       {
         "time": "18:00",
-        "temp": 24.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 22
+        "temp": 22.0,
+        "weather": "にわか雨",
+        "precip_prob": 96
       },
       {
         "time": "21:00",
-        "temp": 24.4,
-        "weather": "快晴",
-        "precip_prob": 2
+        "temp": 21.9,
+        "weather": "曇り",
+        "precip_prob": 41
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月13日（日）【熊本県 交通取締情報 午前・午後・夜間】",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jam9fdHBQVFdway1VcEhwYWtCdGVUa1p1YzV0REpJOE9sQmQwS0pTSEpZbV8yMjV5eEtHcGM4TXc3SUVQbTlQSFlCOTZvcktlUWtCUHdNdzRaRDloN0FMektnV1ZNd3R6VVc2UFczb9IBdEFVX3lxTE9vOWZMQ0hXSUdFclg4cmozVVUyX3FZTWVfbGlRZ3dJMFY1Mkw1dzN1dnREZkVjeFpGdGpDY3FfM0tuWU1FS0YzWjBZZHVHNjFuZmFXOUh2MkFJVGpPbFNfNlUwSExKZlNZanFzTE5SZ0NnTmx6?oc=5",
+      "date": "Sat, 12 Dec 2026 20:09:14 GMT"
+    },
     {
       "title": "県知事選を前に沖縄県警が取締本部を設置",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DUnNGdjBHbEI3RUU5UWxjYWszbmVKT2F2WmNtR2VCZURIa3FNR2NVaGxtSmdpZlctVlJiWVhmRzBtVENDc0J6Q1lJYzYzSTYtb3NTWUhDcDNGUmNPWFNYbg?oc=5",
@@ -83,11 +88,6 @@
       "title": "県内14カ所で一斉検問 4時間で飲酒運転4人を摘発 運転代行員も逮捕",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xazRIZnoyTjBOVlhQMy1BX1lZaE1BRVZ4UzBpblBqejZORzZqVWtvZTJuMDRXR2xPMVJIRzQtTGkwWFFzOVJyTlVLOUY0WlA3eW4wbzFTZHBPVnVYeWc?oc=5",
       "date": "Thu, 03 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "飲酒運転取締り強化月間 県警が一斉取り締まり",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLQXhmeDlRRGtPaC1MTjlCUW5oTG93TXdKN0VCZG5oVzRfWmpJQnZQR01iLTBGOURsa0V1SGxhanhlbW9nZU5EdEdaTDI1QlE2T2N5cXNIeU5sNHhIckE4U1BsRXJvTzg?oc=5",
-      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -112,9 +112,9 @@
       "date": "Sat, 28 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "治療を受けていた18歳少年死亡 南風原町津嘉山のバイク事故（沖縄タイムス）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBCT3pvdWpXb3prSUhkWWRROW1vQzNXWGNPT1l4Y2IzQlBhYnZUOGV0S1NmbEdDallvODNkSlhXRjYxbVYzXzNYVGpFU0VCTUhlY2dsbFE0Q29SdkJzUnpEVWMwa3N5Xy1fY2lLUU1aMnozNFJJSTBhUVNoN2RENFk?oc=5",
-      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
+      "title": "バス同士が事故 琉銀本店・沖銀本店近くの交差点 那覇市",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ySTdpdnFaM21VWDhMNHJTcnE4Y2ZCTmJ3Y3RQSHA3WldKZlhSVXZ4TldmWk9fSFNYZUJtNXNHam5oWFBMbkN0UEU2ckFabEtRcF9FRjZEekFnT1dyRkE?oc=5",
+      "date": "Fri, 11 Dec 2026 09:27:00 GMT"
     }
   ],
   "official_links": [
