@@ -1,69 +1,95 @@
 {
-  "generated_at": "2026-12-13T06:01:24.450631",
+  "generated_at": "2026-12-13T09:01:20.894349",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 0.6,
-    "temp_max": 4.1,
-    "temp_min": 0.6,
-    "precip_prob_max": 80,
-    "precip_sum": 0,
-    "wind_speed": 5.4,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 1.6,
+    "temp_max": 4.0,
+    "temp_min": 0.7,
+    "precip_prob_max": 88,
+    "precip_sum": 0.1,
+    "wind_speed": 7.7,
     "hourly": [
       {
         "time": "00:00",
         "temp": 1.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 80
+        "precip_prob": 88
       },
       {
         "time": "03:00",
-        "temp": 1.3,
+        "temp": 1.2,
         "weather": "晴れ時々曇",
-        "precip_prob": 57
+        "precip_prob": 67
       },
       {
         "time": "06:00",
-        "temp": 0.6,
+        "temp": 0.7,
         "weather": "晴れ時々曇",
-        "precip_prob": 45
+        "precip_prob": 39
       },
       {
         "time": "09:00",
         "temp": 1.6,
         "weather": "曇り",
-        "precip_prob": 14
+        "precip_prob": 22
       },
       {
         "time": "12:00",
-        "temp": 3.5,
+        "temp": 3.4,
         "weather": "晴れ時々曇",
-        "precip_prob": 4
+        "precip_prob": 10
       },
       {
         "time": "15:00",
-        "temp": 4.1,
-        "weather": "晴れ時々曇",
-        "precip_prob": 31
+        "temp": 3.9,
+        "weather": "曇り",
+        "precip_prob": 35
       },
       {
         "time": "18:00",
-        "temp": 3.0,
+        "temp": 2.7,
         "weather": "曇り",
-        "precip_prob": 31
+        "precip_prob": 39
       },
       {
         "time": "21:00",
-        "temp": 2.0,
+        "temp": 1.9,
         "weather": "晴れ時々曇",
         "precip_prob": 12
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05ZXBGU1g0Z3JDUWhhU191WnlpUUVubWxXQnA5b2dXa1dUUnpBNGRrLWUtRnhOTE1qcUU5emNmaElNVGo0OF9QYzVDVTFURlZHR3BqZEJVbWVVdw?oc=5",
+      "date": "Tue, 08 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmQWJsbG9IOS1DaUEtMURaRzJiOFpkOGhUVGtiR0NGNEZaVWxoQmdlZk5iQTdKd3ltU3NSTDNjSzItMjM0SlZzNS1keFlpNnhjRDlFRm0zaTc3TUdyNG1LZm1lLWZUVFZqb2d1TDVYRdIBdEFVX3lxTE5ETzhDaWQyUkVBTFJMbkk3SXgwQ3oxWGpUVHprbUd0MzRxYnRfNUk2SG1DNzFucGtfM0VINjh4Y05DV2dEdnp5SXBVS2Jyd0NTMnBjSGxjOVV0WVV3VnJxX3k5aFBPWlhjbGhKRkU2SFhtMUVQ?oc=5",
+      "date": "Tue, 08 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月12日（土）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMXJlRWJ2OEVhRE9HQU9neUZQNTB0NmVUbFFHTlpuaDBiWDAyNHpVOF9GbnVidzdUVnRSMEg3Unk1T19wcDRvcTI0RVdDelZPNlFvRjhUWWdaUHMxMnUtZk5hTlNUUUxvM1Roc25xNNIBdEFVX3lxTFBJOXh2ZXdpOWFBNjJ3QkVIMng1UVM1cExWUVdTdzBRSWRNS0Q1WmxfMXBIaWF6UUFuZEo3VGtFRUJxX2hkVThQRW9PMmJEeUlwczk2ODZqMy1sNzUyeE44OTRqYkVITWNfZHRtTTRfVUxfcGw5?oc=5",
+      "date": "Fri, 11 Dec 2026 20:08:28 GMT"
+    },
+    {
+      "title": "留置中の男性死亡 覚醒剤取締法違反容疑で現行犯逮捕され青森警察署に留置 青森県警察本部発表",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1JodlVfdlZmOS10cnRMNmVjUVdTZl90NmRkTWY0alBHRHF0blR0c3hxYl9iYzRuV0hlWm9uaTVsM1FlVTRlRDA2X1g5bHczU3RoRFk2QXlkdVQwSkthdnFUamNsN29jZFkyNXVsZ01rRHd1SVNVandUTG1nNTFGUk9nd3lzYm8?oc=5",
+      "date": "Thu, 13 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "鹿児島県下一斉飲酒運転取り締まりで23件摘発1人逮捕　県警「飲酒運転撲滅にむけて取り締まり強化」",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBM1M4c2RqVmtSTTFyX0JqMUpWdW1VbE1qTU5qSmZ3c2dXdVI5YmJTSkxOeXpRWXZKWHNDTUwzMmtlV1FsdlRRU0F4X1lNVzRxYXlqeHp6SmRRYkdONXRHRmZFampNU0xXNDltbDZLQdIBdEFVX3lxTE54MEhEa1J0OVNjM1NSOHhndGlRNk9vTXNJYzVlS3VTcXR0VHN0VDhnbWl5aW1uVkl1MzZDVF9EM3IxcnZrZV9KOVNJOXg1enhmZUdySzZPNW1TNUdvaWZpazVzeVJCQkJlYmt0anMyTGFGOXIx?oc=5",
+      "date": "Sat, 12 Dec 2026 03:50:12 GMT"
+    }
+  ],
   "accident_news": [
     {
       "title": "陸尉死亡 検視要請で事件発覚",
