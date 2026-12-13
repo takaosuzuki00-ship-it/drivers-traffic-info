@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-13T18:03:02.455005",
+  "generated_at": "2026-12-13T21:03:20.321751",
   "pref": "福井県",
   "region": "中部地方",
   "capital": "福井",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 8.2,
-    "temp_max": 10.2,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 7.6,
+    "temp_max": 10.1,
     "temp_min": 4.0,
-    "precip_prob_max": 83,
-    "precip_sum": 1.4,
-    "wind_speed": 3.6,
+    "precip_prob_max": 73,
+    "precip_sum": 1.9,
+    "wind_speed": 3.1,
     "hourly": [
       {
         "time": "00:00",
@@ -45,25 +45,30 @@
       },
       {
         "time": "15:00",
-        "temp": 10.1,
+        "temp": 9.7,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 4
       },
       {
         "time": "18:00",
-        "temp": 8.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 8.4,
+        "weather": "曇り",
+        "precip_prob": 8
       },
       {
         "time": "21:00",
-        "temp": 7.8,
-        "weather": "弱い霧雨",
-        "precip_prob": 43
+        "temp": 7.6,
+        "weather": "霧雨",
+        "precip_prob": 37
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "【交通取締情報】福井県警 １月１５日 | 社会 | 福井のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04NkZXUXVSdWR1RjVyZkVmSWc5NTJiNk9XLTAzNExfQnRvdE9fVk5TZ3ZFUS1EMGZOY2xOUFBvRzRpUnV1UFZQUEJwVF9DeXBEaVh1cmJENmY5dUQtTmc?oc=5",
+      "date": "Thu, 15 Jan 2026 08:00:00 GMT"
+    },
     {
       "title": "【交通取締情報】福井県警 １月３０日 | 社会 | 福井のニュース",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPajE3ZXR4aXAwTnJCYUxmN055ZVJhRFJIRzFlTjZKRGdRMDN0QXF3cjRSRFpOLXlUbjRhN2xLWXVGendwVlE2cmJrN2pxYW42NU93MTJVUVZLTEdFZlE?oc=5",
@@ -83,11 +88,6 @@
       "title": "「福井県警」になりすまし？詐欺拠点摘発 フィリピンで日本人含む17人拘束",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RRktUVThDMGFqV2psWnQ1N0Y1al9RSlg5dUVMNmM0QTlGSWRaZXdLaFFLTXpuNmpuRzN0dmhmZzNkb2lkVjVuOF9WdC1yQQ?oc=5",
       "date": "Mon, 23 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "「紛失防止タグ」知人女性の車に取り付け、ストーカー規制法違反容疑で県内初摘発",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZN2JRaldYcHMtSWhKYmVXTzZZNHBodjVuU0gwNDBOd1daMVlCSFVlLWNTOUVEbXN0MUNzUnRrRUlvWHRBTm1XRmhOR04yaW9vbWt4MFBMSnd6WXF1VzBJcmRRM2xyYndhU21iaEpCQWJkQQ?oc=5",
-      "date": "Wed, 01 Jul 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -113,8 +113,8 @@
     },
     {
       "title": "単独事故で72歳男性が死亡 車で住宅の木製フェンスに衝突後バックし電柱にぶつかったか 鯖江市五郎丸町の住宅街",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mTUlIUm90NDhjcHVINGE5Q2lod1hiYWc0R2thUHJLaldHdXF3NzRKZEplQzUydHFkUndaWl96b0hMRWRBamJzLTJ5dm4wa2pNcVJLdzBveS1Vd1dXSFc1TDBzYTRMcDVMMDNxUzlxZ0o3ZHJxdVpYSGVGeGhIb00?oc=5",
-      "date": "Tue, 08 Dec 2026 06:21:01 GMT"
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNaWpJUlp5aXdxRGFsd1lHMFdsTnE3LTNLN0FmdUpsOFhMZmgwZTV0SURxakdRUm81YWxRTDd1b2NaNnZDaUVBTFFkNGU1TFJJNi00dFY0WFBQa2dGajNwbmdINDIxVXA4MVdCTTJVdnVkbGVIdy1xVGF6WlVTOUlKTnFXOEVmR2RiakFvU0N2empTWTB1MlNhaXpVQkZ6NXR0bXd2djVWZ3Q3SU1mZ3BPVDJnU00zR3VEZ0R6bUd3WTBtUWtva1AwWmRUS1o2VHBBVi04THhuYkRib1JkUVhwYnMtVGN5RkNWOXpIUUJ2RGljVDdsWENuQTc0Ymg2ZTBpazJyNnliUElEa085Y0x3YU1YcGRTSDJDMDYyeXJUYnptMzZaNnF1bTdYLURZems1cVRJZWRBMXdIUGdJMExka2NWVFNnWUQ0Xy1SaHBSamNqVWU1Vy0xTS0tOA?oc=5",
+      "date": "Tue, 08 Dec 2026 06:20:00 GMT"
     }
   ],
   "official_links": [
