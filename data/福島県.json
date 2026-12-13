@@ -1,10 +1,84 @@
 {
-  "generated_at": "2026-12-14T00:01:59.634926",
+  "generated_at": "2026-12-14T03:02:12.293159",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 4.4,
+    "temp_max": 4.6,
+    "temp_min": 1.9,
+    "precip_prob_max": 100,
+    "precip_sum": 17.7,
+    "wind_speed": 1.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 4.6,
+        "weather": "霧雨",
+        "precip_prob": 41
+      },
+      {
+        "time": "03:00",
+        "temp": 4.4,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 4.5,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 2.2,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 3.1,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 4.0,
+        "weather": "弱い霧雨",
+        "precip_prob": 47
+      },
+      {
+        "time": "18:00",
+        "temp": 3.3,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 2.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
+    {
+      "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GRUxtb3lxZW93SUF6dFhCMk1seW4wSVo2UUt2SVhwcjBxakVvQ0N3Z1FPS2FBamhobkFnTHUydF8yS29weXhGZjRreUg0YUxEcTdlR3lLdw?oc=5",
+      "date": "Fri, 11 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月13日（日）【熊本県 交通取締情報 午前・午後・夜間】",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jam9fdHBQVFdway1VcEhwYWtCdGVUa1p1YzV0REpJOE9sQmQwS0pTSEpZbV8yMjV5eEtHcGM4TXc3SUVQbTlQSFlCOTZvcktlUWtCUHdNdzRaRDloN0FMektnV1ZNd3R6VVc2UFczb9IBdEFVX3lxTE9vOWZMQ0hXSUdFclg4cmozVVUyX3FZTWVfbGlRZ3dJMFY1Mkw1dzN1dnREZkVjeFpGdGpDY3FfM0tuWU1FS0YzWjBZZHVHNjFuZmFXOUh2MkFJVGpPbFNfNlUwSExKZlNZanFzTE5SZ0NnTmx6?oc=5",
+      "date": "Sat, 12 Dec 2026 20:09:14 GMT"
+    },
+    {
+      "title": "12月9日（水）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aZFNHQTB4NmNFVmVuMXFSX3YyN1B1UmZpRkVVeTlVUG5XZXUtMnVWdVdiYk1QdjdsVjJ5LUtBVGdsSXN5M2stX19aQ3U2VUk5bm0yZlctbw?oc=5",
+      "date": "Tue, 08 Dec 2026 20:02:00 GMT"
+    },
     {
       "title": "キプロス、検問所新設合意 国連総長と南北首脳会談:国際",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjOVhTNUFjYXZqeE1wY25uaklOMzRsTVlmTDJGSDFfUks3bnZDQnR4MGhpcmJmWTVhazNLZzBBMFRPMGpHQzlUbmRFY3RvY2FpUkJuZkxERG5xcUtHQzdPMjZuMThSUUhuaUE?oc=5",
@@ -14,21 +88,6 @@
       "title": "国道４号で夜間検問実施 須賀川署",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUWlWdlVEelhiRWFYdWNfRFdPYkRfMmhsalVCZC1UcXM1cXpvUmo4QkZPd0FRZkJzajBtdjE5dkRxbnVkUW1sdjJUV2Z1dEU?oc=5",
       "date": "Thu, 23 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "title": "飲酒運転根絶へ厳罰化 県警が検問強化し撲滅目指す 福島（2026年8月5日掲載）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTENMZVZnN2tFSk1vWFNtVzVFYm5FbDBoTXI1RWl3YTBxUDBVbVpteHd4MXI4aFh0TG9MNF9sTUR4Q2M1M20tMEJlaXlUSHZLNUo1TkpYWUV3dTdMS3VhOVdIWnRURF9oYm16VFZRWG14dWZKZVpvcDFXbU5qRlU?oc=5",
-      "date": "Wed, 05 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "title": "飲酒運転撲滅へ 駅前で夜間検問 いわき中央署",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5oM3NTVy11cjdZdzNNRDJfWTdZVnVxRGZKX2hVbHJXb0dLUldPUFA4UG52NUxvOUlxM0Nrb1hwV0lIRElwWHZWOW5QVQ?oc=5",
-      "date": "Tue, 28 Apr 2026 07:00:00 GMT"
-    },
-    {
-      "title": "松明通りで夜間検問実施 須賀川署",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LSElLUmoweGJfR3pHNEN2bDE0U3pRVTNGWGVDbGtUS0l2Rk1Lb09tOEdrak9nWUNJMEJEMGlSTzZhUThQV3QxbXBTemdndGM?oc=5",
-      "date": "Wed, 07 Oct 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -53,9 +112,9 @@
       "date": "Thu, 10 Dec 2026 23:52:00 GMT"
     },
     {
-      "title": "福島・いわき市のアンダーパス水没、女性死亡事故前に排水門閉鎖…市側へ即座に伝わらず",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pa0NyU2o1UGszeXlaWWxhZmd5YnVSaUhJSEI2VEp1LTJfNVFWLWFTTG5LV3VNbndmazRUX2w4ZjVpUG1VSnZwR3hlbUJSeFY0OGtxbkIyeTkxc195ZWxKY0k4M1BDUQ?oc=5",
-      "date": "Thu, 10 Dec 2026 23:48:00 GMT"
+      "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5RdktjMWRJbmlERUNhemt4TlZzNzhJMEEtQ2s4ejkzT2JjcnNlM3NqVkZNTEZGbGY2TTRkOTgycXZkekxRRzM4OWZuOA?oc=5",
+      "date": "Tue, 08 Dec 2026 22:35:00 GMT"
     }
   ],
   "official_links": [
