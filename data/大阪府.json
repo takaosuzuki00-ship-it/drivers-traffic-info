@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-14T03:04:48.100937",
+  "generated_at": "2026-12-14T06:04:34.784693",
   "pref": "大阪府",
   "region": "近畿地方",
   "capital": "大阪",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 11.1,
+    "temp_max": 14.0,
+    "temp_min": 10.1,
+    "precip_prob_max": 100,
+    "precip_sum": 12.4,
+    "wind_speed": 5.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 10.3,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 10.8,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 11.1,
+        "weather": "霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "09:00",
+        "temp": 11.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 80
+      },
+      {
+        "time": "12:00",
+        "temp": 12.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 8
+      },
+      {
+        "time": "15:00",
+        "temp": 13.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 11.5,
+        "weather": "曇り",
+        "precip_prob": 4
+      },
+      {
+        "time": "21:00",
+        "temp": 10.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "自転車の交通違反に対する交通反則通告制度の適用について（令和8年4月1日施行）",
