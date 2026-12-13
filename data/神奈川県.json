@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-13T15:02:38.651926",
+  "generated_at": "2026-12-13T18:02:43.540954",
   "pref": "神奈川県",
   "region": "関東地方",
   "capital": "横浜",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 10.5,
-    "temp_max": 10.6,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 8.9,
+    "temp_max": 10.9,
     "temp_min": 6.7,
     "precip_prob_max": 69,
-    "precip_sum": 2.7,
-    "wind_speed": 7.0,
+    "precip_sum": 7.5,
+    "wind_speed": 10.1,
     "hourly": [
       {
         "time": "00:00",
@@ -39,26 +39,26 @@
       },
       {
         "time": "12:00",
-        "temp": 10.3,
+        "temp": 10.7,
         "weather": "晴れ時々曇",
         "precip_prob": 4
       },
       {
         "time": "15:00",
-        "temp": 10.5,
+        "temp": 10.7,
         "weather": "曇り",
         "precip_prob": 55
       },
       {
         "time": "18:00",
-        "temp": 10.1,
-        "weather": "曇り",
+        "temp": 8.9,
+        "weather": "弱い霧雨",
         "precip_prob": 69
       },
       {
         "time": "21:00",
-        "temp": 8.9,
-        "weather": "弱い霧雨",
+        "temp": 8.1,
+        "weather": "弱い雨",
         "precip_prob": 49
       }
     ]
