@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-15T00:07:27.590669",
+  "generated_at": "2026-12-15T03:08:08.395028",
   "pref": "滋賀県",
   "region": "近畿地方",
   "capital": "大津",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 9.2,
+    "temp_max": 10.6,
+    "temp_min": 8.0,
+    "precip_prob_max": 59,
+    "precip_sum": 0,
+    "wind_speed": 10.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 9.8,
+        "weather": "曇り",
+        "precip_prob": 59
+      },
+      {
+        "time": "03:00",
+        "temp": 9.2,
+        "weather": "晴れ",
+        "precip_prob": 14
+      },
+      {
+        "time": "06:00",
+        "temp": 8.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 8.9,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 10.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 10.1,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 9.0,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 8.5,
+        "weather": "晴れ",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
@@ -53,9 +112,9 @@
       "date": "Fri, 27 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "高齢者の事故抑制へ滋賀県警などが「交通安全教育研修会」 身体的特徴など説明",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBWb1pYQW9PbDFZdnZvY0hTakFmSlFLR1MxS0pkdHFVX3Jjd2ViUGE2ZVJlNUlEWV9tZkZyTnFwc1lTYjVTblR0S1hTVzgzMldCRE9GcWFNczJJcjhKeHpRRno2QndSR0poTzJaVnplTm4zR29LX2c?oc=5",
-      "date": "Tue, 08 Dec 2026 11:41:15 GMT"
+      "title": "JR南彦根駅で人身事故、62歳女性が快速にはねられ死亡",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94MnJzTGdQanBUTnZSN1NJM1Q0RTdYeXNQeDFVdnBkeGZRMGVQTUpKS2VFb01MbVNfUm5lcXJyZ184akh0Mk1qZTNkQ3pkX1IyN25nbGtqYkE?oc=5",
+      "date": "Mon, 14 Dec 2026 00:56:00 GMT"
     }
   ],
   "official_links": [
