@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T09:02:51.842078",
+  "generated_at": "2026-12-14T12:02:59.857304",
   "pref": "三重県",
   "region": "近畿地方",
   "capital": "津",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 11.0,
+    "temp_now": 13.0,
     "temp_max": 15.8,
-    "temp_min": 9.3,
+    "temp_min": 9.0,
     "precip_prob_max": 100,
-    "precip_sum": 17.2,
-    "wind_speed": 2.6,
+    "precip_sum": 18.4,
+    "wind_speed": 2.5,
     "hourly": [
       {
         "time": "00:00",
@@ -27,7 +27,7 @@
       },
       {
         "time": "06:00",
-        "temp": 10.4,
+        "temp": 10.5,
         "weather": "雨",
         "precip_prob": 100
       },
@@ -39,31 +39,36 @@
       },
       {
         "time": "12:00",
-        "temp": 13.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 10
+        "temp": 13.0,
+        "weather": "晴れ",
+        "precip_prob": 20
       },
       {
         "time": "15:00",
-        "temp": 15.5,
-        "weather": "曇り",
-        "precip_prob": 6
+        "temp": 15.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       },
       {
         "time": "18:00",
-        "temp": 12.3,
-        "weather": "曇り",
+        "temp": 12.5,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 10.9,
+        "temp": 11.0,
         "weather": "曇り",
-        "precip_prob": 12
+        "precip_prob": 4
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WmVKLUhZMHgwaWpCbmRjSTFuTU1SNm43UHVfZ2FZLWluSFlkVWVEb3lCZ2ZWSXFWQktEZzVHRWdEQjRhUkJjeERKNGVlUkdjVTdoa2RQVVZkXzRIeW5xN1B1Skdyc3Y5N3BjVkV1ONIBdEFVX3lxTE5OdXVSdy1pZVJSOEdiREhEZEZMZ3RVc2o3QThzdHk1cVdxUjQxNEcyRnVWM3FZTlFiZ2FmUFhqMlUzenpNOHBkTkpzSW5JV1FNb3hxLUxuRGhJWFhGREVER0QtVGFtQmxibTFmV29RMVk1Z3VD?oc=5",
+      "date": "Sun, 13 Dec 2026 20:02:00 GMT"
+    },
     {
       "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GRUxtb3lxZW93SUF6dFhCMk1seW4wSVo2UUt2SVhwcjBxakVvQ0N3Z1FPS2FBamhobkFnTHUydF8yS29weXhGZjRreUg0YUxEcTdlR3lLdw?oc=5",
@@ -73,11 +78,6 @@
       "title": "１２月１４日（月）【高知県 交通取締情報】午前・午後　各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUVlScC1rTVl3N19CNWF1N3pBdlFEWnItVEVYRURJWXc5M1RRSnZHNWxBVFB0VVdBVDZfMkJqZHR1XzgxVW1SdXNleHhNQjRlZkQ1d0xjMS11Vi12SGtDTEJUS1RONl9HcHFuNFFqNGtzNXdhV1JYUXV0aTN6TExoc1hYVkJNdk14T3VoYU0xRml5VGlha2paOXVvc1JjZ3NvdUZselI2eWt3WjlTcE9IYXE5NS0xSzR2SUhvNV80Q2dBXzRGSXFn0gF3QVVfeXFMUFdRMjNWeHFpS0d0WXBLSjRJTDZ2aVduYkpmWmN4WjNpYnc3RGRwelV2MU1ueGlNSWJ4bi1YSUdWQ2YxZWk4cUhyYUhBWkcxd1dWYWZuekF0UjMzZmQycFhQN1M2MkhJUmxQRFVoZ09GMUpadWZIbkE?oc=5",
       "date": "Sun, 13 Dec 2026 20:09:36 GMT"
-    },
-    {
-      "title": "12月13日（日）【熊本県 交通取締情報 午前・午後・夜間】",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGVqZmxVQUdibTR3U2NfM1RCMTd5WGd3eVdlUzdsODloYnhQX0gybHY3X1d1WGZDXzBBWkhPWHhyOWlIWkEtTXhLS2RWTmlFdk9IOU53TUtqNzJJSUNSaGU3ZWZYNHkwQkZlR0NNanZMa2VYR3lnNTJXX0E5OWpnZEtB0gF0QVVfeXFMT285ZkxDSFdJR0VyWDhyajNVVTJfcVlNZV9saVFnd0kwVjUyTDV3M3V2dERmRWN4WkZ0akNjcV8zS25ZTUVLRjNaMFlkdUc2MW5mYVc5SHYyQUlUak9sU182VTBITEpmU1lqcXNMTlJnQ2dObHo?oc=5",
-      "date": "Sat, 12 Dec 2026 20:08:29 GMT"
     },
     {
       "title": "三重県内一斉に飲酒検問 松阪署は1件摘発 大台署はなし（夕刊三重）",
@@ -91,6 +91,11 @@
     }
   ],
   "accident_news": [
+    {
+      "title": "三重・松阪市の県道で重傷ひき逃げ 横断歩道で歩行者はねたか 車は逃走中（中京テレビＮＥＷＳ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sRi01V190NXR5ZElQQlpTbWo2c2xrLVVCb25qaC1xTm04RW5Lemd4UVl5MFhfdzAyVXpPMTd3bi1sNHhpZVBGNExhRmpnRWJnMmRSUUFNSE1fczhrMHRXYy1ObU94M05saFkxWno0aGxHc1B3UWJTOTI4bHFwcmc?oc=5",
+      "date": "Sun, 13 Dec 2026 21:59:00 GMT"
+    },
     {
       "title": "交通事故やトクリュウ被害防止へ中学生が啓発動画 三重 松阪",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EckNNYlJUMDJDU1lBSTJmVzhuV19qRE1VTk13T0x4TGNXWTBnSmtIS0NGTXk2ajRZTnZpTGFOd2kyTFl3VDNSdzdHSkFuVnQ1S0p5VGpkeFA3angwd1A4?oc=5",
@@ -107,14 +112,9 @@
       "date": "Sat, 05 Dec 2026 03:22:15 GMT"
     },
     {
-      "title": "松阪市で救急車が自転車と衝突 搬送先で0歳児の死亡確認、消防は約4分の遅れとの因果関係を否定 三重（三重テレビ放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83RFRtQXB2NGNVb2owV2pacXo3NVllN3kyVkNnRlBpU3g2VW51Q0pnUEpCdzR3UXhxa3FxMHcxREdVWUk3azIyQUtkOFdvSzJpRm5PcVlfM3p0WFdvWk9LMF9zY05ISXJoRE9JWGtXYlVVd2ZXckdwVUlPT3dSeWs?oc=5",
-      "date": "Sat, 05 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "車同士衝突、男性重体 鈴鹿の国道、女性軽傷 三重",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQMFlVV0JIdUxINHI5c25objA2aEhGejZrX1lLOUswR2FxVWdlVGl5Sjh0eTRyMzhEeWF1clVlSmktTEtXV05KaWpBbUw4eUVDekVDdkZzUHRTa2RwSzRLbDZBTjBDWHR2WW16YlRxbDBOa3VlQnJaRTVPT3E2el8yUktsc3R5X3IxQ283cUkwYVZNV055aVlnam90dXpPd05ycGFmMlhLbGJPVGtzUHlUTFl3UlRsc3RkcnFRaXV0MW03QktFTDZYak1fZG5IM0c4NGNtd3NrYnRvc2lXNWs4ZTA0UDh6SzZlTGpaSzRrS3RQUnBzNjVUU3k2c2hHMXdIUFNOSHR4eVRaT0VkeXQ4dGNsa0FNQTdfWUE1UHJReEZIZjFrdmllQU5nMGNOTmsxU1FWZnVLSjQ3c0E3V2FLZVFXNG9yU211YnJpZkMzRFdaYjJLeFFXUEx5SHVkUQ?oc=5",
-      "date": "Tue, 24 Nov 2026 08:00:00 GMT"
+      "title": "歩行者の男性（75）が車にひき逃げされ左足の骨を折る重傷 三重・松阪市",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzcE5mY3h3ZW5DcWtwenNSLXkxVFlhMjJJMTBLc0dqUDB3S2V6WUF6aTZhUkZoY05tYU5LRW9NajQ0UkFWZEU5cU9VOERhQWlaMDZ3T2cyTE1LQlFZT3lYaExHNzlmbE5ocVFWYV9XcU1TRm9X0gF6QVVfeXFMTmt6LS1zNnJRSnZvVWxfYlR0S3pRQml4UU56STE3aVZsZEppTFJ5Mmt4MnZTRGVGMndGYWJySzNHX3p5RXdGVlAtZEFkbEI1OWE2Q2hpcXptbTY5c1N0TTF5V04xY2NPOENIcVVDRDF2YVRaYzNXU0wtbkE?oc=5",
+      "date": "Sun, 13 Dec 2026 23:18:19 GMT"
     }
   ],
   "official_links": [
