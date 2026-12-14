@@ -1,69 +1,74 @@
 {
-  "generated_at": "2026-12-14T21:04:34.642713",
+  "generated_at": "2026-12-15T00:06:50.715421",
   "pref": "岐阜県",
   "region": "中部地方",
   "capital": "岐阜",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 10.6,
-    "temp_max": 14.2,
-    "temp_min": 8.9,
-    "precip_prob_max": 100,
-    "precip_sum": 22.6,
-    "wind_speed": 5.8,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 8.9,
+    "temp_max": 12.8,
+    "temp_min": 5.9,
+    "precip_prob_max": 47,
+    "precip_sum": 1.5,
+    "wind_speed": 5.4,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 9.0,
+        "temp": 8.9,
         "weather": "霧雨",
-        "precip_prob": 100
+        "precip_prob": 47
       },
       {
         "time": "03:00",
-        "temp": 9.4,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 7.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 16
       },
       {
         "time": "06:00",
-        "temp": 9.5,
-        "weather": "雨",
-        "precip_prob": 100
+        "temp": 6.9,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 9.9,
-        "weather": "弱い霧雨",
-        "precip_prob": 98
+        "temp": 7.8,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 11.0,
-        "weather": "曇り",
-        "precip_prob": 86
+        "temp": 11.7,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 14.2,
+        "temp": 12.5,
         "weather": "晴れ",
-        "precip_prob": 10
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 11.9,
-        "weather": "曇り",
-        "precip_prob": 90
+        "temp": 8.8,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 10.6,
-        "weather": "霧雨",
-        "precip_prob": 35
+        "temp": 7.3,
+        "weather": "晴れ",
+        "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "令和8年 速度取締り指針【海津警察署】",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xQmFQb2ZxNWNCdTdUc3ZZdF9TMjNVWWMxdnBXcXBoUF9lYkFJVnZsNW1QM3VCTVEwVHVoZ1NMdXBxTzVjZEdXUWZEZURyR2hBdUJOMDNzTS1YVVhrUEpOeGwtV2E?oc=5",
+      "date": "Wed, 28 Jan 2026 07:43:41 GMT"
+    },
     {
       "title": "忘年会シーズンを前に…岐阜県警が飲酒運転の一斉取締り 岐阜市内など県内4カ所で約140人態勢で行われる（東海テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzb1VYM2o2SlVmY2Q2LVdqczlTNHI3NGxxRUZGc0xacFpCUHRBM21iRGYxWmhRQmczWkRaT3VOWE9xTkc4LWRhT2FkRGxlUEM0Zk4zaWNGLTgyX3E1QVpqSE80SUdiSExXZWdSTWsya0x5WThkUGZpTUQ1UFhGT2c?oc=5",
@@ -83,18 +88,13 @@
       "title": "【速報】れいわの山本太郎代表が法定速度違反で摘発",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xWHd3QXhPQ0dIN0dNS3J3dHhDWWRIWUp3dEJfTGJrdmZmRVFxby1QTHRkd2lpaFhEREEtQ0N2Y0JndVpPMkpncHdCUQ?oc=5",
       "date": "Fri, 03 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "title": "出入国管理及び難民認定法違反被疑者の逮捕",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16N0wwN1E5UE5FaVd0bXVLMFdocEZjN205YVdoRDByeUhoYkVWNkR6WVVCbVVJeXNheW9DYVFQQU5ZXzRWcks0WmdRYnUtUXNVNEFGMjlFdVJlVUJkMlZMd0ZTRQ?oc=5",
-      "date": "Fri, 28 Mar 2025 05:57:41 GMT"
     }
   ],
   "accident_news": [
     {
-      "title": "交通事故や特殊詐欺、被害防止を 岐阜・恵那市岩村町で年末の交通安全県民運動と年末年始特別警戒の出発式",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1dmlOWFBScnlfQTRBdnRQWmNjYTlya3BhTHd1d0p3R2hmWlpyNzh6ejJLZy1weXVicHF2WEp2QnZHd1ZKd2YzUVBNcDFFa0VzRzFuM2ZR?oc=5",
-      "date": "Fri, 11 Dec 2026 10:12:00 GMT"
+      "title": "踏切で電車にはねられ男性死亡 岐阜・可児市の名鉄広見線",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03VHNaUE5Jd1BNM3hLOGFPYUktQUpqNVNHQXJsaHJnSGI3WXB0SDlmRW8yc1BtTWNXcWRuMENSLXNkR2ZqRjh1RkJSRzk1WW5LeHAzSFVB?oc=5",
+      "date": "Mon, 14 Dec 2026 10:48:00 GMT"
     },
     {
       "title": "トラック同士で正面衝突 運転手の男性が意識不明の重体 岐阜県関ケ原町（ぎふチャンDIGITAL）",
@@ -103,7 +103,7 @@
     },
     {
       "title": "岐阜県大野町麻生を通るときはこの場所に注意！ 今年だけで19件の交通事故があった交差点、原因は…",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MZXpHUjJkLVNGaUtVVnhNWHl0WHUxbGJLZXZ1WXU0UGUzTEhwZDJYVTFLWnR5LWRWa205NVdCNllkb2pjdFBoWl9uYWlrR3NKQ0FTUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wcHd3M1VpQXg1MGdwVXBOZFBNd1lQc2ZvcHpGcUhsbTNZTWRsNm1JNXQzOVZTbHlzS2tlYzJMUktEeW9weGVKZFUyOXRSaUF3NXUtZXE2cWdaRDd0QkliSg?oc=5",
       "date": "Fri, 11 Dec 2026 02:00:00 GMT"
     },
     {

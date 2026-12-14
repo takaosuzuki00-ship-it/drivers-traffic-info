@@ -1,19 +1,78 @@
 {
-  "generated_at": "2026-12-14T21:08:08.249354",
+  "generated_at": "2026-12-15T00:10:27.850782",
   "pref": "熊本県",
   "region": "九州・沖縄地方",
   "capital": "熊本",
-  "weather": {},
+  "weather": {
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 11.8,
+    "temp_max": 15.9,
+    "temp_min": 9.4,
+    "precip_prob_max": 8,
+    "precip_sum": 0,
+    "wind_speed": 6.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 11.8,
+        "weather": "晴れ",
+        "precip_prob": 8
+      },
+      {
+        "time": "03:00",
+        "temp": 11.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 10.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 11.2,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 14.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 15.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 12.8,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 10.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
-    {
-      "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数（RKK熊本放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40ajBtakV6UjFqczZ6TS04b1pXUFBtM3h2R1JGcmR5elQ1NzdvU1ZVOHVaNjFHYnpBVGhmSVlTRWxwQlJLS2pSZEsxTkxXWmRsNFNQaFF3VDlMM0UteHVVU3dtQTBZSkljckRJbXNhakpCWEZxSjhoNWc2WEJyRnM?oc=5",
-      "date": "Sun, 13 Dec 2026 20:02:14 GMT"
-    },
     {
       "title": "12月13日（日）【熊本県 交通取締情報 午前・午後・夜間】",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3dHhIUUNSVXdIZkRxbl95cHBPTmRRSWtYNmJjaEY2R0RWQjV1TXVLRGphUzdjeXZHejdwZDBBR3lKOUJrNlhORnhJQ04wTzN3TXF0eW9hWnJhQQ?oc=5",
       "date": "Sat, 12 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数（RKK熊本放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40ajBtakV6UjFqczZ6TS04b1pXUFBtM3h2R1JGcmR5elQ1NzdvU1ZVOHVaNjFHYnpBVGhmSVlTRWxwQlJLS2pSZEsxTkxXWmRsNFNQaFF3VDlMM0UteHVVU3dtQTBZSkljckRJbXNhakpCWEZxSjhoNWc2WEJyRnM?oc=5",
+      "date": "Sun, 13 Dec 2026 20:02:14 GMT"
     },
     {
       "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
@@ -21,14 +80,14 @@
       "date": "Fri, 11 Dec 2026 20:02:00 GMT"
     },
     {
-      "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数 (RKK熊本放送)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNanhUczhCTmV6WFZRV3k0NzNhdGZCdzFTRmhkbF9lNkg4dmJfMjNHR2c4SFVSeWM4dHRUai1MYXFuWWQxZjAwWXhVUWdwMm1TZ1pCWHFpRXZZMlptMElLX1hqcGktdmNLek1FZ2lpTEdlbXE3Y09iYmRDMmhPNV9IbHVyZHd0OGhhNl9IZG93?oc=5",
-      "date": "Sun, 13 Dec 2026 20:02:14 GMT"
-    },
-    {
       "title": "12月13日（日）【熊本県 交通取締情報 午前・午後・夜間】（RKK熊本放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yRDhHdkRSamNfOXZrUThyUUtxOTRuaWF4dVhuQzgzRjZQYjVKZVVkSGl2anMxQ2hWeld2TTlzS2hnZktwZFU2cUxRX0xDNWNocUFmNlM3OURIZUtuUlNtUnhibDRzTEpYXzlLdDU5bDJYRGVxX0tCWFlRS0JOMzA?oc=5",
       "date": "Sat, 12 Dec 2026 20:02:13 GMT"
+    },
+    {
+      "title": "12月11日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ZHZOeGN1ZkN0bGhWRkFrandENTNlVUNfNjFrcFYta1RPWE83c2NMX081Vm55SVRXRF9tVHgzX1ZZM3lGS3huRm8yZ0xMVTJBQ3NZdHl3T25GUQ?oc=5",
+      "date": "Thu, 10 Dec 2026 20:02:00 GMT"
     }
   ],
   "accident_news": [
@@ -38,14 +97,14 @@
       "date": "Mon, 14 Dec 2026 01:31:00 GMT"
     },
     {
-      "title": "熊本 九州道下り宮原SA付近で車6台の事故 4人搬送",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94RHJLeDNWTEJhQTZWQmhsbldaUG9fZ3Rhb01JN0F5VVppZ3JXdTh0QXU4Q2sxUGluS3I5YngxVlhaREY2NDFKTTQtb2JfdGtmVmcwV1BzTENxWUIwckRN?oc=5",
-      "date": "Mon, 14 Dec 2026 00:24:34 GMT"
-    },
-    {
       "title": "九州自動車道で6台が事故 4人搬送",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VRXlhYkxBZWZBYlZaN0t0WTdLcEVDNW9YRlNzYjBjc3pUUzk3dGtDSzBOdjZFMWUwUEhNcDB1S2dQalotMWJEMzhpZFBmVVJH?oc=5",
       "date": "Mon, 14 Dec 2026 03:20:43 GMT"
+    },
+    {
+      "title": "熊本 九州道下り宮原SA付近で車6台の事故 4人搬送",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94RHJLeDNWTEJhQTZWQmhsbldaUG9fZ3Rhb01JN0F5VVppZ3JXdTh0QXU4Q2sxUGluS3I5YngxVlhaREY2NDFKTTQtb2JfdGtmVmcwV1BzTENxWUIwckRN?oc=5",
+      "date": "Mon, 14 Dec 2026 00:24:34 GMT"
     },
     {
       "title": "九州自動車道で6台絡む事故 下りの宮原サービスエリア付近 渋滞最長5キロ 熊本・氷川町",
