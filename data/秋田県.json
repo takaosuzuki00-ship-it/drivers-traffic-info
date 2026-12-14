@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-14T06:02:01.678656",
+  "generated_at": "2026-12-14T09:01:24.319075",
   "pref": "秋田県",
   "region": "東北地方",
   "capital": "秋田",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 1.5,
+    "temp_now": 1.8,
     "temp_max": 3.7,
-    "temp_min": 0.2,
+    "temp_min": 0.4,
     "precip_prob_max": 100,
-    "precip_sum": 0.7,
-    "wind_speed": 2.3,
+    "precip_sum": 0.2,
+    "wind_speed": 3.6,
     "hourly": [
       {
         "time": "00:00",
@@ -21,64 +21,49 @@
       },
       {
         "time": "03:00",
-        "temp": 2.2,
+        "temp": 2.1,
         "weather": "弱い霧雨",
-        "precip_prob": 45
+        "precip_prob": 59
       },
       {
         "time": "06:00",
-        "temp": 1.5,
-        "weather": "曇り",
+        "temp": 1.7,
+        "weather": "晴れ時々曇",
         "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 1.5,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": 1.8,
+        "weather": "曇り",
+        "precip_prob": 98
       },
       {
         "time": "12:00",
-        "temp": 2.6,
-        "weather": "弱い霧雨",
-        "precip_prob": 73
+        "temp": 2.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 76
       },
       {
         "time": "15:00",
-        "temp": 3.6,
+        "temp": 3.7,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 2
       },
       {
         "time": "18:00",
-        "temp": 1.9,
+        "temp": 2.0,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 0.8,
+        "temp": 0.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月9日（水）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tRkIzQlpIY3F0Y2t5WFFpT0NOVjI2dTcybDVMR3Zua2plTWwtaUxNM3hoVDhza2U3Z19IUVFJYVU3WldMT2RmTlIxdjY3LVluOG5SQm52aF9KRGttQW1GWFhfZ1o0VUF3bmw5UHFB?oc=5",
-      "date": "Tue, 08 Dec 2026 20:08:15 GMT"
-    },
-    {
-      "title": "8月4日（火）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送 (1ページ)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zUWpiNUp0Vk9SWkV2aWZQSHJqWkx6TGZJQlNkaXU4a1Z6YWtKaU9ycUY3ODdKaTVDMkpwV0RCbm9qakY0S1pJQ1dnekIzdkF4UkZXOWhBOGMyQmRnZnBpenVtQXVRWXc?oc=5",
-      "date": "Tue, 04 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "title": "12月7日（月）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tRlVGejVxWlhMM2VvbW1CSnJMOG9iZDhoa0F5LUNlM0pPaE8zVUY4RDdGQmxRWlFHYWZKbkROOHZpQVA0U3RFbU4wbk52djNLQnlLY3dWbVQwTUR5dEdjdDFBZHEzeXZrVWNJS05kUdIBdEFVX3lxTFBUbkhzb3M1NzFIOTZYRWxCaGRPTW9BQUF5TlFaNVkydEVTTkdVRDllOWpLOHZWVXJZMFRxank1M2h5aFd2a0Jqa0JYVHlYOVR3TmE1VnpzYkJPX2NNQTdPT0F4Z2JWSjlycU9uRHB5RG5TMHdC?oc=5",
-      "date": "Sun, 06 Dec 2026 20:00:00 GMT"
-    },
     {
       "title": "キプロス、検問所新設合意 国連総長と南北首脳会談",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84QTc1cUFRNTFETlh6U0swVVlFT2FaRW92UUtYMzRIWGFuUS1ZelNXdEZ4cmZYZnpZem1iSThUUDJZVldxcS03QjBHVzB1bm1IV3ZlanZaYVM3R201Q1hJM3JB?oc=5",
@@ -103,7 +88,7 @@
     },
     {
       "title": "横手市の国道で交通事故、重傷だった男性が死亡",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5tMXFva1E1cHdDUkJ6QUVtTU1JdEd2RVBNOUZaOEMyc1g4b0FJb052M0xfQ3BfWTF6S3FvVjN3M1V1Tl9DaDVFQVpUYzRPOXQ1V01mY3BHTjZmd0IzdEp5X09B?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA1Y2NyMHdTWVFycERyMEloOFgtSkZKaFhFQTZWWkJJR05iMnJSSDNvNTdONV9SWmRlWDhDeE9QaWJZMThCUlEydTlvSQ?oc=5",
       "date": "Tue, 08 Dec 2026 01:04:58 GMT"
     },
     {

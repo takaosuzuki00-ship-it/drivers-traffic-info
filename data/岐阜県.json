@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-14T06:03:47.254886",
+  "generated_at": "2026-12-14T09:02:39.066724",
   "pref": "岐阜県",
   "region": "中部地方",
   "capital": "岐阜",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 9.0,
-    "temp_max": 14.2,
-    "temp_min": 8.9,
+    "temp_now": 9.7,
+    "temp_max": 13.9,
+    "temp_min": 8.8,
     "precip_prob_max": 100,
-    "precip_sum": 18.1,
-    "wind_speed": 1.5,
+    "precip_sum": 17.3,
+    "wind_speed": 1.8,
     "hourly": [
       {
         "time": "00:00",
         "temp": 9.0,
         "weather": "霧雨",
-        "precip_prob": 98
+        "precip_prob": 100
       },
       {
         "time": "03:00",
-        "temp": 8.9,
+        "temp": 9.4,
         "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "06:00",
-        "temp": 9.0,
+        "temp": 9.4,
         "weather": "雨",
         "precip_prob": 100
       },
       {
         "time": "09:00",
         "temp": 9.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 86
+        "weather": "霧雨",
+        "precip_prob": 98
       },
       {
         "time": "12:00",
-        "temp": 12.4,
-        "weather": "晴れ",
-        "precip_prob": 12
+        "temp": 12.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 20
       },
       {
         "time": "15:00",
-        "temp": 14.2,
+        "temp": 13.9,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 18
       },
       {
         "time": "18:00",
-        "temp": 12.1,
+        "temp": 12.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 8
+        "precip_prob": 35
       },
       {
         "time": "21:00",
-        "temp": 10.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 14
+        "temp": 10.5,
+        "weather": "晴れ",
+        "precip_prob": 25
       }
     ]
   },

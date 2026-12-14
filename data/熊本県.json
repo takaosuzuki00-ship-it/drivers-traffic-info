@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-14T06:06:33.758873",
+  "generated_at": "2026-12-14T09:04:13.419692",
   "pref": "熊本県",
   "region": "九州・沖縄地方",
   "capital": "熊本",
-  "weather": {},
+  "weather": {
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 14.3,
+    "temp_max": 17.1,
+    "temp_min": 11.8,
+    "precip_prob_max": 100,
+    "precip_sum": 10.8,
+    "wind_speed": 5.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 14.4,
+        "weather": "強い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 14.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "06:00",
+        "temp": 13.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 63
+      },
+      {
+        "time": "09:00",
+        "temp": 14.3,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "12:00",
+        "temp": 16.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 16.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 10
+      },
+      {
+        "time": "18:00",
+        "temp": 14.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 57
+      },
+      {
+        "time": "21:00",
+        "temp": 13.0,
+        "weather": "晴れ",
+        "precip_prob": 51
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数（RKK熊本放送）",
@@ -26,9 +85,9 @@
       "date": "Sat, 12 Dec 2026 20:02:13 GMT"
     },
     {
-      "title": "12月11日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE53ZHZOeGN1ZkN0bGhWRkFrandENTNlVUNfNjFrcFYta1RPWE83c2NMX081Vm55SVRXRF9tVHgzX1ZZM3lGS3huRm8yZ0xMVTJBQ3NZdHl3T25GUQ?oc=5",
-      "date": "Thu, 10 Dec 2026 20:02:00 GMT"
+      "title": "キプロス、検問所新設合意 国連総長と南北首脳会談（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HZG5paVd6ajZCekV5SkVlRXJTd2VsRGdHa0Fzbll6djFzd0RvNlBOSWp6VTd1aElYT1FxOUgyY1JScjZsWkZOcnIyaHNvWkU?oc=5",
+      "date": "Fri, 11 Dec 2026 05:44:04 GMT"
     }
   ],
   "accident_news": [
@@ -38,14 +97,14 @@
       "date": "Mon, 30 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "タクシーにはねられ歩行者重体 熊本市役所そのばの交差点（ＫＫＴ熊本県民テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xaXZMQmVkbEJSMDFVdHNzdjR6ODNEZ3RRQkNLQ2NxTmJCLVBLbkVCNTJhbUVuX1hyNEZBNFBpcXBTOURlZVRqV1l3N2Y1VERCcUNUeHBMT1E2RE5HXy1DZTNTc2JmVk9obEZJN1BWc1ZCaksyWkRrdW9lTF8zWmc?oc=5",
-      "date": "Mon, 07 Dec 2026 15:01:00 GMT"
-    },
-    {
       "title": "ワゴン車と衝突、歩行中の男女2人が重体 熊本市中央区の県道交差点",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqVzBLa3Bva3RaRC1sS2NKcFZDdFgtVjVuM0MzRks3QkdYRHk5S0J5bHJXS1BDZng5YnVtZDZVZmVJOUVSRTZlc3FDS0dYeVk?oc=5",
       "date": "Sun, 29 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "タクシーにはねられ歩行者重体 熊本市役所そのばの交差点（ＫＫＴ熊本県民テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xaXZMQmVkbEJSMDFVdHNzdjR6ODNEZ3RRQkNLQ2NxTmJCLVBLbkVCNTJhbUVuX1hyNEZBNFBpcXBTOURlZVRqV1l3N2Y1VERCcUNUeHBMT1E2RE5HXy1DZTNTc2JmVk9obEZJN1BWc1ZCaksyWkRrdW9lTF8zWmc?oc=5",
+      "date": "Mon, 07 Dec 2026 15:01:00 GMT"
     },
     {
       "title": "軽乗用車と衝突、オートバイの男性死亡 宇土市",
