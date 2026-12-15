@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-16T00:04:19.270537",
+  "generated_at": "2026-12-16T03:04:36.497847",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 12.4,
-    "temp_max": 13.9,
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 12.1,
+    "temp_max": 13.7,
     "temp_min": 11.6,
     "precip_prob_max": 91,
-    "precip_sum": 8.1,
-    "wind_speed": 15.8,
+    "precip_sum": 4.6,
+    "wind_speed": 15.5,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 12.4,
+        "temp": 12.6,
         "weather": "晴れ",
         "precip_prob": 0
       },
@@ -27,64 +27,79 @@
       },
       {
         "time": "06:00",
-        "temp": 12.4,
+        "temp": 12.3,
         "weather": "曇り",
         "precip_prob": 10
       },
       {
         "time": "09:00",
-        "temp": 12.9,
-        "weather": "晴れ時々曇",
+        "temp": 12.7,
+        "weather": "曇り",
         "precip_prob": 12
       },
       {
         "time": "12:00",
-        "temp": 13.5,
-        "weather": "曇り",
+        "temp": 13.4,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 13.9,
+        "temp": 13.7,
         "weather": "曇り",
         "precip_prob": 10
       },
       {
         "time": "18:00",
-        "temp": 12.2,
-        "weather": "弱い霧雨",
+        "temp": 12.3,
+        "weather": "晴れ時々曇",
         "precip_prob": 41
       },
       {
         "time": "21:00",
         "temp": 11.8,
-        "weather": "雨",
+        "weather": "強い霧雨",
         "precip_prob": 78
       }
     ]
   },
   "enforcement_news": [
     {
+      "title": "なぜ追い越し区間で？　東九州道のオービス取り締まりにＳＮＳで反響　大分県警に狙いを聞く",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VQkZ0S1V3S0Y3cXVhM2lNWG40STZ5cGhONUhSZWNzcjFnV19pUWZHWVNLMUlQZ0VpWk9OV2N0TElRb0xjd3QxaUNvRVk2VVpOWmlCdUlLZTg3ZU9BNExUa2I5UlVDQ0F0cVh2LXp5NGNjVXV3Z1HSAXtBVV95cUxPekFSR1hWZGJ1SGFiSUFlYXZKQ3E4SkhvLUVUX29PbXZMdWRkMHZCUG40VENyQW9CdU5HVVZmS3BGZ1BfV0hIZTU0bVZJYnlrUW9HTlVJc21rMDQ4aW1uUEJqUDBJTTJwczEwX0k1X0JCc3FnMnVIZ1pNT2M?oc=5",
+      "date": "Fri, 11 Dec 2026 10:00:00 GMT"
+    },
+    {
+      "title": "12月14日（月）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDVk1ueTVaMUNuY3pnQ0Q5NWJDd3Q5SzY1T2FWdXRRSHFiWDIzOXJtaDBjZGJWdmxjR183cHR5cXpaX0Z1VXZ3ekVGQUYxdXhqQ0lrd3pqT1RQWm1Vbzc1a0xxS1JWQ3FNLWNnVjVxc9IBdEFVX3lxTFB1cThwSEFORHhITW5YNjhMRk1IaXdUaHgydHhQUnBmMVFZRW1CbVlYN05LQmZSS3hOSllQb2lVd01uSUhIWlRNTzVyZEw2WUxyTmtNNkx2U3ZXU0g4bG1KUVRCNHZUdklDQVhFTF9IM1lkRE5R?oc=5",
+      "date": "Sun, 13 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "１２月１４日（月）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUVlScC1rTVl3N19CNWF1N3pBdlFEWnItVEVYRURJWXc5M1RRSnZHNWxBVFB0VVdBVDZfMkJqZHR1XzgxVW1SdXNleHhNQjRlZkQ1d0xjMS11Vi12SGtDTEJUS1RONl9HcHFuNFFqNGtzNXdhV1JYUXV0aTN6TExoc1hYVkJNdk14T3VoYU0xRml5VGlha2paOXVvc1JjZ3NvdUZselI2eWt3WjlTcE9IYXE5NS0xSzR2SUhvNV80Q2dBXzRGSXFn0gF3QVVfeXFMUFdRMjNWeHFpS0d0WXBLSjRJTDZ2aVduYkpmWmN4WjNpYnc3RGRwelV2MU1ueGlNSWJ4bi1YSUdWQ2YxZWk4cUhyYUhBWkcxd1dWYWZuekF0UjMzZmQycFhQN1M2MkhJUmxQRFVoZ09GMUpadWZIbkE?oc=5",
+      "date": "Sun, 13 Dec 2026 20:09:36 GMT"
+    },
+    {
+      "title": "キプロス、検問所新設合意",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1WUdud2xEdHBGQkZjc015bEhwSWpqa2Z1eEFnRlluV19GMXpQcU5VaGEwQ0l1LWFYYndjQUpaNlZLZFVIN2FQR3dqQmo1VzE4QWx3MnJHRDJGMjVla3hMTHN4M044NGFCT05aV0RGblBQVGxQZ2J5RdIBhAFBVV95cUxQWkFxaDdYeUJic2tyNTFnQTdLVmktS2xBSGU4ZE90WURuY181N1RVVXhJcjdnUG9vNTdlREtnQjhVdlAtVjNycUNhelVzcHlNVldzb3YtVVY5cTR2V0RISmc5M083OHhDa2NCbVBUcUtUc1N5YnBZTllRNENLVE1rN2t2Y3Y?oc=5",
+      "date": "Fri, 11 Dec 2026 06:08:55 GMT"
+    },
+    {
       "title": "県内での摘発ゼロ 生活道路30キロ引き下げから1か月 「出会い頭」事故は多発…安全確認を 大分",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hbFJRem11dExzUkF6REhKZ2lNVEdLOVQ1c3N2Z2NDMzhJUmNtUWZqcUVxTFc4S21JMndzNV9PbjVDcnFmNnR3c2NiVmt5RUpCNm5lSGFnYWZKbTRwRUcyTEtUWmZjXzA?oc=5",
       "date": "Wed, 14 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "れいわ・山本太郎代表、大分市の高速道を時速149キロで走行 速度超過で摘発…罰金9万円、90日の運転免許停止処分",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQbU8zaGYwbnFJWnoyWjlnYWpWQTFqV0ZOT1czUWZ2Vk4tUm5XTnEyWnRCTzdSbTZqNVB6M3JyWDVWUTRDaWVCczFMU2FzU1pFQW1qWDB3?oc=5",
-      "date": "Fri, 03 Jul 2026 07:00:00 GMT"
-    },
-    {
-      "title": "速度違反摘発で虚偽書類か 神奈川県警、書類送検へ（共同通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxaVFSOHdOMXhRRWtBTXZRRTdSRVJFT3FFSjBNZnRnM3VJVVpSZ1NuMWRkNW5KdUxHLTh3cjRNY2VSYjAyWmkwb2xpR1doOGY3V3ZLdVFSc3pEWXBkQ0VDa01NVEFNekd0dDc1V3RVd0R5bUpQN3c2NTkwY2VWTGs?oc=5",
-      "date": "Sat, 14 Feb 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
     {
-      "title": "交通事故で親を亡くした子どもたちを支援 大分県自動車販売店協会が寄付（ＯＡＢ大分朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HVmpKeHhVUG1hMDBLa3YwM3Y5Z0lXdkd4am9QekRXcVRrR25RVF9LM3JZQ2p5N21TNk1IWkdfQmtXODA5QTdjWTlxTWdwa2FHLVc5eWFranNiSzBDTFY5V01Jd2NhOC1zeGlSV1Z6UV9NMmtGYTM3dUVnbzRjYzQ?oc=5",
-      "date": "Thu, 10 Dec 2026 10:15:03 GMT"
+      "title": "警察の交通事故処理車が交通事故…緊急走行中に軽乗用車と衝突 けが人なし 大分・宇佐市（TOSテレビ大分）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kNklremk4c2tLMWFYS2Q0QVg3eXlWTnd2V1RKcGlmTzNlY092MmJrV1huajFlMGJrQWRYWE9rQnlYcG8zakpWTE8xVGJuekpfaWxmWmVnUWpfRzI4U1Jmdk1XdHpjZHBCOERDa1VkZ2EtUmZISnppcEhueGlxOW8?oc=5",
+      "date": "Tue, 15 Dec 2026 15:15:10 GMT"
+    },
+    {
+      "title": "警察の交通事故処理車が交通事故…緊急走行中に軽乗用車と衝突 けが人なし 大分・宇佐市",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1QZmc0aWdMbm5ucWVqeEdVRDlyZVJyanV5MzRMQmNaT1k3TlFteVV3UFNWLXk3OFpTWnlWcU1UenhvQXBMcko5cjhibGdUQQ?oc=5",
+      "date": "Tue, 15 Dec 2026 15:00:00 GMT"
     },
     {
       "title": "「飲んだらのれん」ハーモニーランドのハローキティと園児が交通安全呼びかけ 冬の事故ゼロ運動",
@@ -95,11 +110,6 @@
       "title": "内閣府公用車事故で書類送検",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBuOWQ2RTVIaVh0UjVDejBmazNNeGF0S0gwMTB6Q1pueHMzMVFsUEk1SFZrMWZPUGY3bDA2b05LbkN0bV80TUtUYTZ0UVNyUWpPQ1o5NURJLURyQXZNMVJUZkNMTXE0MVdFTkRTM01tdnpncUM3WkEyQ9IBhAFBVV95cUxNaUlxTHE2T0hXc3M4cWEzNE9ETlBESWRFZ0djSVFjTEZmQmE0bG1Ca2FHVVUwTkZIc1kzNmhmdUs4SXVtSGNSMmJucXNVM2pzcGdERDN4ZEk5RWlvaHVMWFhFVUNCbkU1MXFWWnk2clRJQWUxVjdROXRFaFNtMGVtZ2RSbGk?oc=5",
       "date": "Tue, 15 Dec 2026 02:33:53 GMT"
-    },
-    {
-      "title": "交通事故で保護者亡くした子供たちを支援 県自動車販売店協会が県に寄付金 大分",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mQVpwbTBpakFyOFZYMGQ4WkRzY3YwT0p3S09ackZYbGR2NkJLTC1ZdmVWQUstallnc25IWlV3Vi1jUzlyVWl5RlFTSQ?oc=5",
-      "date": "Thu, 10 Dec 2026 13:26:42 GMT"
     },
     {
       "title": "大分・日田市の国道で車2台が正面衝突、78歳男性が死亡（西日本新聞me）",
