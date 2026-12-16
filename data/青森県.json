@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T06:01:02.466075",
+  "generated_at": "2026-12-16T09:02:12.018817",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
     "code": 1,
     "weather": "晴れ",
-    "temp_now": -2.4,
+    "temp_now": 0.6,
     "temp_max": 6.0,
     "temp_min": -3.0,
     "precip_prob_max": 0,
     "precip_sum": 0,
-    "wind_speed": 5.0,
+    "wind_speed": 4.2,
     "hourly": [
       {
         "time": "00:00",
@@ -21,13 +21,13 @@
       },
       {
         "time": "03:00",
-        "temp": -2.7,
+        "temp": -2.5,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": -2.4,
+        "temp": -2.3,
         "weather": "快晴",
         "precip_prob": 0
       },
@@ -46,18 +46,18 @@
       {
         "time": "15:00",
         "temp": 5.8,
-        "weather": "晴れ",
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 2.1,
+        "temp": 2.0,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 0.7,
+        "temp": 0.6,
         "weather": "快晴",
         "precip_prob": 0
       }
@@ -65,9 +65,19 @@
   },
   "enforcement_news": [
     {
+      "title": "12月16日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uV2hGS3BWR2Vid0gzcTlDSEVuaG1KNUpFZ18zanhNZW9icFE3eE1XWHluSGI0XzF1N0VmTVdPeXFfYWFjbGdJU1ZMV1FuanZBak5yUkh6OHhPTkhaTlhzSzc5cTBWUDQ4eW8wTXV1TdIBdEFVX3lxTE9yVzBib3hXZVRSMzJHQ1l5UDNWZmt3OE5yQUUzank4TlplYnktaDRLam1UYUVWWnI0QWZqOTNvTGxId0FyM0JYUDVhalBFRkFhekoxbmU5djhkOTM5LTRBVE14NkVBT2MzNVhZQ1hLemd0NVJI?oc=5",
+      "date": "Tue, 15 Dec 2026 20:07:42 GMT"
+    },
+    {
       "title": "12月9日（水）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送 (1ページ)",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QUTN3Y2M0ZWNJMHZDNVBTcVJOUnFtdFg3ZGZxREVpZER3WDdYOEpUYm1VcWppdFJuYlU3Y3JRS0h4RVR5X0x1WEhTekxEWTQySUV5bmJObE1xT3F0b1N2YVZZNVdGdHM?oc=5",
       "date": "Tue, 08 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85WWRqWWdlc1pZVXRUWDNjMy1BZklJTjNhbk9WbTlfLTE4T1Z4elhGYlgta3BSNU5uV0VHc0xWZ3d6UGhlX2dYaEdTVXl3bGMzektrMnFTYldVcVlTYWlr?oc=5",
+      "date": "Fri, 11 Dec 2026 20:02:00 GMT"
     },
     {
       "title": "12月14日（月）【岩手県】 日中・夜間の交通取締情報",
@@ -75,46 +85,36 @@
       "date": "Sun, 13 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "留置中の男性死亡 覚醒剤取締法違反容疑で現行犯逮捕され青森警察署に留置 青森県警察本部発表",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1JodlVfdlZmOS10cnRMNmVjUVdTZl90NmRkTWY0alBHRHF0blR0c3hxYl9iYzRuV0hlWm9uaTVsM1FlVTRlRDA2X1g5bHczU3RoRFk2QXlkdVQwSkthdnFUamNsN29jZFkyNXVsZ01rRHd1SVNVandUTG1nNTFGUk9nd3lzYm8?oc=5",
-      "date": "Thu, 13 Aug 2026 07:00:00 GMT"
-    },
-    {
       "title": "鹿児島県下一斉飲酒運転取り締まりで23件摘発1人逮捕　県警「飲酒運転撲滅にむけて取り締まり強化」",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBM1M4c2RqVmtSTTFyX0JqMUpWdW1VbE1qTU5qSmZ3c2dXdVI5YmJTSkxOeXpRWXZKWHNDTUwzMmtlV1FsdlRRU0F4X1lNVzRxYXlqeHp6SmRRYkdONXRHRmZFampNU0xXNDltbDZLQdIBdEFVX3lxTE54MEhEa1J0OVNjM1NSOHhndGlRNk9vTXNJYzVlS3VTcXR0VHN0VDhnbWl5aW1uVkl1MzZDVF9EM3IxcnZrZV9KOVNJOXg1enhmZUdySzZPNW1TNUdvaWZpazVzeVJCQkJlYmt0anMyTGFGOXIx?oc=5",
       "date": "Sat, 12 Dec 2026 03:50:12 GMT"
-    },
-    {
-      "title": "七戸町長と町議を公職選挙法違反の疑いで書類送検 去年の町長選挙巡り事前運動などの疑い",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGZFWmdnVmhxakJpdFlYN19DTGw4TVJ1RFotUnM4azY2eU1oTGxJWFFmQ3dHeml1LUlsSXZnSFN1eWFEdW1oeUJzNzV5WWNkRnhiVXFqS1Ryc3d2WFEwdHQ5QjVCSTNsOVJqOFNwb1BCdm9aSk51ZldveXliZDZyamlINmhDVGha?oc=5",
-      "date": "Mon, 07 Sep 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
     {
-      "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dlc1NTBSbFhsemMxd0VTMG9sUnpTaVFKUUtxYmwySTZCZ0NlNXlzd0tGWWtLaEFzOGcwR29zc0t3emFFNlZCMWJtc3JDQkRPWXJyZmVPLTRIaURDcmZR?oc=5",
-      "date": "Tue, 15 Dec 2026 10:04:59 GMT"
+      "title": "どちらの車も正面ぐっしゃり… 国道で車同士が衝突する事故 車に乗っていた20代の女性と60代の男女の合わせて3人が病院搬送 青森県板柳町 国道339号（ＡＴＶ青森テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4THR1V1BkdjhTTEUzTk5LVDlma2NBaUloUnZRYUpoaW04QjExMF9aOEJpUVg0cTEyQTEtekVTSHJ3ME9wamU5ZDBRWmptVDBUR0E5UkVUd2RzemY2NzZRaTNuQWluT1g0ZUt1OGRMT1RZUHRETkZDd3dweTE2dU0?oc=5",
+      "date": "Tue, 15 Dec 2026 07:40:25 GMT"
     },
     {
-      "title": "陸自弘前の隊員死亡 当初「格闘技イベント」に参加と報告（ABA青森朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQTZyQl9XMG1HcXQ3OEthTUJpWFEtbFNvUENDcFd6Z1lTSXk0alNGTFlvNXZBcWV2a18wbXgtOTNqZXRrOG00ODFyVGpPQkdJSVlQZnR2SnpwZkxBVGd5TzlGMUxxNnNuQmZ3OEdvZEZJelFfRVljUlFpUFdTVzg?oc=5",
-      "date": "Tue, 15 Dec 2026 03:04:44 GMT"
+      "title": "家族旅行中にレンタカー運転し衝突事故か 過失運転致傷の疑いでシンガポール国籍の男逮捕 青森市",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNajk1eVE3dkJQV1o0MjhtYUZ6N1NMV1owaXM0WkZ1SlhSSFdYWlB3NENfZ0V2ZXlHdkF1THMxbUdtMmdFaHpsSU4tNFVpLXVHM2NudlN4LUEyZUhmYkRZZnN4aWY0dE8wZE9rOEx0YjM1M2h0ZzlIRFVWZXlMQnJzRlUwTkRFUDQ?oc=5",
+      "date": "Mon, 14 Dec 2026 06:07:00 GMT"
     },
     {
-      "title": "アニメ脇見し死亡事故 中学教諭罪認める｜青森ニュース｜Web東奥",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMYWM4ZGhLMURhN2dKcHNlSVQtT3RTMmhVQVJLenlWQW9WM2lodkhwQUpPejMyV25mVVdmUzRNMFBkVk9Qd3VHQjh1TnA2Q3I3aEI4U19RZS0?oc=5",
-      "date": "Thu, 10 Dec 2026 13:03:00 GMT"
-    },
-    {
-      "title": "何があったのか聞きたい…農業高校の牛舎で実習中に農具が頭に刺さり高校生が死亡した事故 青森県に１億１４７０万円の賠償を命じる判決 青森地裁 息子を失った母は…「一番の目的が果たせていない」",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDX1hhcWxld0dONmlDME5weVd5WnFCVTdoRHJoeDMxaUJOcU4tbXh6ZUtKSWppUER0ODNOY2lXak00TFEtbnpkekRUbEFHSDZNVmRLWmtIQQ?oc=5",
+      "title": "８年前にも同じ場所で死亡事故 青森県横浜町で起きた１人死亡の乗用車とバスの衝突事故で現場診断",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GZXFiYl8wR3haQlF4YzFZc213MmNfY3VSQk1vUmlKUnoyZzRUbnp1dDZoYjhVLTJPUERWbzh6ZmxXTE5DQTFtOXdoWXB4WDNUMUtpOS1uYVQ5bjdhY2c?oc=5",
       "date": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "現場にブレーキの跡なし 青森・南部町死亡ひき逃げ事件 送検された76歳の男は容疑否認",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Scjd5dmtOYzAtU0NUcXZPLTlKejNpRUNmOGlFU2JnQXlLaVJyVS1DSHkxVHJ1VThDc2lTcmhmRDQ2RHdvc1otaVBVZW1WTFV2MWkzV2dxbXo?oc=5",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT"
+      "title": "青森市で乗用車と自転車の事故 80代男性 救急搬送 | ABAニュース",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VcHB5QkZwMU8xWUhQRXYxLVgxd2M0YW9YYmhWQnhETkpfX0RwX1lEVnFiUFRuSzdUR2hZVFo2V3ZmNjdqX0xCcklrSUwxbWJwdEk2M1pVbzI?oc=5",
+      "date": "Thu, 29 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "陸自隊員“私的訓練”死亡事件 警察は病院の検視依頼で把握か",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44dlc1NTBSbFhsemMxd0VTMG9sUnpTaVFKUUtxYmwySTZCZ0NlNXlzd0tGWWtLaEFzOGcwR29zc0t3emFFNlZCMWJtc3JDQkRPWXJyZmVPLTRIaURDcmZR?oc=5",
+      "date": "Tue, 15 Dec 2026 10:04:59 GMT"
     }
   ],
   "official_links": [
