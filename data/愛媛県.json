@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T18:09:21.145233",
+  "generated_at": "2026-12-16T21:08:15.750954",
   "pref": "愛媛県",
   "region": "四国地方",
   "capital": "松山",
   "weather": {
     "code": 53,
     "weather": "霧雨",
-    "temp_now": 12.7,
-    "temp_max": 14.0,
+    "temp_now": 11.4,
+    "temp_max": 14.2,
     "temp_min": 8.9,
-    "precip_prob_max": 71,
-    "precip_sum": 1.8,
-    "wind_speed": 8.8,
+    "precip_prob_max": 94,
+    "precip_sum": 1.7,
+    "wind_speed": 4.7,
     "hourly": [
       {
         "time": "00:00",
@@ -45,21 +45,21 @@
       },
       {
         "time": "15:00",
-        "temp": 13.9,
-        "weather": "晴れ時々曇",
+        "temp": 14.2,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "18:00",
         "temp": 12.7,
-        "weather": "曇り",
-        "precip_prob": 2
+        "weather": "晴れ",
+        "precip_prob": 6
       },
       {
         "time": "21:00",
-        "temp": 11.7,
-        "weather": "霧雨",
-        "precip_prob": 45
+        "temp": 11.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 86
       }
     ]
   },
