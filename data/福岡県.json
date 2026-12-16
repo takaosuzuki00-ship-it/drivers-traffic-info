@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T12:03:47.819080",
+  "generated_at": "2026-12-16T15:07:42.982926",
   "pref": "福岡県",
   "region": "九州・沖縄地方",
   "capital": "福岡",
   "weather": {
     "code": 61,
     "weather": "弱い雨",
-    "temp_now": 12.0,
-    "temp_max": 13.8,
+    "temp_now": 12.1,
+    "temp_max": 13.7,
     "temp_min": 9.7,
     "precip_prob_max": 100,
-    "precip_sum": 2.8,
-    "wind_speed": 9.6,
+    "precip_sum": 3.5,
+    "wind_speed": 7.2,
     "hourly": [
       {
         "time": "00:00",
@@ -29,41 +29,51 @@
         "time": "06:00",
         "temp": 9.9,
         "weather": "曇り",
-        "precip_prob": 0
+        "precip_prob": 10
       },
       {
         "time": "09:00",
-        "temp": 10.4,
+        "temp": 10.5,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 12.0,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 12.5,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 12.3,
+        "temp": 12.1,
         "weather": "弱い霧雨",
-        "precip_prob": 53
+        "precip_prob": 18
       },
       {
         "time": "18:00",
-        "temp": 12.0,
-        "weather": "曇り",
-        "precip_prob": 98
+        "temp": 11.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 94
       },
       {
         "time": "21:00",
-        "temp": 12.4,
-        "weather": "弱い霧雨",
-        "precip_prob": 98
+        "temp": 12.6,
+        "weather": "曇り",
+        "precip_prob": 100
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "警察の交通取り締まり不正 過去に福岡で違反1600件取り消しも",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NamJDVkdBUHJVV2MyYmNHaEo2cWZCdG9MMEdtclNfU3Y1b3lHU2JiZWxha3pqbm9vdE40cUhXRkc4dC00ZmVjU2FtdTFMN3dWRWpvZGFTbGswdktoTEdnaVEyMnNXUkdX?oc=5",
+      "date": "Sat, 14 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "title": "福岡県で交通死亡事故多発 特別取締り部隊出動 12月から今月15日までに25人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6RlM5NEtsRmZibWZ5Sy1vTHh2cC1HRnVYS3FDZjdzc1d5eEs4WktjcFR6RXZ0R3FkOTJXQV90TWhzck1ZSmhUZXFhcEhJc28wTTZwOGZkcw?oc=5",
+      "date": "Mon, 16 Feb 2026 08:00:00 GMT"
+    },
     {
       "title": "福岡市博多区中洲で大規模な飲酒検問実施（2026年12月11日掲載）｜FBS NEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXBvTTVHekRaTkw2RFB0VXE3cFVtaUNJNXJRUFFaeEZQM3I5SURjZnVGc0xjUVQwTFZickdGUThwT05kWkllXzE4c19BSnZBRExmTUdZUEdMQ1VfRHFYZlA0QkpNQ09ETU9MYVFHNXdVZkdzVmJET1pFYjJfT1BNYmthVTNfVW8?oc=5",
@@ -78,16 +88,6 @@
       "title": "歓楽街・中洲でも検問 福岡県内で飲酒運転の一斉取締り 自転車逮捕など９件検挙",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EVERLTzY0YUh0TXQxXzVkNjRoSjQ2ZW1UZUo4aE4xOEZZYUpKMWNOam10bjdNTGNxaWpTQnRrZXNwNm5JZGlVLUFVREp3aGY0UHFid0ZKOEliQQ?oc=5",
       "date": "Sat, 12 Dec 2026 03:24:00 GMT"
-    },
-    {
-      "title": "福岡市博多区中洲で大規模な飲酒検問実施",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50MVJOS3g4UThyQUswcXFudW9tREl2czRfZklxZlA3eWd4eE8yeFhVOS1uRXFwcGEtM1NjTmJQTjRMLW9EVXg2SlNUWQ?oc=5",
-      "date": "Sat, 12 Dec 2026 02:45:00 GMT"
-    },
-    {
-      "title": "福岡市博多区中洲で大規模な飲酒検問実施",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkZkd1VZcVJ6MlFaNDh1RkYxWWZldzk4V3B0VE1MOURyYzRkVkdwZ0FWa3RCR1dLeWJxakJKb2RaWnpXYm1yNjVuOFE3T2ZDUTItcWIxTkpuTE5XQno1M3MzWWljeWVQcTl0MWxDT1lueDhIWXA5SEVIUzVSLURvZGFEUXUyc3FoTEtr0gGLAUFVX3lxTE42RmR3VVlxUnoyUVo0OHVGRjFZZmV3OThXcHRUTUw5RHJjNGRWR3BnQVZrdEJHV0t5YnFqQkpvZFpaeldibXI2NW44UTdPZkNRMi1xYjFOSm5MTldCejUzczNZaWN5ZVBxOXQxbENPWW54OEhZcDlIRUhTNVItRG9kYURRdTJzcWhMS2s?oc=5",
-      "date": "Sat, 12 Dec 2026 02:45:00 GMT"
     }
   ],
   "accident_news": [
@@ -107,9 +107,9 @@
       "date": "Fri, 11 Dec 2026 02:35:36 GMT"
     },
     {
-      "title": "メザシ配って 年末の交通事故防止を呼びかけ 博多臨港警察署（2026年12月10日掲載）｜FBS NEWS NNN",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNUV5N3NkQWF4aVBMM1o2d3hnRGlHRGhwN1lrZEs5UW5hSVN5akRjNDVhLTRsRm9ZcTdxWC1rYnZ4V0lkNUJDZTFTQm1Vc2x1T2xNUGw5UFVMNDRuNnMwYy1lM3pxM1dHaS02RVVCOXdJWGdTeWpFTDV1QXNnMEIxMjhjdnRCWnM?oc=5",
-      "date": "Thu, 10 Dec 2026 22:05:00 GMT"
+      "title": "【交通情報】西鉄天神大牟田線で人身事故 運転再開 福岡（2026年12月14日掲載）｜FBS NEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaURmTzVxeGhMODhlS2s0VWJmWnhCS3k2VkxFRVhKaE9oSFhTemxTR1JpSE1rMVROeWR4MzgzekVkQnV1cENQUHdvbTZRYk1GX0JtSmxzZ2FPRnFwS3hCWGVBcVdIUlZNZVRhS1pUVFJ4LVN1bEtWVWN1MlROeUF3Mk5DbnhRUUE?oc=5",
+      "date": "Mon, 14 Dec 2026 22:22:00 GMT"
     },
     {
       "title": "福岡市博多区明治通りで車5台が絡む多重事故 女性1人けが 意識あり",

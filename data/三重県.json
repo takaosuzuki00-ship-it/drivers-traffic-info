@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-16T12:02:43.997188",
+  "generated_at": "2026-12-16T15:05:05.693574",
   "pref": "三重県",
   "region": "近畿地方",
   "capital": "津",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 12.4,
-    "temp_max": 13.3,
+    "temp_now": 13.0,
+    "temp_max": 13.1,
     "temp_min": 7.2,
-    "precip_prob_max": 4,
+    "precip_prob_max": 2,
     "precip_sum": 0,
-    "wind_speed": 7.7,
+    "wind_speed": 10.3,
     "hourly": [
       {
         "time": "00:00",
@@ -29,36 +29,36 @@
         "time": "06:00",
         "temp": 7.7,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 2
       },
       {
         "time": "09:00",
         "temp": 9.1,
         "weather": "晴れ",
-        "precip_prob": 4
-      },
-      {
-        "time": "12:00",
-        "temp": 12.4,
-        "weather": "晴れ",
         "precip_prob": 0
       },
       {
+        "time": "12:00",
+        "temp": 12.1,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
         "time": "15:00",
-        "temp": 13.2,
+        "temp": 13.0,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 10.8,
+        "temp": 10.6,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 9.6,
-        "weather": "晴れ",
+        "temp": 9.3,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       }
     ]
