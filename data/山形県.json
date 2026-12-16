@@ -1,95 +1,69 @@
 {
-  "generated_at": "2026-12-17T00:04:29.720165",
+  "generated_at": "2026-12-17T03:02:05.823200",
   "pref": "山形県",
   "region": "東北地方",
   "capital": "山形",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 0.2,
-    "temp_max": 11.1,
-    "temp_min": 0.2,
+    "temp_now": 0.7,
+    "temp_max": 10.9,
+    "temp_min": 0.3,
     "precip_prob_max": 100,
-    "precip_sum": 12.2,
-    "wind_speed": 3.1,
+    "precip_sum": 11.9,
+    "wind_speed": 3.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 0.2,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "03:00",
         "temp": 0.4,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
+        "time": "03:00",
+        "temp": 0.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
         "time": "06:00",
-        "temp": 1.0,
+        "temp": 0.9,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "09:00",
         "temp": 2.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 76
+        "weather": "曇り",
+        "precip_prob": 57
       },
       {
         "time": "12:00",
-        "temp": 3.0,
+        "temp": 2.9,
         "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 4.4,
+        "temp": 4.3,
         "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 8.0,
+        "temp": 8.6,
         "weather": "晴れ",
-        "precip_prob": 53
+        "precip_prob": 65
       },
       {
         "time": "21:00",
-        "temp": 10.7,
-        "weather": "晴れ時々曇",
-        "precip_prob": 80
+        "temp": 10.5,
+        "weather": "強い霧雨",
+        "precip_prob": 98
       }
     ]
   },
-  "enforcement_news": [
-    {
-      "title": "12月16日（水）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkcUlLVXM5cVpMYjZCVnZrQnNGWjhqSFBPWlBGV3FPRzc0ekhJRHlwaUI0NGFpZHhsOV9nOXVIRGNVSkVrNXhEdTNMWENrbWlISURuaUoyZFdUQUtZTzc4VmR4Ym9yVU14WHp4dHhEb9IBdEFVX3lxTE5COTEyRGVoUURfRURUOUIxNDd6VFRfRkt5TDREenpuN3N5LWVZSFNGSVR4Wi1pNnVEdmR0MUU2SUVkZF9oMXUwR2RMS1lJMWROOGplclhNcml0aXdHaUxWZ2tkOFY5TGZ0MHJKbXZsX0lrNFFE?oc=5",
-      "date": "Tue, 15 Dec 2026 22:53:57 GMT"
-    },
-    {
-      "title": "12月15日（火）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3Q3Z2QTFvYzM3SEd6SUV0OXVwSUxUU1Z2Wnh2Z3ZmYktGWTlzVkFNbUU4b0NrSzFBbWpGSVRtVENhNDN0YURfakZqZXIzN1l1Z2YyV2ZQeHZBZ1RRT1JJYVdFZXpodUtWbzU3Znlxa9IBdEFVX3lxTE1XbWoxRXNvTWhCNF9mY3NrVXlIT0FkTUVjbmxoN3RyX2Y4V0ktTGhfUkpmTTF1dERhY1czOTBqQVpiOHVhS2FGZVVUdHgwM1MwalBoTTVnVkp3WkNfWVRDVEYyR3I1NG5CVVdiR3lBak5kdmow?oc=5",
-      "date": "Mon, 14 Dec 2026 20:07:57 GMT"
-    },
-    {
-      "title": "交通違反の取り締まり→無免許が発覚 24歳の男を現行犯逮捕（山形市）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlV2tUc1NuUHRDOHVCY29lMHJ6QXRGUG5ETTVzWU9xQlhfZWlSSzlpWmpTQ0wzc19fZUp6UTJHaVNTY2dmbHFuYnhjQk5kNURaTlNVN0g2V1cycW42R2lWZnBoZjM5bVE?oc=5",
-      "date": "Wed, 10 Jun 2026 07:00:00 GMT"
-    },
-    {
-      "title": "キプロス、検問所新設合意 国連総長と南北首脳会談",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaEFCR013WXNOODRZNnRaLVNsdjJtajNudXdGVmVnU180MzU5Uks4QWtOdkM0b1VrVWU4S2xtY1BfX0hUZUM0TlZCSWpQOWxjZkFuTjR5Ml80SjJxYUptN0lCSGNLMW00OVVpeXNsdldfNGhHMFBqNEFHV2pCbEU2R3Nhbk13UW8?oc=5",
-      "date": "Fri, 11 Dec 2026 05:38:00 GMT"
-    },
-    {
-      "title": "【山形】6歳男児が行方不明で家族がコメント 警察はきょうも検問・聞き込みを実施 川や海での捜索もこれまで有力な手掛かりなし（酒田市） | 山形のニュース│TUYテレビユー山形 (1ページ)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CcFNWQnZIaElvWjhBSnZIY2JXWHNOX3h2djAzalpnMDR3OEJ6NlM2U1RsZUJja2F5SGtaY0hWem1VRGNNa3B5UmRSdmZDSFA1aV9adUtqWk5GNDNlRU5jTUVTUWxwWnc?oc=5",
-      "date": "Wed, 09 Sep 2026 07:00:00 GMT"
-    }
-  ],
+  "enforcement_news": [],
   "accident_news": [
     {
       "title": "【山形】交通死亡事故現場で緊急点検 歩行者への注意が散漫になる可能性（YTS山形テレビ）",
@@ -102,14 +76,14 @@
       "date": "Tue, 15 Dec 2026 23:09:04 GMT"
     },
     {
-      "title": "【続報】男の刃物を警察が叩き落し現行犯逮捕「殺すぞ」と言われた警察は拳銃を構え警告し制圧 男は交通事故に関わるも立ち去ったか（山形・東根市）（テレビユー山形）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVmFJUHF2TWxBRjEzazlTRENoNXhSU0k5cEdCUUtQTXBlcmNMS0hRNlhmTG1fZ2ZUWFo1NW40Y1l3YkRFYUV3cEpoQ2ZGSnRLZFBOWjViM1hqYlRmNWN6cVBNRHp1bVpFSFVJUm85NC1Od1JRWW82T1JiQ2ZvZEE?oc=5",
-      "date": "Wed, 16 Dec 2026 01:54:17 GMT"
-    },
-    {
       "title": "車3台が絡む事故で4人死傷 31歳男を過失運転傷害の疑いで現行犯逮捕 男が赤信号を見落としたか（山形・鶴岡市）",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kaUdqVEpFTm1RaVpDYkVUV01pNHhPMmhXcDFqOXpFY1FROFAxR0R0QUhCNWFmaDdUdExnTmVJNC1aR2M5MDRPMVU3cmVkVnFqUWxKQVk4QkZSMHFLNHBTeDNQTm1iUnM?oc=5",
       "date": "Tue, 06 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "【続報】男の刃物を警察が叩き落し現行犯逮捕「殺すぞ」と言われた警察は拳銃を構え警告し制圧 男は交通事故に関わるも立ち去ったか（山形・東根市）（テレビユー山形）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GVmFJUHF2TWxBRjEzazlTRENoNXhSU0k5cEdCUUtQTXBlcmNMS0hRNlhmTG1fZ2ZUWFo1NW40Y1l3YkRFYUV3cEpoQ2ZGSnRLZFBOWjViM1hqYlRmNWN6cVBNRHp1bVpFSFVJUm85NC1Od1JRWW82T1JiQ2ZvZEE?oc=5",
+      "date": "Wed, 16 Dec 2026 01:54:17 GMT"
     },
     {
       "title": "【速報】山形県飯豊町で死亡労災事故 建設部品製作所で60代男性が機械に腕を巻き込まれ",
