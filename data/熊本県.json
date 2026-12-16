@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-16T21:09:03.762020",
+  "generated_at": "2026-12-17T00:10:36.402488",
   "pref": "熊本県",
   "region": "九州・沖縄地方",
   "capital": "熊本",
-  "weather": {},
+  "weather": {
+    "code": 55,
+    "weather": "強い霧雨",
+    "temp_now": 12.8,
+    "temp_max": 14.2,
+    "temp_min": 8.4,
+    "precip_prob_max": 100,
+    "precip_sum": 3.9,
+    "wind_speed": 4.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 12.8,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 13.6,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 13.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 13.6,
+        "weather": "曇り",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 14.2,
+        "weather": "曇り",
+        "precip_prob": 45
+      },
+      {
+        "time": "15:00",
+        "temp": 13.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 14
+      },
+      {
+        "time": "18:00",
+        "temp": 12.0,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 10.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月16日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり（RKK熊本放送）",
@@ -16,6 +75,11 @@
       "date": "Mon, 14 Dec 2026 20:02:00 GMT"
     },
     {
+      "title": "12月16日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり (2026年12月16日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lcU5rN3k2R1dFQnJ5cWhMMVdKaG90ZXRGYnZQVm9sXzR4dEVpRlVqWlBCNEptLVpMb2t0emYtNUhncmM3cEs3YWQ4dGFaYnFjS3lRdkVZNGFYSHpGTUE?oc=5",
+      "date": "Tue, 15 Dec 2026 20:02:00 GMT"
+    },
+    {
       "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ROTBIcnBocGVpeDQ1OE9ONm9pQ3NEQXZ4Y2RiVWRIQXlNMjNjWjNqeUdLdnBMSVVwOWpIODZJcXFVQ3QwX3cwMjZoWUY5RTNVek8wNnhsbDNDdw?oc=5",
       "date": "Sun, 13 Dec 2026 20:02:00 GMT"
@@ -24,11 +88,6 @@
       "title": "12月13日（日）【熊本県 交通取締情報 午前・午後・夜間】",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3dHhIUUNSVXdIZkRxbl95cHBPTmRRSWtYNmJjaEY2R0RWQjV1TXVLRGphUzdjeXZHejdwZDBBR3lKOUJrNlhORnhJQ04wTzN3TXF0eW9hWnJhQQ?oc=5",
       "date": "Sat, 12 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数（RKK熊本放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40ajBtakV6UjFqczZ6TS04b1pXUFBtM3h2R1JGcmR5elQ1NzdvU1ZVOHVaNjFHYnpBVGhmSVlTRWxwQlJLS2pSZEsxTkxXWmRsNFNQaFF3VDlMM0UteHVVU3dtQTBZSkljckRJbXNhakpCWEZxSjhoNWc2WEJyRnM?oc=5",
-      "date": "Sun, 13 Dec 2026 20:02:14 GMT"
     }
   ],
   "accident_news": [

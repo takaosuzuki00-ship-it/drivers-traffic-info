@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-16T21:07:26.769802",
+  "generated_at": "2026-12-17T00:08:54.040741",
   "pref": "岡山県",
   "region": "中国地方",
   "capital": "岡山",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 8.7,
-    "temp_max": 11.9,
-    "temp_min": 5.3,
-    "precip_prob_max": 88,
-    "precip_sum": 1.1,
-    "wind_speed": 6.1,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 7.8,
+    "temp_max": 14.7,
+    "temp_min": 7.7,
+    "precip_prob_max": 100,
+    "precip_sum": 11.0,
+    "wind_speed": 7.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.5,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 7.8,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "03:00",
-        "temp": 5.6,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 8.0,
+        "weather": "霧雨",
+        "precip_prob": 96
       },
       {
         "time": "06:00",
-        "temp": 5.5,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 8.1,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 6.8,
-        "weather": "晴れ",
-        "precip_prob": 2
+        "temp": 8.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 84
       },
       {
         "time": "12:00",
-        "temp": 10.9,
+        "temp": 13.3,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 6
       },
       {
         "time": "15:00",
-        "temp": 11.6,
+        "temp": 13.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "18:00",
+        "temp": 11.5,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
-        "time": "18:00",
-        "temp": 9.7,
-        "weather": "晴れ",
-        "precip_prob": 2
-      },
-      {
         "time": "21:00",
-        "temp": 8.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 53
+        "temp": 9.9,
+        "weather": "晴れ",
+        "precip_prob": 0
       }
     ]
   },

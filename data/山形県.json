@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-16T21:03:00.778884",
+  "generated_at": "2026-12-17T00:04:29.720165",
   "pref": "山形県",
   "region": "東北地方",
   "capital": "山形",
   "weather": {
-    "code": 2,
-    "weather": "晴れ時々曇",
-    "temp_now": 1.0,
-    "temp_max": 5.7,
-    "temp_min": -0.8,
-    "precip_prob_max": 0,
-    "precip_sum": 0,
-    "wind_speed": 1.1,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 0.2,
+    "temp_max": 11.1,
+    "temp_min": 0.2,
+    "precip_prob_max": 100,
+    "precip_sum": 12.2,
+    "wind_speed": 3.1,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -0.1,
-        "weather": "晴れ",
+        "temp": 0.2,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": -0.4,
+        "temp": 0.4,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": -0.7,
-        "weather": "快晴",
+        "temp": 1.0,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 0.7,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 2.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 76
       },
       {
         "time": "12:00",
-        "temp": 4.0,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 3.0,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 5.0,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 4.4,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 2.5,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 8.0,
+        "weather": "晴れ",
+        "precip_prob": 53
       },
       {
         "time": "21:00",
-        "temp": 1.0,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 10.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 80
       }
     ]
   },

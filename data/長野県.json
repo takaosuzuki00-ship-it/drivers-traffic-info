@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-16T21:05:21.378482",
+  "generated_at": "2026-12-17T00:06:48.652970",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
   "weather": {
-    "code": 1,
-    "weather": "晴れ",
-    "temp_now": 3.8,
-    "temp_max": 9.4,
-    "temp_min": 0.6,
-    "precip_prob_max": 0,
-    "precip_sum": 0,
-    "wind_speed": 5.1,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 5.4,
+    "temp_max": 10.2,
+    "temp_min": 5.2,
+    "precip_prob_max": 100,
+    "precip_sum": 12.9,
+    "wind_speed": 8.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 1.9,
+        "temp": 5.4,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 1.6,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 5.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 2
       },
       {
         "time": "06:00",
-        "temp": 1.0,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 5.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 92
       },
       {
         "time": "09:00",
-        "temp": 3.3,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 7.1,
+        "weather": "強い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 7.6,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 9.3,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 8.6,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 10.2,
+        "weather": "晴れ",
+        "precip_prob": 98
       },
       {
         "time": "18:00",
-        "temp": 5.1,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 9.6,
+        "weather": "晴れ",
+        "precip_prob": 35
       },
       {
         "time": "21:00",
-        "temp": 3.8,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 7.8,
+        "weather": "快晴",
+        "precip_prob": 76
       }
     ]
   },

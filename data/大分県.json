@@ -1,74 +1,69 @@
 {
-  "generated_at": "2026-12-16T21:09:13.774484",
+  "generated_at": "2026-12-17T00:10:47.432393",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 12.0,
-    "temp_max": 13.3,
-    "temp_min": 11.9,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 12.7,
+    "temp_max": 15.8,
+    "temp_min": 11.3,
     "precip_prob_max": 100,
-    "precip_sum": 1.8,
-    "wind_speed": 5.4,
+    "precip_sum": 0.3,
+    "wind_speed": 6.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 12.8,
-        "weather": "晴れ",
-        "precip_prob": 4
+        "temp": 12.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 94
       },
       {
         "time": "03:00",
-        "temp": 12.1,
-        "weather": "晴れ",
-        "precip_prob": 4
+        "temp": 13.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 63
       },
       {
         "time": "06:00",
-        "temp": 11.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 15.7,
+        "weather": "曇り",
+        "precip_prob": 63
       },
       {
         "time": "09:00",
-        "temp": 12.4,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 14.8,
+        "weather": "曇り",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 13.0,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 14.2,
+        "weather": "曇り",
+        "precip_prob": 51
       },
       {
         "time": "15:00",
-        "temp": 13.1,
-        "weather": "晴れ",
+        "temp": 14.2,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 12.6,
-        "weather": "弱い霧雨",
-        "precip_prob": 63
+        "temp": 13.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 12.0,
-        "weather": "霧雨",
-        "precip_prob": 98
+        "temp": 11.8,
+        "weather": "快晴",
+        "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月14日（月）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDVk1ueTVaMUNuY3pnQ0Q5NWJDd3Q5SzY1T2FWdXRRSHFiWDIzOXJtaDBjZGJWdmxjR183cHR5cXpaX0Z1VXZ3ekVGQUYxdXhqQ0lrd3pqT1RQWm1Vbzc1a0xxS1JWQ3FNLWNnVjVxc9IBdEFVX3lxTFB1cThwSEFORHhITW5YNjhMRk1IaXdUaHgydHhQUnBmMVFZRW1CbVlYN05LQmZSS3hOSllQb2lVd01uSUhIWlRNTzVyZEw2WUxyTmtNNkx2U3ZXU0g4bG1KUVRCNHZUdklDQVhFTF9IM1lkRE5R?oc=5",
-      "date": "Sun, 13 Dec 2026 20:00:00 GMT"
-    },
     {
       "title": "１２月１４日（月）【高知県 交通取締情報】午前・午後　各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUVlScC1rTVl3N19CNWF1N3pBdlFEWnItVEVYRURJWXc5M1RRSnZHNWxBVFB0VVdBVDZfMkJqZHR1XzgxVW1SdXNleHhNQjRlZkQ1d0xjMS11Vi12SGtDTEJUS1RONl9HcHFuNFFqNGtzNXdhV1JYUXV0aTN6TExoc1hYVkJNdk14T3VoYU0xRml5VGlha2paOXVvc1JjZ3NvdUZselI2eWt3WjlTcE9IYXE5NS0xSzR2SUhvNV80Q2dBXzRGSXFn0gF3QVVfeXFMUFdRMjNWeHFpS0d0WXBLSjRJTDZ2aVduYkpmWmN4WjNpYnc3RGRwelV2MU1ueGlNSWJ4bi1YSUdWQ2YxZWk4cUhyYUhBWkcxd1dWYWZuekF0UjMzZmQycFhQN1M2MkhJUmxQRFVoZ09GMUpadWZIbkE?oc=5",
@@ -88,6 +83,11 @@
       "title": "れいわ・山本太郎代表、大分市の高速道を時速149キロで走行 速度超過で摘発…罰金9万円、90日の運転免許停止処分",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQbU8zaGYwbnFJWnoyWjlnYWpWQTFqV0ZOT1czUWZ2Vk4tUm5XTnEyWnRCTzdSbTZqNVB6M3JyWDVWUTRDaWVCczFMU2FzU1pFQW1qWDB3?oc=5",
       "date": "Fri, 03 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "れいわ・山本太郎代表、大分市の高速道を時速149キロで走行 速度超過で摘発…罰金9万円、90日の運転免許停止処分",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sa1VPcFVFNUVvZzdRckN2eUxxQXZJXzhLOU00dVJkX01QNkp5d01vTkxsakdFcXBuRkV3YlVPUUJyd25NeDhFN0Rnb1dqMlNMU1dzQm01dFYzeENoQUxDR1RJMmZuMXJOOW1tUFVR?oc=5",
+      "date": "Fri, 03 Jul 2026 12:06:01 GMT"
     }
   ],
   "accident_news": [
@@ -112,9 +112,9 @@
       "date": "Tue, 15 Dec 2026 15:08:00 GMT"
     },
     {
-      "title": "１５歳の高専生死亡事故 両親が歩車分離式信号の導入要望 事故防止の効果と課題は？ 大分（ＯＡＢ大分朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oWGlWcTI2V2lDMDUzaWxIeUN3V1gxcXh2OW91d3pQUWRiWVR0cnN5UU1ZSXZrMHA4NWJLTzBBWjhubEFVYWttTmpWVGxkZEhMVVRwYnExMmVqRTdad01HamhDQnd3MW1ENzhqWHFhdW1SVEYydWsxcVQ1Y3U3V0k?oc=5",
-      "date": "Wed, 16 Dec 2026 10:15:02 GMT"
+      "title": "ANAウイングス、大分空港発の本田航空訓練機事故で同社出向の機長と訓練生の計2名の搭乗を発表 - sky",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBpSEdrZTJ3YllzTTN2bjUwZEZiQVNrc1pUOHJ4WnRvNzF4WTdGMXU5ZXBFS3UzZndSSlF3V2l4X0gxZVliejlrUEgtaWNvbWtXZnZEalE1TXN5eW9JSEE?oc=5",
+      "date": "Wed, 16 Dec 2026 10:33:21 GMT"
     }
   ],
   "official_links": [
