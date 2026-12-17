@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-17T06:03:33.530012",
+  "generated_at": "2026-12-17T09:03:25.619346",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 0.9,
-    "temp_max": 9.7,
-    "temp_min": 0.9,
+    "temp_now": 1.8,
+    "temp_max": 8.6,
+    "temp_min": 1.0,
     "precip_prob_max": 100,
-    "precip_sum": 14.9,
-    "wind_speed": 2.2,
+    "precip_sum": 12.5,
+    "wind_speed": 0.8,
     "hourly": [
       {
         "time": "00:00",
@@ -21,49 +21,54 @@
       },
       {
         "time": "03:00",
-        "temp": 1.3,
+        "temp": 1.2,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 0.9,
+        "temp": 1.1,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 1.7,
+        "temp": 1.8,
         "weather": "弱い霧雨",
-        "precip_prob": 78
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 2.8,
-        "weather": "弱い雨",
+        "temp": 3.4,
+        "weather": "雨",
         "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 4.7,
-        "weather": "弱い雨",
+        "temp": 5.6,
+        "weather": "霧雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 4.7,
+        "temp": 5.2,
         "weather": "快晴",
-        "precip_prob": 57
+        "precip_prob": 73
       },
       {
         "time": "21:00",
-        "temp": 9.6,
-        "weather": "晴れ時々曇",
+        "temp": 8.3,
+        "weather": "晴れ",
         "precip_prob": 2
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "１２月１７日（木）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YNFJvbHdxUjRpQUcwbjA4MS1JQXNZQ1lQc29MSmpiODA0eEJKVHRkWDhEWlQ2M3dFNU1yYmI0NV9zeFlVYkdCS1EtMWloV3l1VWNpSTBMbjBOZHJrTzJETUxmd19WWHVSQU1FMndiRDEtd9IBd0FVX3lxTE9jQ2NfMko3a1B5VjU3N01WVFpQeW5PczBub21zX0Zqd2d2REZtbFpoMFBIWXg1YmFZNm9lY00tT2ZJdDl4VDBXNmpVajEweEZaOW5XSW1Wa3pRQ1F0bEZuMmZ4dmo4eEdNcnd5YlZGbkpEalRUaDVB?oc=5",
+      "date": "Wed, 16 Dec 2026 20:13:15 GMT"
+    },
     {
       "title": "12月12日（土）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1GRUxtb3lxZW93SUF6dFhCMk1seW4wSVo2UUt2SVhwcjBxakVvQ0N3Z1FPS2FBamhobkFnTHUydF8yS29weXhGZjRreUg0YUxEcTdlR3lLdw?oc=5",
@@ -80,11 +85,6 @@
       "date": "Mon, 14 Dec 2026 20:07:57 GMT"
     },
     {
-      "title": "12月16日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uV2hGS3BWR2Vid0gzcTlDSEVuaG1KNUpFZ18zanhNZW9icFE3eE1XWHluSGI0XzF1N0VmTVdPeXFfYWFjbGdJU1ZMV1FuanZBak5yUkh6OHhPTkhaTlhzSzc5cTBWUDQ4eW8wTXV1TdIBdEFVX3lxTE9yVzBib3hXZVRSMzJHQ1l5UDNWZmt3OE5yQUUzank4TlplYnktaDRLam1UYUVWWnI0QWZqOTNvTGxId0FyM0JYUDVhalBFRkFhekoxbmU5djhkOTM5LTRBVE14NkVBT2MzNVhZQ1hLemd0NVJI?oc=5",
-      "date": "Tue, 15 Dec 2026 20:02:00 GMT"
-    },
-    {
       "title": "国道４号で夜間検問実施 須賀川署",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUWlWdlVEelhiRWFYdWNfRFdPYkRfMmhsalVCZC1UcXM1cXpvUmo4QkZPd0FRZkJzajBtdjE5dkRxbnVkUW1sdjJUV2Z1dEU?oc=5",
       "date": "Thu, 23 Jul 2026 07:00:00 GMT"
@@ -92,14 +92,14 @@
   ],
   "accident_news": [
     {
+      "title": "【交通事故】福島市",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzNVZ5NU54XzZtb3FDVTAxT3F0cE1md3hJd3hES3pRcVVzU2t2dmtTRzZSY2JLSmw1cmVtakwtU3hDazRQb1o2cWNnY3luYzA?oc=5",
+      "date": "Wed, 16 Dec 2026 23:46:00 GMT"
+    },
+    {
       "title": "福島 国道と交わる道路で車複数台からむ事故 2人搬送",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5kWXdDTzFTVXI4TXgzOVBXRmdpaEFOMGNIM2JFMk1mV3puS2E0MGlIekkyRmxrc1dfWEJzUFVfbHhwWFMtd1M0MG5JcE1UY2Y3VzdBYWJRZTZNdTdLal9V?oc=5",
       "date": "Tue, 15 Dec 2026 10:42:40 GMT"
-    },
-    {
-      "title": "福島市で車4台が絡む事故 男女2人がけがをして病院に搬送（福島中央テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZkFzc0FNVXV3SG1tZ3RwWXhYc0NrUlBWOHlOR3JrSlYzRVYtT3B0OGxnZ0ZkQmt3aGRKZ2lZXzFnRG5xZnB1SENwVzR6ODBKVXRRVGh1LUlDR1ByYTFOS2FrckRZQWFPVlJtQzgtalJ4VGg4S1F3dURaQ1pkQ1U?oc=5",
-      "date": "Tue, 15 Dec 2026 09:44:00 GMT"
     },
     {
       "title": "【速報】郡山市の国道4号上に巨大鉄板散乱で上下線通行止め…切断撤去のため解除の見通し立たず 大型トレーラーが土手に転落する事故 福島（2026年12月14日掲載）",
@@ -107,14 +107,14 @@
       "date": "Mon, 14 Dec 2026 21:14:00 GMT"
     },
     {
-      "title": "福島で車５台絡む事故、男女２人軽傷",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11VWktd29za1dXQjZDRl9TOXJaWFNHVGUtYnJhOHRzNXhZeldLYXJSVDBXRmtMNGo5ck5TOTBFUUwzZjJINHYwejhtdw?oc=5",
-      "date": "Wed, 16 Dec 2026 02:00:00 GMT"
+      "title": "福島市で車4台が絡む事故 男女2人がけがをして病院に搬送（福島中央テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBuZkFzc0FNVXV3SG1tZ3RwWXhYc0NrUlBWOHlOR3JrSlYzRVYtT3B0OGxnZ0ZkQmt3aGRKZ2lZXzFnRG5xZnB1SENwVzR6ODBKVXRRVGh1LUlDR1ByYTFOS2FrckRZQWFPVlJtQzgtalJ4VGg4S1F3dURaQ1pkQ1U?oc=5",
+      "date": "Tue, 15 Dec 2026 09:44:00 GMT"
     },
     {
-      "title": "福島県内で死亡事故相次ぐ いわきで車と衝突の自転車女性・東北道追突で80代男性",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Cd0YtMzdXS1VmeVJULXQtLXZEdXJ0M0NINlZkSkRiSjc5Y1ZqTUNHUk1EeXMwWDkzQVAyVWFBdkxaV3hqZkdPN2JhMlpaMkpjNDBnMVFR?oc=5",
-      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
+      "title": "軽乗用車の夫婦死亡 会津美里の県道で電柱に衝突",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xRUItVUFLMERMVXZVanVsLUFSRlFoM0dBamNaNFhYWXFIeDlhVU5KYkN5Q1doU3BNalhqeXI5QUNIT2ItekJxUTljQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 22:50:57 GMT"
     }
   ],
   "official_links": [

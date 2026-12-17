@@ -1,100 +1,95 @@
 {
-  "generated_at": "2026-12-17T06:06:55.629375",
+  "generated_at": "2026-12-17T09:07:00.010368",
   "pref": "和歌山県",
   "region": "近畿地方",
   "capital": "和歌山",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 11.0,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 14.7,
     "temp_max": 16.0,
-    "temp_min": 9.5,
+    "temp_min": 9.4,
     "precip_prob_max": 100,
-    "precip_sum": 13.8,
-    "wind_speed": 10.1,
+    "precip_sum": 2.0,
+    "wind_speed": 4.7,
     "hourly": [
       {
         "time": "00:00",
         "temp": 9.5,
         "weather": "曇り",
-        "precip_prob": 24
+        "precip_prob": 18
       },
       {
         "time": "03:00",
-        "temp": 9.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 57
+        "temp": 9.4,
+        "weather": "曇り",
+        "precip_prob": 63
       },
       {
         "time": "06:00",
-        "temp": 11.0,
+        "temp": 12.4,
         "weather": "弱い霧雨",
-        "precip_prob": 84
+        "precip_prob": 98
       },
       {
         "time": "09:00",
-        "temp": 11.3,
-        "weather": "弱い雨",
+        "temp": 14.7,
+        "weather": "晴れ時々曇",
         "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 15.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 43
+        "temp": 15.1,
+        "weather": "晴れ",
+        "precip_prob": 55
       },
       {
         "time": "15:00",
-        "temp": 15.7,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 15.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 8
       },
       {
         "time": "18:00",
-        "temp": 14.0,
+        "temp": 14.2,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 12.6,
+        "temp": 12.7,
         "weather": "晴れ",
-        "precip_prob": 18
+        "precip_prob": 4
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月15日（火）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NWXNpYXQxSGNWWUUyYXR2U0M4SGRTS1RGdXdiMUhyWHkzbVFGaHNVOFBUdnRpeGRoelJnUFFBVzNxU19hQ2JOXzlkeEpERUhkd3UwdVFqZnNFV0JWRE9EVHRhYzZwbDZuTE4zSjdZUdIBdEFVX3lxTE9MdFF6ejBPaGNpT2VKenJ5b3JEU25EVUE4MW1lQTFlbzUwRXpIU1BkWjE1SGtobFZWaHNYd2cxbmtYVmVYdkVseGVhT0Fzd2hvQjRSVjZ0SUJYejZrcDdKWlBRU1Zrc3Z1QWxTWElBZUF0ZGtU?oc=5",
-      "date": "Mon, 14 Dec 2026 20:00:00 GMT"
-    },
     {
       "title": "12月15日（火）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3Q3Z2QTFvYzM3SEd6SUV0OXVwSUxUU1Z2Wnh2Z3ZmYktGWTlzVkFNbUU4b0NrSzFBbWpGSVRtVENhNDN0YURfakZqZXIzN1l1Z2YyV2ZQeHZBZ1RRT1JJYVdFZXpodUtWbzU3Znlxa9IBdEFVX3lxTE1XbWoxRXNvTWhCNF9mY3NrVXlIT0FkTUVjbmxoN3RyX2Y4V0ktTGhfUkpmTTF1dERhY1czOTBqQVpiOHVhS2FGZVVUdHgwM1MwalBoTTVnVkp3WkNfWVRDVEYyR3I1NG5CVVdiR3lBak5kdmow?oc=5",
       "date": "Mon, 14 Dec 2026 20:07:57 GMT"
     },
     {
+      "title": "12月15日（火）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NWXNpYXQxSGNWWUUyYXR2U0M4SGRTS1RGdXdiMUhyWHkzbVFGaHNVOFBUdnRpeGRoelJnUFFBVzNxU19hQ2JOXzlkeEpERUhkd3UwdVFqZnNFV0JWRE9EVHRhYzZwbDZuTE4zSjdZUdIBdEFVX3lxTE9MdFF6ejBPaGNpT2VKenJ5b3JEU25EVUE4MW1lQTFlbzUwRXpIU1BkWjE1SGtobFZWaHNYd2cxbmtYVmVYdkVseGVhT0Fzd2hvQjRSVjZ0SUJYejZrcDdKWlBRU1Zrc3Z1QWxTWElBZUF0ZGtU?oc=5",
+      "date": "Mon, 14 Dec 2026 20:00:00 GMT"
+    },
+    {
       "title": "12月14日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WmVKLUhZMHgwaWpCbmRjSTFuTU1SNm43UHVfZ2FZLWluSFlkVWVEb3lCZ2ZWSXFWQktEZzVHRWdEQjRhUkJjeERKNGVlUkdjVTdoa2RQVVZkXzRIeW5xN1B1Skdyc3Y5N3BjVkV1ONIBdEFVX3lxTE5OdXVSdy1pZVJSOEdiREhEZEZMZ3RVc2o3QThzdHk1cVdxUjQxNEcyRnVWM3FZTlFiZ2FmUFhqMlUzenpNOHBkTkpzSW5JV1FNb3hxLUxuRGhJWFhGREVER0QtVGFtQmxibTFmV29RMVk1Z3VD?oc=5",
       "date": "Sun, 13 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "正体判明！最新のレーザー式速度測定機LSM-200はオービスではなくネズミ捕り用だった!!",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15UjJ3SWlGdlhEVTNsZkkzSWdkanFZQ0t5d245YVB3UUpGX20zQ3NjbmVUcXpMd1phekxDNkVqT0pzN01fMXltUGt2T0hOWkVf?oc=5",
-      "date": "Wed, 11 Mar 2020 07:00:00 GMT"
     }
   ],
   "accident_news": [
     {
-      "title": "秋の全国交通安全運動 夕暮れの事故防止啓発、和歌山県田辺",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53NHlZSlY5eW0tdkJSY1B2N2hFRFh2ejY4cDhlVUhmZXF5SUpUSXF1WmFwWFBnMnpDbzZGNk4wUjhWYzhCWDhIdS1aQWJTdmM?oc=5",
-      "date": "Sat, 26 Sep 2026 07:00:00 GMT"
-    },
-    {
       "title": "【てんかん発作で多重事故】22歳の娘を奪われた父「無理にでも腹落ちさせるつもり」 被告側は無罪主張 和歌山地裁は「てんかんに罹患している認識を強く推認させる」懲役5年の判決（MBSニュース）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUGNiOXFhOW45T3FQUnJ5TVY4eFZtSHpLNEF2QWMtM3VOd0xRVEkwdXgxSkpObXBpcDdDLVd1M05RaGJOZ3JrMVYxUGp5UFRLYy1zY21NOTItcnlZU0ZoN1g2SERfMHlrTDZfNXRpM3h0cmFHV0lOSU5uTzA4c1E?oc=5",
       "date": "Wed, 18 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "秋の全国交通安全運動 夕暮れの事故防止啓発、和歌山県田辺",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53NHlZSlY5eW0tdkJSY1B2N2hFRFh2ejY4cDhlVUhmZXF5SUpUSXF1WmFwWFBnMnpDbzZGNk4wUjhWYzhCWDhIdS1aQWJTdmM?oc=5",
+      "date": "Sat, 26 Sep 2026 07:00:00 GMT"
     },
     {
       "title": "近畿6府県の交通事故多発交差点ワースト1【2026年版】｜自動車交通トピックス",
