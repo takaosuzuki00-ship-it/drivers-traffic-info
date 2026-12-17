@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-18T00:05:58.718229",
+  "generated_at": "2026-12-18T03:05:33.866055",
   "pref": "沖縄県",
   "region": "九州・沖縄地方",
   "capital": "那覇",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 19.4,
+    "temp_max": 23.0,
+    "temp_min": 19.3,
+    "precip_prob_max": 98,
+    "precip_sum": 7.3,
+    "wind_speed": 14.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 19.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 84
+      },
+      {
+        "time": "03:00",
+        "temp": 19.4,
+        "weather": "霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "06:00",
+        "temp": 19.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 73
+      },
+      {
+        "time": "09:00",
+        "temp": 21.8,
+        "weather": "曇り",
+        "precip_prob": 61
+      },
+      {
+        "time": "12:00",
+        "temp": 22.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 51
+      },
+      {
+        "time": "15:00",
+        "temp": 22.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 59
+      },
+      {
+        "time": "18:00",
+        "temp": 22.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 84
+      },
+      {
+        "time": "21:00",
+        "temp": 22.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "麻薬取締法違反容疑で男女を再逮捕　那覇署　沖縄",
@@ -16,6 +75,11 @@
       "date": "Fri, 14 Aug 2026 07:00:00 GMT"
     },
     {
+      "title": "国道58号で検問 現行犯逮捕者も 夏の交通安全運動 沖縄",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vZF81SzZQdUgtd1VWQzlwdGpFUVRHRkdQblk2YURwVXZFUjBnMEhwbEVmaHBFTVdDY016QWxXLUxTTlZGMGNrQWlIV3d0T0l0TWNVb1Z3ckU2akh0NnpYRg?oc=5",
+      "date": "Tue, 21 Jul 2026 07:00:00 GMT"
+    },
+    {
       "title": "県内14カ所で一斉検問 4時間で飲酒運転4人を摘発 運転代行員も逮捕",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xazRIZnoyTjBOVlhQMy1BX1lZaE1BRVZ4UzBpblBqejZORzZqVWtvZTJuMDRXR2xPMVJIRzQtTGkwWFFzOVJyTlVLOUY0WlA3eW4wbzFTZHBPVnVYeWc?oc=5",
       "date": "Thu, 03 Dec 2026 08:00:00 GMT"
@@ -24,18 +88,13 @@
       "title": "県内で一斉飲酒検問を実施 沖縄（沖縄ニュースQAB）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5iRllncTdNMnVLT3FGUDlxM2ZFUm5kSllxeEtnRjVGUGZLYXBUT2hGeENMY2k0bU4zQlFSMWpscHdhTWgtRFZFYi1KWl9MczZVb1VCb1pDT180SHpPSllzY1BTRUhUR1NzTGk5NW9WaUlxT214QzJRYll1cDVpdEk?oc=5",
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "飲酒運転取締り強化月間 県警が一斉取り締まり | 沖縄のニュース｜RBC 琉球放送 (1ページ)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBLQXhmeDlRRGtPaC1MTjlCUW5oTG93TXdKN0VCZG5oVzRfWmpJQnZQR01iLTBGOURsa0V1SGxhanhlbW9nZU5EdEdaTDI1QlE2T2N5cXNIeU5sNHhIckE4U1BsRXJvTzg?oc=5",
-      "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
     {
-      "title": "治療を受けていた18歳少年死亡 南風原町津嘉山のバイク事故",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PUjVhdG92cURoeDQ0Z3B4LUVKamVWVkZyN1RSd05fRWVrYUk3RVJ3ajdFUmctZGNNQ2ZDY3A2NkpKbzRfdjNtZVA3WXdpbk9STkwtMTBaT2VlZTVrWGc?oc=5",
-      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
+      "title": "フードデリバリー中に飲酒運転か 宜野湾市で追突事故、41歳男を逮捕",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xTkhEN2RUdVMwNU96Q0dVRzZ2aTRaeldHZEh1eVk0Wjl5RnpEbnM5Y0VJTnRZS1h6bzlhMDdJbWZDS19FM3otLWVNOFlUVzlWdWZtSmZTTDlDVzhnTkE?oc=5",
+      "date": "Thu, 17 Dec 2026 13:06:00 GMT"
     },
     {
       "title": "交通死亡事故で高校教諭を減給処分 沖縄県教育委員会",
