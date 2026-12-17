@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-17T15:06:49.619264",
+  "generated_at": "2026-12-17T18:03:16.518809",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 9.0,
+    "temp_max": 9.7,
+    "temp_min": 5.8,
+    "precip_prob_max": 100,
+    "precip_sum": 7.6,
+    "wind_speed": 6.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 5.8,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "03:00",
+        "temp": 6.5,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 6.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 59
+      },
+      {
+        "time": "09:00",
+        "temp": 7.4,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 9.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 9.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
+      },
+      {
+        "time": "18:00",
+        "temp": 9.0,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "21:00",
+        "temp": 8.6,
+        "weather": "晴れ",
+        "precip_prob": 84
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "【生活道路の法定速度・30キロに引き下げ】「オービス・速度違反自動取締装置」設置して長野県警が違反の取り締まり「速度抑止によって交通事故をなくす、これが一番のねらい」 | SBC NEWS | 長野のニュース | SBC信越放送",
@@ -21,14 +80,14 @@
       "date": "Fri, 10 Jul 2026 07:37:30 GMT"
     },
     {
+      "title": "長野県警が衆院選の取締本部を設置 「悪質な違反は事前検挙も辞さない」",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yU2loWUQtOWk5elVQNnRJQXVSelk4Q3Z2emdCQ3dZbXNjSXBDN3NlU3ItM1BmZEVIRGtqZXJKYmo5ME5tZEhFTGdUMDVfd1dCaWxYS3FSNUFOQjdqNUlaWEZmWnRRRjB5a081TVNCS2I?oc=5",
+      "date": "Sat, 24 Jan 2026 08:00:00 GMT"
+    },
+    {
       "title": "長野 佐久で年末特別警戒に合わせて大規模検問",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BY1R1WkhmdDEyWHpNZHlvc3lKZ0Eyd2dTRzhETHRBVHZLNFozN2lORlhreG92VHlzTXN1eVEyaGNDakVjaVlvalhKa09FYlZrTnlRdDVGa2x4c0JkcmJR?oc=5",
       "date": "Wed, 16 Dec 2026 02:58:00 GMT"
-    },
-    {
-      "title": "飲酒運転撲滅へ 警察が一斉検問 長野県内での飲酒運転の摘発は300件超 事故は去年より増加 「飲酒運転は犯罪」 自覚を持ってハンドル握って【長野】（テレビ信州）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtT1lhNkV3ZnJyQTQwLXdEUVFjdDNwZUo2ZnRDS0lWTjJlRlNSYml2WFNPeW1OeEljRGJUZkRyc0lpNUd3UkJWNE5qbk9DNFJmTTlDYlpKR0ltcHRMaXltTTM3cGxZNVdZc013Z2ZEOHFFRHFnODRHM2FqWHk5Wnc?oc=5",
-      "date": "Thu, 15 Oct 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
