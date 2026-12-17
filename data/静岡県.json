@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-17T18:03:42.510863",
+  "generated_at": "2026-12-17T21:03:01.633656",
   "pref": "静岡県",
   "region": "中部地方",
   "capital": "静岡",
-  "weather": {},
+  "weather": {
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 12.1,
+    "temp_max": 12.7,
+    "temp_min": 8.0,
+    "precip_prob_max": 100,
+    "precip_sum": 17.5,
+    "wind_speed": 9.0,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 8.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 8.7,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 8.6,
+        "weather": "霧雨",
+        "precip_prob": 96
+      },
+      {
+        "time": "09:00",
+        "temp": 9.5,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 11.5,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 11.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "18:00",
+        "temp": 10.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 49
+      },
+      {
+        "time": "21:00",
+        "temp": 12.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "速度取締り指針",
@@ -21,14 +80,14 @@
       "date": "Wed, 26 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "川のレジャーから車で帰宅「飲酒運転やめて」 静岡中央署が啓発や検問",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13bG50eGRqLUhldlBFOThJSXhsMGZNZncyNHBiVU9lQmd5d1QwNnE1clFPdFIwSVI5bVllWTF1MF9PTGhleTdsTjh6bjZUQQ?oc=5",
-      "date": "Mon, 17 Aug 2026 07:00:00 GMT"
-    },
-    {
       "title": "「秋の交通安全運動」繁華街で飲酒検問 静岡中央署と県警",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SM0FCcHZpdEIxZkFRcUUzMDNaRmlmRjdWZk96MElVZ0ZVM3M0OE5NLXh2LTNpSWY2eHF6SDVfZVRoby01c1RvSVc0V0FfUQ?oc=5",
       "date": "Tue, 29 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "川のレジャーから車で帰宅「飲酒運転やめて」 静岡中央署が啓発や検問",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13bG50eGRqLUhldlBFOThJSXhsMGZNZncyNHBiVU9lQmd5d1QwNnE1clFPdFIwSVI5bVllWTF1MF9PTGhleTdsTjh6bjZUQQ?oc=5",
+      "date": "Mon, 17 Aug 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -38,9 +97,9 @@
       "date": "Thu, 17 Dec 2026 03:21:00 GMT"
     },
     {
-      "title": "静岡のトラック衝突事故ベビーカー押し出し2歳児守った母親、重体に",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBWklwUkVoQlVuRURKMHRwWWVveHZJNU9JSWVEOFd4SkYwR0J4cV9LTTRIbGpqRFNKYWtpWHRlUVhkTXFUN21aVGJjSGJIS0ppWGJzaldQN0lLTzBlSkRyV1RWWklNaXlDYkt1UGh2U0VfakxQZkE?oc=5",
-      "date": "Sat, 05 Dec 2026 08:00:00 GMT"
+      "title": "80歳運転の軽乗用車と自転車が衝突 自転車の60歳男性医師が死亡 軽乗用車の運転手も救急搬送=静岡・国道150号",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TYVllODVtSFQtcW1yb1YzdC01ZmhhekZ0MEs5OWpSTzdjRXNhNWVkdjAxZV82YzF1c3BDX1owSHpvZkJVOW9lXzR2WGlEYlZWanljdDFnNXRSYjY3enBObQ?oc=5",
+      "date": "Sun, 13 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "80歳運転の軽乗用車と自転車が衝突 自転車の60歳男性医師が死亡 軽乗用車の運転手も救急搬送＝静岡・国道150号",
@@ -48,14 +107,14 @@
       "date": "Wed, 16 Dec 2026 03:49:00 GMT"
     },
     {
-      "title": "【年末交通安全】事故多発期間控え“抑止へ”…高速道ICで県警高速隊などが｢過積載｣中心に合同取り締まり(静岡)",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTlF0WXN2RjhLZlZuN1VicU5GdVpfZGg3SWc0bk9SV1YxTUNiYUd0SzVIWmpCWWt2dUM4VlJJWTF1TllvaGFCMGE5MEJZWVNfVmY3TERJSndiZHMxeHk2RnRaOFhoOFVrQ3owbmtiZGVSYndadmhZbHZOc1h0Q1k?oc=5",
-      "date": "Wed, 16 Dec 2026 09:56:00 GMT"
-    },
-    {
       "title": "めざせ！交通事故ゼロのまち",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOG9xamtQZlU3MnM2c2M3OWxoRnBodDlodUl6LUFxY3NaUV9UZ21LUU1NdVd1SUNFOUNyRkczN0NfdWt0QVRwUWIya2tZZUEtcjBMdmotVjRDdjVLakdGNy1HSkJSQkh5LXBldS1NNTRFaTRoYWNKREpYem5hSkgtNTBWTUVlT0Q3S2c?oc=5",
       "date": "Tue, 30 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "【年末交通安全】事故多発期間控え“抑止へ”…高速道ICで県警高速隊などが｢過積載｣中心に合同取り締まり(静岡)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JTlF0WXN2RjhLZlZuN1VicU5GdVpfZGg3SWc0bk9SV1YxTUNiYUd0SzVIWmpCWWt2dUM4VlJJWTF1TllvaGFCMGE5MEJZWVNfVmY3TERJSndiZHMxeHk2RnRaOFhoOFVrQ3owbmtiZGVSYndadmhZbHZOc1h0Q1k?oc=5",
+      "date": "Wed, 16 Dec 2026 09:56:00 GMT"
     }
   ],
   "official_links": [
