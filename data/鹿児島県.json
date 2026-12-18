@@ -1,19 +1,78 @@
 {
-  "generated_at": "2026-12-18T15:06:05.403245",
+  "generated_at": "2026-12-18T18:07:13.086809",
   "pref": "鹿児島県",
   "region": "九州・沖縄地方",
   "capital": "鹿児島",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 14.7,
+    "temp_max": 15.0,
+    "temp_min": 10.5,
+    "precip_prob_max": 32,
+    "precip_sum": 4.1,
+    "wind_speed": 2.3,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 12.6,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 11.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 10.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 11.2,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 13.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 14.9,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 14.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 12.5,
+        "weather": "霧雨",
+        "precip_prob": 20
+      }
+    ]
+  },
   "enforcement_news": [
-    {
-      "title": "午前2時半…鹿児島市の県道、一斉検問で酒気帯び運転発覚 27歳男を現行犯逮捕",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80T1p5clkxbDJhNHBlZ1RHQU5UM01GMnRDZkdva3FvR2VWazJpUWVaRzl1OFI1XzhMUTkzT25GSERlSUc2ZmoxRXd4aFhlcmxTWVNLX1NSSQ?oc=5",
-      "date": "Sat, 12 Dec 2026 01:40:00 GMT"
-    },
     {
       "title": "鹿児島県下で飲酒運転の一斉取り締まり 自転車含む23件摘発",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oTHprcGVoQXRsV0hzbllvSGphTlg3N2xCOHF2aHJfLTE4SkZaMGI5S3dkbGRob3p1dUloRFJOUGxUSzR1bnJOZFkzNnhBaVB6ZDlwOHp4dw?oc=5",
       "date": "Sat, 12 Dec 2026 01:43:00 GMT"
+    },
+    {
+      "title": "午前2時半…鹿児島市の県道、一斉検問で酒気帯び運転発覚 27歳男を現行犯逮捕",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE80T1p5clkxbDJhNHBlZ1RHQU5UM01GMnRDZkdva3FvR2VWazJpUWVaRzl1OFI1XzhMUTkzT25GSERlSUc2ZmoxRXd4aFhlcmxTWVNLX1NSSQ?oc=5",
+      "date": "Sat, 12 Dec 2026 01:40:00 GMT"
     },
     {
       "title": "午前2時半…鹿児島市の県道、一斉検問で酒気帯び運転発覚 27歳男を現行犯逮捕",
@@ -33,11 +92,6 @@
   ],
   "accident_news": [
     {
-      "title": "交通死亡事故多発警報の発令について",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOV25KSEMtQndaUnVyLVBDZEtNMktRSHd0VjJ5RzEyT0ptNEtaYUxxaExNLUJ0a3hWeHdvQmtHRUFseGVKM2haTVZaSldpQjJOUEl5aWNlcFZ0SmlsVkhnZEpubUVzVWNkeGVuUnd6cjYxUGM0bDhWQlZYbjY4Y3hTbGlENWlxdw?oc=5",
-      "date": "Tue, 30 Jun 2026 07:00:00 GMT"
-    },
-    {
       "title": "【速報】同じ日に相次ぐ児童の交通事故 横断歩道上で7歳男児と7歳女児が車にはねられる（ＫＹＴ鹿児島読売テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZVjFkNDc0S3ZsV1laRUN5eFE0b3hjcHN2WHdoM0NodnJXN0tLVWZVWDRKZXJuakMtbC1EcUwxc2hzaXhlbHZlTlNsQmlfeHQ2MF93RmRJZUlvUlNkTm5id2dQVG95MHN2bG5KUTBsTmZ2dW9IbHd2SXNYY2VobWc?oc=5",
       "date": "Fri, 11 Dec 2026 10:22:00 GMT"
@@ -46,6 +100,11 @@
       "title": "アマミノクロウサギの交通事故、過去最多を更新 鹿児島・奄美大島 [鹿児島県]",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hYU1NVFJaLUtDMFZaTlpMNkdyd1hOb2I1aWo4ek9HWGVMbDZCR1VMTmg2enJCLWIzVk5jUEtMUk1DNW5OeWhGV2IxaFZzRXBJSGlud08weWRlUUxUMzlwN2tBQklTajQ?oc=5",
       "date": "Sun, 29 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "令和8年度「年末年始の交通事故防止運動」の実施について",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUJrMG9yc01RcVJxOERvUXZTdjA5UXZYLWQzQTdEOVpHY3BaWldQS2xKTlIxbVVDV2xSOXZmNTVPVkxoQk5fZkZuM0ZOSTh4TUxzRXRzdlAweHhkcGJ2SERldl92dG5sTGN0d01sejNjdHZ2WXo0TTNBMmNEbDhPdkRzVEhKR2dwRlZsRTUtVmI4MFVnTWVF?oc=5",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "67歳女性が普通トラックにはねられ死亡 鹿児島・和泊町",
