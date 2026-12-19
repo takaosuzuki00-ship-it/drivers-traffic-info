@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-19T09:02:50.557048",
+  "generated_at": "2026-12-19T12:03:22.532593",
   "pref": "富山県",
   "region": "中部地方",
   "capital": "富山",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 6.6,
-    "temp_max": 9.8,
-    "temp_min": 5.8,
-    "precip_prob_max": 53,
-    "precip_sum": 8.0,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 8.5,
+    "temp_max": 9.1,
+    "temp_min": 5.2,
+    "precip_prob_max": 62,
+    "precip_sum": 2.1,
     "wind_speed": 3.1,
     "hourly": [
       {
@@ -27,43 +27,48 @@
       },
       {
         "time": "06:00",
-        "temp": 5.8,
-        "weather": "曇り",
-        "precip_prob": 45
+        "temp": 5.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 22
       },
       {
         "time": "09:00",
-        "temp": 6.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 18
+        "temp": 6.4,
+        "weather": "曇り",
+        "precip_prob": 10
       },
       {
         "time": "12:00",
-        "temp": 9.3,
+        "temp": 8.5,
         "weather": "曇り",
-        "precip_prob": 4
+        "precip_prob": 12
       },
       {
         "time": "15:00",
-        "temp": 9.2,
+        "temp": 8.8,
         "weather": "曇り",
-        "precip_prob": 4
+        "precip_prob": 24
       },
       {
         "time": "18:00",
-        "temp": 8.2,
+        "temp": 8.6,
         "weather": "曇り",
-        "precip_prob": 33
+        "precip_prob": 61
       },
       {
         "time": "21:00",
-        "temp": 7.7,
-        "weather": "弱い雨",
-        "precip_prob": 37
+        "temp": 7.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 55
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月19日（土）【熊本県 交通取締情報 午前・午後・夜間】",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1hOXZmcUQyR2o1UWtVWWRRYlJ6UllJdzBXRkg3NUZENDFGWXlFMmMxSl9PZFhCaDhvc2xNdEFCb2ZXVGlnaGZGWGVTMnhKUkJKT0ZqbDhUcF9wM3dhSk9HQWExY092MHFEZXRITmlB?oc=5",
+      "date": "Fri, 18 Dec 2026 20:08:11 GMT"
+    },
     {
       "title": "12月16日（水）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5oblUwbW1MengwZG9NU21tcnA2UHNoRW1yVGRmYm5CMmhtUUFBempmYnhhWTRYR2JiRlFYNFJZc2kzWlQtVkNXdXM0RXk0RG9mNkNiQ3FNeHVJVlM3NUlyMlFxbE1jWktfZGR1MllR?oc=5",
@@ -83,11 +88,6 @@
       "title": "スピード違反を捕捉、富山県警が可搬式オービス2台追加へ 危険運転の死亡事故増加受け",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9teVFIb3FoS2xXWmV5NktkUS1VVHQ5LVVBOGU4S3ZGZGV3ZUdiM0tRV1NXSXppQlpHNFZ5VW1ibjZnbmZWeXhJZmJ2NkFGZzhha0NhTFJBMlptbmZJR1I4?oc=5",
       "date": "Fri, 05 Jun 2026 14:06:01 GMT"
-    },
-    {
-      "title": "悪質運転５件摘発 県警、国道８号で特別取り締まり 富山の親子死亡事故受け",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15SlhkNWhzLWdNdTJCRGhWNmtYOHFUVGNBNnNnQ0h3OEt4Szh4N2J4S2hCVnhhaEp5NnFyUnR4OHdRc1F1QU1rVjlWY05qMnVVMVZvcUVZY2VGQQ?oc=5",
-      "date": "Fri, 22 May 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
