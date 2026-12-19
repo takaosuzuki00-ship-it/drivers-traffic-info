@@ -1,83 +1,88 @@
 {
-  "generated_at": "2026-12-19T21:04:39.656228",
+  "generated_at": "2026-12-20T00:03:45.793279",
   "pref": "和歌山県",
   "region": "近畿地方",
   "capital": "和歌山",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 9.7,
-    "temp_max": 12.9,
-    "temp_min": 7.7,
-    "precip_prob_max": 2,
-    "precip_sum": 0,
-    "wind_speed": 4.4,
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 9.2,
+    "temp_max": 9.2,
+    "temp_min": 5.6,
+    "precip_prob_max": 100,
+    "precip_sum": 11.7,
+    "wind_speed": 6.1,
     "hourly": [
       {
         "time": "00:00",
         "temp": 9.2,
-        "weather": "快晴",
-        "precip_prob": 0
+        "weather": "晴れ時々曇",
+        "precip_prob": 6
       },
       {
         "time": "03:00",
-        "temp": 8.9,
+        "temp": 8.7,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 20
       },
       {
         "time": "06:00",
-        "temp": 8.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 8.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 92
       },
       {
         "time": "09:00",
-        "temp": 8.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 7.9,
+        "weather": "霧雨",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 12.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 8.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 12.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 7.3,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 10.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 6.2,
+        "weather": "霧雨",
+        "precip_prob": 98
       },
       {
         "time": "21:00",
-        "temp": 9.7,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 5.9,
+        "weather": "霧雨",
+        "precip_prob": 76
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "１２月１８日（金）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjNNX3F6Y3VSN1BDT1duYkNObTg3QUx1NVJ0N29ZQ2FhQW9sdzhxS3ZGOEpBVzJVbllXMVJwNThFMEViTXI2NGRqbTFXdy1nd1dhdFdRSkJ5em1FN0ZJdWZRVEpIVmdCMjE0S1FqMzdhMFpMZC1uWDlINUhObVYyZFpRUjVjYTRNam83UWRRRWNsckUwWFByX09GbDRjMmhXUk13VFdvZ1J4WHNrX2RVanhNXzlSVmtfd3puMkVUTmZqWkI0YlpJ0gF3QVVfeXFMUDFUcXVwaC1oSjFTekVCcWlZcWhQTjVBbkFVTkppTnhaQ1JMUkhuakhITy1GeUZmRWl6SVRXTWVRMmNkVFhseEMtY1pQbjlnNkVJQXJ3d0hUS1ZRVXlBUmRjNmRfT1E3S1dnbWxfb3FHSUFQVFktVEk?oc=5",
-      "date": "Thu, 17 Dec 2026 20:05:39 GMT"
-    },
     {
       "title": "12月16日（水）【岩手県】 日中・夜間の交通取締情報",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SRjJhbFotT19BNTVNdF9ySjM0VHQ1UmxCMEs0bnNNNnNqTFoxLWd6LUlXRkpxNjg3cUYzRmdHc3l2aXJnRHoyQ3hYaHpYVjZPemlCRG4wRVpPcFdzS3IyellUNFhmM3dNdHBtSHhn?oc=5",
       "date": "Tue, 15 Dec 2026 20:14:18 GMT"
     },
     {
+      "title": "１２月１８日（金）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjNNX3F6Y3VSN1BDT1duYkNObTg3QUx1NVJ0N29ZQ2FhQW9sdzhxS3ZGOEpBVzJVbllXMVJwNThFMEViTXI2NGRqbTFXdy1nd1dhdFdRSkJ5em1FN0ZJdWZRVEpIVmdCMjE0S1FqMzdhMFpMZC1uWDlINUhObVYyZFpRUjVjYTRNam83UWRRRWNsckUwWFByX09GbDRjMmhXUk13VFdvZ1J4WHNrX2RVanhNXzlSVmtfd3puMkVUTmZqWkI0YlpJ0gF3QVVfeXFMUDFUcXVwaC1oSjFTekVCcWlZcWhQTjVBbkFVTkppTnhaQ1JMUkhuakhITy1GeUZmRWl6SVRXTWVRMmNkVFhseEMtY1pQbjlnNkVJQXJ3d0hUS1ZRVXlBUmRjNmRfT1E3S1dnbWxfb3FHSUFQVFktVEk?oc=5",
+      "date": "Thu, 17 Dec 2026 20:05:39 GMT"
+    },
+    {
       "title": "１２月１７日（木）【高知県 交通取締情報】午前・午後　各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YNFJvbHdxUjRpQUcwbjA4MS1JQXNZQ1lQc29MSmpiODA0eEJKVHRkWDhEWlQ2M3dFNU1yYmI0NV9zeFlVYkdCS1EtMWloV3l1VWNpSTBMbjBOZHJrTzJETUxmd19WWHVSQU1FMndiRDEtd9IBd0FVX3lxTE9jQ2NfMko3a1B5VjU3N01WVFpQeW5PczBub21zX0Zqd2d2REZtbFpoMFBIWXg1YmFZNm9lY00tT2ZJdDl4VDBXNmpVajEweEZaOW5XSW1Wa3pRQ1F0bEZuMmZ4dmo4eEdNcnd5YlZGbkpEalRUaDVB?oc=5",
       "date": "Wed, 16 Dec 2026 20:13:15 GMT"
+    },
+    {
+      "title": "12月18日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpVTU2MllESzBQU3lMSldYVnVmNnhyTGROSENyQ3dkbUlVbW9sMi10VkdYSUYxUVhxUy1UbGhxNnZjUl9maWgwMGhJbjJ6WGhXa3NiT0xiX0F0MnI5OVVqMDJWbXNINkRZeHdpNFJwMNIBdEFVX3lxTE9kSzFVQXozWmxQUnUwU0FvaEo1dlRzUm9mRzJFeVNKTUFOcW9NakJzeUd3eXdMUUk2QVJoXzBaZllPRl9VSkxlamxNUjYtYkRMaXBXenF2aEVEc0FCTTl4ZkVrMFl0TE94NDZQRDRhNk5CMnhT?oc=5",
+      "date": "Thu, 17 Dec 2026 20:02:00 GMT"
     },
     {
       "title": "正体判明！最新のレーザー式速度測定機LSM-200はオービスではなくネズミ捕り用だった!!",
@@ -102,14 +107,14 @@
       "date": "Wed, 16 Sep 2026 07:00:00 GMT"
     },
     {
-      "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Zk82czFOVHBjM21VbkZUZTVrY2tIMHdscnlmOUZaN2VXOEFVT0M3RFJtNjI4Ti1naG1qclVTR2NXNDV5VTFpNk9QdU1DSVhGT282Y3hqcDMzNDBMRE1QQTFjQTNJeldEWjB4c01MLWo5ZTFIMHNBZHpZVjFQWmM?oc=5",
-      "date": "Sat, 12 Dec 2026 14:26:48 GMT"
-    },
-    {
       "title": "【速報】京奈和道で大型貨物車が事故 紀の川東ＩＣ－かつらぎ西ＩＣ間で上下線通行止め",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JTzNzTUZMcmZYODQwakpIdTZJWXBGelU0aFhqeW5icF8tSlYzRUY2ZlA4cHd6MjAtTUtsUVBsa2NkRnNfcVpUUGw4dk9QSXlBamM1RFFHb28tU2JlVUtRTkVn?oc=5",
       "date": "Tue, 15 Dec 2026 06:23:21 GMT"
+    },
+    {
+      "title": "国道を横断中の８０代女性がはねられ死亡 現場は信号機のない横断歩道上 和歌山・かつらぎ町",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84Zk82czFOVHBjM21VbkZUZTVrY2tIMHdscnlmOUZaN2VXOEFVT0M3RFJtNjI4Ti1naG1qclVTR2NXNDV5VTFpNk9QdU1DSVhGT282Y3hqcDMzNDBMRE1QQTFjQTNJeldEWjB4c01MLWo5ZTFIMHNBZHpZVjFQWmM?oc=5",
+      "date": "Sat, 12 Dec 2026 14:26:48 GMT"
     }
   ],
   "official_links": [

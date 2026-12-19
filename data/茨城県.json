@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-19T21:02:21.562242",
+  "generated_at": "2026-12-20T00:02:05.871857",
   "pref": "茨城県",
   "region": "関東地方",
   "capital": "水戸",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 6.6,
-    "temp_max": 10.8,
-    "temp_min": 4.0,
-    "precip_prob_max": 7,
-    "precip_sum": 0,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 5.7,
+    "temp_max": 5.7,
+    "temp_min": 0.7,
+    "precip_prob_max": 100,
+    "precip_sum": 16.5,
     "wind_speed": 5.8,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.5,
+        "temp": 5.7,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 4.8,
+        "temp": 5.4,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 41
       },
       {
         "time": "06:00",
-        "temp": 4.6,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 5.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 71
       },
       {
         "time": "09:00",
-        "temp": 6.7,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 5.5,
+        "weather": "曇り",
+        "precip_prob": 92
       },
       {
         "time": "12:00",
-        "temp": 9.9,
-        "weather": "曇り",
-        "precip_prob": 4
+        "temp": 3.4,
+        "weather": "強い霧雨",
+        "precip_prob": 96
       },
       {
         "time": "15:00",
-        "temp": 10.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 4
+        "temp": 1.6,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 7.9,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 0.8,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": 6.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": 1.0,
+        "weather": "霧雨",
+        "precip_prob": 100
       }
     ]
   },
