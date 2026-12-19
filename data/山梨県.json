@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-19T15:04:55.421225",
+  "generated_at": "2026-12-19T18:02:51.102445",
   "pref": "山梨県",
   "region": "中部地方",
   "capital": "甲府",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 10.0,
+    "temp_max": 13.0,
+    "temp_min": 5.4,
+    "precip_prob_max": 10,
+    "precip_sum": 0,
+    "wind_speed": 4.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 7.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 6.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 5.9,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 7.5,
+        "weather": "晴れ",
+        "precip_prob": 10
+      },
+      {
+        "time": "12:00",
+        "temp": 11.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 13.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 4
+      },
+      {
+        "time": "18:00",
+        "temp": 10.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "21:00",
+        "temp": 8.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "１２月１７日（木）【高知県 交通取締情報】午前・午後 各警察署別一覧",
@@ -16,6 +75,11 @@
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "１２月１４日（月）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SQ0hURDNRWmp4ak5vUzI5bkhhdWRkTTR4S2JpZmozYWJDVWNoY2JlZko5M3BfVlBFeC11ckdFNk5jaUNWSkFzMDR5b0pmYXZUMkhmcFlPLXNQMXg4cXJ1N0xMTTBsY3lBM0VfSC0yV2cxZ9IBd0FVX3lxTFBXUTIzVnhxaUtHdFlwS0o0SUw2dmlXbmJKZlpjeFozaWJ3N0RkcHpVdjFNbnhpTUlieG4tWElHVkNmMWVpOHFIcmFIQVpHMXdXVmFmbnpBdFIzM2ZkMnBYUDdTNjJISVJsUERVaGdPRjFKWnVmSG5B?oc=5",
+      "date": "Sun, 13 Dec 2026 20:00:00 GMT"
+    },
+    {
       "title": "暴走族の取締強化へ 山梨県警が特別指定取締員「Gメン」の実践塾",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vT2x5alpTU3d3LUZfNDVhMGxDMC0yVHdXaUlWb2R0Z3RnME1FWGNpMmxfVERtekJPTllEcjlwOU1zYVRVZk95SGRnN0d1cVJQajBobUZ1YTRXSFE?oc=5",
       "date": "Tue, 26 May 2026 07:00:00 GMT"
@@ -24,14 +88,14 @@
       "title": "１２月１８日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNXd3U0JKNWpkZi1Oa3dOaU1oTy1ZNEpha2h6MjBBckdkRHFIbEZVTDl5V2ZmRkxiZjZBUTNaYXlpNkxNdmFlbGlPSFd1ZGkydVhnOGx4bzNOa2thZkFkRjZZTFZ3VFljSkRIM2V3?oc=5",
       "date": "Thu, 17 Dec 2026 20:11:19 GMT"
-    },
-    {
-      "title": "一斉取り締まり 酒気帯び運転で１人 高速道路では車両通行帯違反で３人摘発 山梨 | 山梨のニュース | ＵＴＹテレビ山梨",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9DeHdNSXd5QnF0OE9LSEp1SFdYZEY0Zy15bXZfdG0tRl9YRHkxY3BUVXZmYko4MEMtdEg5WkZzTTlrbzlfMjdqNkpUWmtiN1BJS1YtZlNmMFlJdw?oc=5",
-      "date": "Thu, 08 Oct 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
+    {
+      "title": "甲府の交通事故 重体の男性が死亡",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RbFlibVl5aUt1YUt3bVdSNlI2clZES3FZRkp4T3pEX1pscEtNdnM3MDRoeVcwOHBxMXl0VzVxY0xyRzF1RnVFQm0xX0NOSUpUMlc2MkVhUkNwRldNVUlvX0JRdzM?oc=5",
+      "date": "Sat, 19 Dec 2026 05:26:26 GMT"
+    },
     {
       "title": "【速報】緊急走行中の救急車がシカと衝突 山梨（UTYテレビ山梨）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9NS3RsX2pmcXFveWNJbDhQWGg1SkxHd1l3R25OUUJCZ0JNTWxNWDEtaWpJZFlxd3VTOU10WDQ1SHRCbmE5MEtSek83dmZtdFJLSFAyV09XU0cyVFI0VnphUTg2UmtEZERnWGVoYmY2SWgwVXU4REdiMEhuS0RNSVU?oc=5",
@@ -50,12 +114,7 @@
     {
       "title": "山梨・静岡高速隊が交通事故初動対応訓練 トンネルでの事故を想定",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtdEdCWFRYZnZ3UDl3YlBDTjhRMGhmVFFaQzkxTnFiaVhaaDNYOWJOdTUxZjRodWtmak5sZXBFdGxlRmxFWDNmRFpvTkV4b3lBb2ZRUy1FUUp3c0E?oc=5",
-      "date": "Fri, 27 Nov 2026 01:30:00 GMT"
-    },
-    {
-      "title": "交通死亡事故1,000日間連続ゼロ達成！",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5jWXc2ZXJWc19zZnNZaGhLYkpMNEt4OHI4RkUzSldKbzJLRkwzZGxTYnlRRU5oTGxwVGF4VUtlcWl4Z3JuODFMYm1OWkxLQTVwSlRwTWhQWVloT1NNY1FyazdyS3BCOXJDdDdXWVZ5dzNaX2I2dGhwWmNDTQ?oc=5",
-      "date": "Fri, 07 Aug 2026 19:35:14 GMT"
+      "date": "Thu, 26 Nov 2026 08:00:00 GMT"
     }
   ],
   "official_links": [
