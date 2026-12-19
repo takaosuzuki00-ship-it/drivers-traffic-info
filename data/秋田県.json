@@ -1,79 +1,95 @@
 {
-  "generated_at": "2026-12-19T06:01:35.106854",
+  "generated_at": "2026-12-19T09:01:50.838385",
   "pref": "秋田県",
   "region": "東北地方",
   "capital": "秋田",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 2.6,
+    "temp_now": 3.1,
     "temp_max": 3.8,
     "temp_min": 1.6,
-    "precip_prob_max": 53,
-    "precip_sum": 0.7,
-    "wind_speed": 16.4,
+    "precip_prob_max": 68,
+    "precip_sum": 0.9,
+    "wind_speed": 14.8,
     "hourly": [
       {
         "time": "00:00",
         "temp": 3.8,
         "weather": "曇り",
-        "precip_prob": 37
+        "precip_prob": 63
       },
       {
         "time": "03:00",
         "temp": 3.2,
         "weather": "曇り",
-        "precip_prob": 22
+        "precip_prob": 2
       },
       {
         "time": "06:00",
-        "temp": 2.6,
+        "temp": 2.5,
         "weather": "曇り",
-        "precip_prob": 12
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 3.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 14
+        "temp": 3.1,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 3.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 4
-      },
-      {
-        "time": "15:00",
-        "temp": 3.2,
+        "temp": 3.7,
         "weather": "晴れ時々曇",
         "precip_prob": 2
       },
       {
+        "time": "15:00",
+        "temp": 2.9,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
         "time": "18:00",
-        "temp": 2.1,
+        "temp": 1.7,
         "weather": "弱い霧雨",
-        "precip_prob": 39
+        "precip_prob": 63
       },
       {
         "time": "21:00",
         "temp": 1.6,
         "weather": "弱い霧雨",
-        "precip_prob": 53
+        "precip_prob": 65
       }
     ]
   },
-  "enforcement_news": [],
-  "accident_news": [
+  "enforcement_news": [
     {
-      "title": "飲酒運転で事故起こした交通担当の巡査部長 秋田県警が懲戒免職処分（朝日新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Sd1ZwZi16eThLZkh2NFRhUTZWRkM3c2RLLTBvTlpadWhTYy0xcUY0UmtMYzFrNC1FX2lWUzlYTzJBQmRLMVlJSVRGS24taTVTeDVDOTMxX3oxUDhuT1A5SGY2Q1dzT2JwTGFNUWN3SkJNQzdmLTZaNTRsT05aLUk?oc=5",
-      "date": "Fri, 18 Dec 2026 09:00:00 GMT"
+      "title": "12月15日（火）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9USDBDaXZDcDdIc0laMDVTU3hESE9uaC1DV1d2cTlOQTB6Q3djTnU4RTRRRXFaQ2VSSU1rSmF1Ymd6dFlnQWZpbHNuTWtRcW5IRVZqTHhYaGQ0MkxsWGpzN3BJRUtRcEFQYk1zSW1R?oc=5",
+      "date": "Mon, 14 Dec 2026 20:14:23 GMT"
     },
     {
-      "title": "保育園送迎バスに乗用車が追突 秋田市川尻総社町、けが人なし",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlTExZalFWenMwN0g2eHBiN1FqeVhtajhGQlI2QjdhZU5Ma0FqSk5uckszRjBSdUpNMmlaQzFvTUhWbi1SVDk1U0JTd1h6UHJ0X3VSa1JnZWdpOUl0cWppYm9R?oc=5",
-      "date": "Wed, 16 Dec 2026 08:21:00 GMT"
+      "title": "8月4日（火）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送 (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9zUWpiNUp0Vk9SWkV2aWZQSHJqWkx6TGZJQlNkaXU4a1Z6YWtKaU9ycUY3ODdKaTVDMkpwV0RCbm9qakY0S1pJQ1dnekIzdkF4UkZXOWhBOGMyQmRnZnBpenVtQXVRWXc?oc=5",
+      "date": "Tue, 04 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "都道府県警格付けバトル!! 香川県警の「移動オービスによる公開取り締まり情報」が、なぜか太っ腹な件！【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aN0l0Y3hyTnNnTFd0Q0dmM0VnbnVZQlA5LUFUSUtTajNzcHE2RG5yVnlQTk9QSkpuWk5KcGNPTGJPMFJKSjhUck5QOUtuUQ?oc=5",
+      "date": "Fri, 10 Jul 2026 07:37:30 GMT"
+    },
+    {
+      "title": "キプロス、検問所新設合意 国連総長と南北首脳会談",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE84QTc1cUFRNTFETlh6U0swVVlFT2FaRW92UUtYMzRIWGFuUS1ZelNXdEZ4cmZYZnpZem1iSThUUDJZVldxcS03QjBHVzB1bm1IV3ZlanZaYVM3R201Q1hJM3JB?oc=5",
+      "date": "Fri, 11 Dec 2026 05:38:51 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "飲酒運転で事故起こした交通担当の巡査部長 秋田県警が懲戒免職処分 [秋田県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBacWdwdC1ScEJ1MkU3VzRLSXZyY1RRSlZtaFZjekU5R0hMcE1GNkk4YUpONVFjTGpVM1NRN2YxYmh4X1pGREtxdEhWTmtjdktBYVFyX2NJS1hSUy1fYzhMeTZXb1Fid3c?oc=5",
+      "date": "Fri, 18 Dec 2026 09:00:00 GMT"
     },
     {
       "title": "サンタさんも交通事故に気をつけて！園児がクイズや反射材のオーナメント作り通して交通ルール学ぶ 秋田市",
@@ -89,6 +105,11 @@
       "title": "風車事故、立件見送りへ 秋田、羽根落下し男性死亡",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3bXRfZGpfR2VqT2U5LV9rbEZVY3lSaHdidUdmc1NDb2FCbXRpUFQyVWxnalhFY2s1XzR1ZExDLXV6NmxzUnBVVHRWeHE1alpWdFZ1Sjh4RDJ6UQ?oc=5",
       "date": "Thu, 17 Dec 2026 22:42:46 GMT"
+    },
+    {
+      "title": "横断中はねられ８４歳女性死亡 横手市の国道１３号",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ySHczMjRUeHhMd2hIa2JyZjRXMUZQODNFeUVybEh6MWhESGhEd2FlZjFGMmxLWmJfU3BnMXJTVndSTTgyMUdieHV0THpDdkNlSW9fMWVpcVhnMlBHZThYVGFR?oc=5",
+      "date": "Wed, 09 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [

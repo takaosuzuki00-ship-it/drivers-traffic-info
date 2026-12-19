@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-19T06:05:28.457033",
+  "generated_at": "2026-12-19T09:05:21.306463",
   "pref": "長崎県",
   "region": "九州・沖縄地方",
   "capital": "長崎",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 10.0,
+    "temp_now": 10.9,
     "temp_max": 13.0,
-    "temp_min": 10.0,
-    "precip_prob_max": 38,
+    "temp_min": 10.2,
+    "precip_prob_max": 72,
     "precip_sum": 0,
-    "wind_speed": 5.4,
+    "wind_speed": 4.2,
     "hourly": [
       {
         "time": "00:00",
@@ -21,25 +21,25 @@
       },
       {
         "time": "03:00",
-        "temp": 10.1,
-        "weather": "晴れ",
+        "temp": 10.6,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 10.0,
+        "temp": 10.4,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 10.8,
+        "temp": 10.9,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 12.8,
+        "temp": 12.6,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
@@ -53,13 +53,13 @@
         "time": "18:00",
         "temp": 11.4,
         "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "precip_prob": 2
       },
       {
         "time": "21:00",
-        "temp": 10.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 10
+        "temp": 11.0,
+        "weather": "晴れ",
+        "precip_prob": 45
       }
     ]
   },
