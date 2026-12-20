@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-20T06:04:12.128511",
+  "generated_at": "2026-12-20T09:05:05.701304",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 9.7,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 8.5,
     "temp_max": 10.8,
-    "temp_min": 7.6,
+    "temp_min": 7.1,
     "precip_prob_max": 100,
-    "precip_sum": 14.6,
-    "wind_speed": 22.1,
+    "precip_sum": 18.2,
+    "wind_speed": 19.0,
     "hourly": [
       {
         "time": "00:00",
         "temp": 10.8,
         "weather": "弱い霧雨",
-        "precip_prob": 63
+        "precip_prob": 78
       },
       {
         "time": "03:00",
-        "temp": 10.1,
-        "weather": "弱い雨",
-        "precip_prob": 100
-      },
-      {
-        "time": "06:00",
         "temp": 9.7,
         "weather": "弱い雨",
         "precip_prob": 100
       },
       {
+        "time": "06:00",
+        "temp": 9.1,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
         "time": "09:00",
-        "temp": 8.8,
+        "temp": 8.5,
         "weather": "霧雨",
         "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 8.9,
+        "temp": 8.8,
         "weather": "霧雨",
         "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 9.0,
-        "weather": "弱い霧雨",
-        "precip_prob": 98
+        "temp": 8.7,
+        "weather": "霧雨",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 8.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 39
+        "temp": 8.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 55
       },
       {
         "time": "21:00",
-        "temp": 8.4,
+        "temp": 8.0,
         "weather": "晴れ",
-        "precip_prob": 4
+        "precip_prob": 8
       }
     ]
   },

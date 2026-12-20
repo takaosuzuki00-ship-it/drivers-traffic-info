@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-20T06:03:25.781364",
+  "generated_at": "2026-12-20T09:04:09.972668",
   "pref": "岡山県",
   "region": "中国地方",
   "capital": "岡山",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 6.5,
-    "temp_max": 8.3,
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 6.8,
+    "temp_max": 8.2,
     "temp_min": 5.7,
     "precip_prob_max": 100,
-    "precip_sum": 6.8,
-    "wind_speed": 1.0,
+    "precip_sum": 11.8,
+    "wind_speed": 3.7,
     "hourly": [
       {
         "time": "00:00",
         "temp": 7.3,
         "weather": "晴れ",
-        "precip_prob": 8
+        "precip_prob": 25
       },
       {
         "time": "03:00",
-        "temp": 6.9,
+        "temp": 6.8,
         "weather": "霧雨",
-        "precip_prob": 71
+        "precip_prob": 80
       },
       {
         "time": "06:00",
         "temp": 6.5,
-        "weather": "霧雨",
+        "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 6.9,
+        "temp": 6.8,
         "weather": "弱い霧雨",
         "precip_prob": 100
       },
@@ -45,21 +45,21 @@
       },
       {
         "time": "15:00",
-        "temp": 8.1,
-        "weather": "弱い霧雨",
+        "temp": 8.0,
+        "weather": "霧雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 6.7,
+        "temp": 6.5,
         "weather": "弱い霧雨",
-        "precip_prob": 96
+        "precip_prob": 98
       },
       {
         "time": "21:00",
-        "temp": 5.9,
+        "temp": 5.8,
         "weather": "曇り",
-        "precip_prob": 35
+        "precip_prob": 39
       }
     ]
   },
