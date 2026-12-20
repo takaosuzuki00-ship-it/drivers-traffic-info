@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-20T09:03:05.451795",
+  "generated_at": "2026-12-20T12:04:13.236664",
   "pref": "福井県",
   "region": "中部地方",
   "capital": "福井",
   "weather": {
     "code": 53,
     "weather": "霧雨",
-    "temp_now": 5.4,
+    "temp_now": 6.1,
     "temp_max": 6.8,
-    "temp_min": 4.1,
-    "precip_prob_max": 86,
-    "precip_sum": 1.1,
-    "wind_speed": 15.7,
+    "temp_min": 3.9,
+    "precip_prob_max": 98,
+    "precip_sum": 1.5,
+    "wind_speed": 14.0,
     "hourly": [
       {
         "time": "00:00",
@@ -27,48 +27,43 @@
       },
       {
         "time": "06:00",
-        "temp": 5.6,
+        "temp": 6.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 71
+        "precip_prob": 90
       },
       {
         "time": "09:00",
-        "temp": 5.4,
+        "temp": 5.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 59
+        "precip_prob": 63
       },
       {
         "time": "12:00",
-        "temp": 6.2,
+        "temp": 6.1,
         "weather": "晴れ時々曇",
-        "precip_prob": 69
-      },
-      {
-        "time": "15:00",
-        "temp": 6.0,
-        "weather": "曇り",
         "precip_prob": 86
       },
       {
-        "time": "18:00",
-        "temp": 5.3,
+        "time": "15:00",
+        "temp": 6.1,
         "weather": "曇り",
-        "precip_prob": 73
+        "precip_prob": 98
+      },
+      {
+        "time": "18:00",
+        "temp": 4.9,
+        "weather": "曇り",
+        "precip_prob": 88
       },
       {
         "time": "21:00",
-        "temp": 4.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 47
+        "temp": 4.0,
+        "weather": "弱い霧雨",
+        "precip_prob": 59
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "１２月１７日（木）【高知県 交通取締情報】午前・午後 各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14NUJmaFU3QnNRYzgtTzI1QlE1ZlV3MmZSSGJfVE4wNmNNeVhFdGNxb3JLQXJJSXotMjRrcDlLZjFFVHJRTndSRXVFWExQZ01JazVoWlNtWTNIQzV6Sk9aZXdyVDJJazlkRl9EY2pn?oc=5",
-      "date": "Wed, 16 Dec 2026 20:11:19 GMT"
-    },
     {
       "title": "キプロス、検問所新設合意",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GS0xoTVEtR1hrNkR2UUhRSlloT2RGQXRxSGxZdFRQM3pBYk51Q3lqb0tkVjNGbmxaXzhTbDlmMmt3MEh0bVdaUkZBc1NGMWN5TVNPOGpmVUdGY1ZFSWc?oc=5",
@@ -88,6 +83,11 @@
       "title": "スピード違反の身代わりはできません - www.think",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52ZnVjdU96YWZGNlFKOUJZQzdXYzdZT2Y5RnpWWEV2eGR5WkMxY0sxeC1SRjNsMFFhVVFfYzFET3oxVE4xVzJ1d0lZNU81Z01GTlRGVDJPeENjcS00RGVXVGlYa3lFSHduNlNGQVJVWQ?oc=5",
       "date": "Wed, 26 Apr 2017 07:00:00 GMT"
+    },
+    {
+      "title": "平均車速減少の効果 速度超過は依然多く 可搬式オービス県警中間報告：日刊県民福井Web",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11ZTJoZld0Z2Y3RlBZbUEya2RiWEFKNng1S21LLXpDeHllbEFqNmR3NVlCaTRhWWhBbWtHLXRDVUZzelp0MWNJbGVxWmI5M0tlOURv?oc=5",
+      "date": "Mon, 28 Nov 2022 08:00:00 GMT"
     }
   ],
   "accident_news": [
