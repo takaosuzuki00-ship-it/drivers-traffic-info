@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-20T21:02:46.368096",
+  "generated_at": "2026-12-21T00:03:26.349099",
   "pref": "茨城県",
   "region": "関東地方",
   "capital": "水戸",
-  "weather": {},
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 0.7,
+    "temp_max": 5.8,
+    "temp_min": -0.0,
+    "precip_prob_max": 100,
+    "precip_sum": 0.9,
+    "wind_speed": 12.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 0.7,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 1.2,
+        "weather": "曇り",
+        "precip_prob": 94
+      },
+      {
+        "time": "06:00",
+        "temp": 1.8,
+        "weather": "曇り",
+        "precip_prob": 65
+      },
+      {
+        "time": "09:00",
+        "temp": 2.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 73
+      },
+      {
+        "time": "12:00",
+        "temp": 4.5,
+        "weather": "曇り",
+        "precip_prob": 86
+      },
+      {
+        "time": "15:00",
+        "temp": 5.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 86
+      },
+      {
+        "time": "18:00",
+        "temp": 3.4,
+        "weather": "快晴",
+        "precip_prob": 78
+      },
+      {
+        "time": "21:00",
+        "temp": 1.2,
+        "weather": "快晴",
+        "precip_prob": 57
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月18日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
@@ -43,14 +102,14 @@
       "date": "Wed, 11 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "「交通事故より死者少ない」 核ごみ調査めぐり茨城・常陸大宮市長",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CN0tmX1A3UjVoTnlwZzZSRGgxNUtfaHBsSXVETktTR1oyanBxM0JsTm1QU0VCRzFubERvcjJhd2k5Q0NVcGRHbHZlTmVhM1FhT3dublRDUnN2TmF4d1k3eVpGSU9ELTA?oc=5",
+      "date": "Mon, 31 Aug 2026 07:00:00 GMT"
+    },
+    {
       "title": "年末の事故防止県民運動にあわせ交通安全呼びかけ 茨城 筑西",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE85RXVZMTV3SU02Tmg1azZyWlFFcm9oYzlldmpSazNIVWplNHhuSVVYVUlOTTFBU2VTVTlYZVQ2blpfWWZFOGotLTdZTkxKRkozaGZsZDgyUS0wWnFyT0dn?oc=5",
       "date": "Thu, 10 Dec 2026 02:39:00 GMT"
-    },
-    {
-      "title": "【交通事故死者2026】茨城県で計100件100人に［12/13］7年ぶり年計3桁に",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xd21PazZxbVljTFJQcndBeWpZNWdkWHVvVzNBN0lYYUlrQWIzclJIaVpYaGY5Qkl1ZXlsc1FocWVfblhtYlpUMmNHRTBxc1FBVDVoR1UyeHltRFl3Nkpj?oc=5",
-      "date": "Mon, 14 Dec 2026 06:00:00 GMT"
     },
     {
       "title": "標識にバイク衝突 18歳男子高生死亡 常陸大宮（茨城新聞クロスアイ）",

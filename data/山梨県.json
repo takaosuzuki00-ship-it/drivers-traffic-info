@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-20T21:04:53.181812",
+  "generated_at": "2026-12-21T00:05:07.541672",
   "pref": "山梨県",
   "region": "中部地方",
   "capital": "甲府",
-  "weather": {},
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 1.4,
+    "temp_max": 8.5,
+    "temp_min": 1.0,
+    "precip_prob_max": 100,
+    "precip_sum": 3.0,
+    "wind_speed": 2.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 1.4,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 1.0,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 1.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 2.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 94
+      },
+      {
+        "time": "12:00",
+        "temp": 5.3,
+        "weather": "快晴",
+        "precip_prob": 84
+      },
+      {
+        "time": "15:00",
+        "temp": 8.5,
+        "weather": "快晴",
+        "precip_prob": 80
+      },
+      {
+        "time": "18:00",
+        "temp": 6.1,
+        "weather": "快晴",
+        "precip_prob": 98
+      },
+      {
+        "time": "21:00",
+        "temp": 3.3,
+        "weather": "快晴",
+        "precip_prob": 84
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "１２月１７日（木）【高知県 交通取締情報】午前・午後 各警察署別一覧",
@@ -16,19 +75,19 @@
       "date": "Wed, 02 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "12月18日（金）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lQ2xGd1FhaXRiMVhiR3F3M3VudW4wbmpoaXdtZlZ2UVdlQUFFLWxDNm1wMUw5YkRTREtjWHR2X1k3eXExU21KTUhnbGxOZlFQUXdOLU9wTkpSTkI2dHZ2NFg5QnUzOFluMmd3RjN0NNIBdEFVX3lxTE5aVTItSkRzdDEzT05iMWp1dzlUakFFbDRveFlsRXFxdndJNENuaC1BQmgyWC14bEJWOU5LOS1KQUNqV083V1YyUmRYU3VDS2Z5eTdSaGtoY3h3NV9Ud19WcjU4ZlVFNTFJWGc0cUQtWEhUcXhk?oc=5",
+      "date": "Thu, 17 Dec 2026 20:08:57 GMT"
+    },
+    {
       "title": "暴走族の取締強化へ 山梨県警が特別指定取締員「Gメン」の実践塾",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vT2x5alpTU3d3LUZfNDVhMGxDMC0yVHdXaUlWb2R0Z3RnME1FWGNpMmxfVERtekJPTllEcjlwOU1zYVRVZk95SGRnN0d1cVJQajBobUZ1YTRXSFE?oc=5",
       "date": "Tue, 26 May 2026 07:00:00 GMT"
     },
     {
-      "title": "１２月１９日（土）【高知県 交通取締情報】午前・午後 各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNW5WX0tzTC1ZNWZXS2g3aG9OYWxkeUZEbS1FOGl6Mjg5eUU1d3ZSZWVOSHlzN3ExTElCSjNQaGRZajhxSHNIVFhPN3g2Y2ptYkhPN3pXbGpuRHlHWU1WdmpPM2pWeFhxZ2RLZV9B?oc=5",
-      "date": "Fri, 18 Dec 2026 20:16:57 GMT"
-    },
-    {
-      "title": "一斉取り締まり 飲酒運転で4人 その他の違反でも1人摘発 山梨",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2ektEZjZMX19CamJfODNtUGxGYVVwVWFlNlRMNUJzRFRObHJmWkhHOG16dXdiOTF1d0dzYjhrR0J2OUlxUEE3Rk9pYURYQy1hQ2E5bzNINA?oc=5",
-      "date": "Mon, 28 Sep 2026 07:00:00 GMT"
+      "title": "１２月１８日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNXd3U0JKNWpkZi1Oa3dOaU1oTy1ZNEpha2h6MjBBckdkRHFIbEZVTDl5V2ZmRkxiZjZBUTNaYXlpNkxNdmFlbGlPSFd1ZGkydVhnOGx4bzNOa2thZkFkRjZZTFZ3VFljSkRIM2V3?oc=5",
+      "date": "Thu, 17 Dec 2026 20:11:19 GMT"
     }
   ],
   "accident_news": [

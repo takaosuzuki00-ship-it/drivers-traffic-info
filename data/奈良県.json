@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-20T21:06:38.144230",
+  "generated_at": "2026-12-21T00:06:35.404999",
   "pref": "奈良県",
   "region": "近畿地方",
   "capital": "奈良",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 5.3,
-    "temp_max": 7.5,
-    "temp_min": 5.2,
-    "precip_prob_max": 100,
-    "precip_sum": 15.1,
-    "wind_speed": 2.3,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 5.2,
+    "temp_max": 10.2,
+    "temp_min": 3.3,
+    "precip_prob_max": 20,
+    "precip_sum": 0.1,
+    "wind_speed": 1.5,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 7.2,
-        "weather": "曇り",
-        "precip_prob": 8
+        "temp": 5.2,
+        "weather": "弱い霧雨",
+        "precip_prob": 20
       },
       {
         "time": "03:00",
-        "temp": 6.2,
-        "weather": "弱い霧雨",
-        "precip_prob": 16
+        "temp": 4.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 14
       },
       {
         "time": "06:00",
-        "temp": 5.9,
-        "weather": "強い霧雨",
-        "precip_prob": 82
+        "temp": 4.0,
+        "weather": "快晴",
+        "precip_prob": 6
       },
       {
         "time": "09:00",
-        "temp": 6.3,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 5.7,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 7.0,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 9.3,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 6.6,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 10.1,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 5.5,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": 7.1,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 5.3,
-        "weather": "曇り",
-        "precip_prob": 67
+        "temp": 5.2,
+        "weather": "快晴",
+        "precip_prob": 0
       }
     ]
   },

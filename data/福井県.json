@@ -1,14 +1,73 @@
 {
-  "generated_at": "2026-12-20T21:04:34.178670",
+  "generated_at": "2026-12-21T00:04:59.595877",
   "pref": "福井県",
   "region": "中部地方",
   "capital": "福井",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 4.7,
+    "temp_max": 9.1,
+    "temp_min": 1.4,
+    "precip_prob_max": 8,
+    "precip_sum": 0,
+    "wind_speed": 11.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 4.7,
+        "weather": "曇り",
+        "precip_prob": 8
+      },
+      {
+        "time": "03:00",
+        "temp": 4.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "06:00",
+        "temp": 4.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 6.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 8.8,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 8.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 5.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 3.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "キプロス、検問所新設合意",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GS0xoTVEtR1hrNkR2UUhRSlloT2RGQXRxSGxZdFRQM3pBYk51Q3lqb0tkVjNGbmxaXzhTbDlmMmt3MEh0bVdaUkZBc1NGMWN5TVNPOGpmVUdGY1ZFSWc?oc=5",
-      "date": "Fri, 11 Dec 2026 05:38:51 GMT"
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "消防署長が５０キロ超スピード違反「葬儀に向かっていて」…減給１０分の１懲戒処分、自ら申告",
@@ -33,9 +92,9 @@
   ],
   "accident_news": [
     {
-      "title": "「自転車がいるとは思わなかった」 福井市の国道8号で事故 自転車で横断歩道を横断中にはねられ…76歳女性が重体 軽自動車運転の女を逮捕（FBC 福井放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tR1RKQ0xSeFNSSkQ1a2JKdWtqR2FSamJqOVpVYkNBak44Smhoc0V0cmxhb1UzU0xuRmx1T29VQ1RCOXFJRG5FSl95am5INDZfM0ttZDlFMUY3b2p0TFhOLVczS0cwZjVzQm9ybEhvU1Jna2Z3NHJDZGozNG1QMlU?oc=5",
-      "date": "Sat, 19 Dec 2026 03:19:00 GMT"
+      "title": "タクシーが横断歩道で自転車の男性をはねる 70歳男性が意識不明の重体 71歳の運転手を現行犯逮捕 19日夕方あわら市の温泉街（FBC 福井放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3bFJOdUVta1dENTlRdUNjckE0OGE0cXU2enVxUU5hblY0ay1wZkxveTV4QmtfM3Rscno1aTU3Y3dDV3pjVU5SRWQ5dFRBeDcyUkNjN2QtdzZUcURHOVhaampIc0Q3MVVHQWx2MW1YV2hKcktQVVhUdjc0TjJCWWc?oc=5",
+      "date": "Sun, 20 Dec 2026 02:55:01 GMT"
     },
     {
       "title": "交通事故が増える年末 雪道は速度を落とし早めのブレーキを 福井県内では11月末までに23人が死亡、去年1年間を上回る",
@@ -43,19 +102,19 @@
       "date": "Tue, 01 Dec 2026 03:49:13 GMT"
     },
     {
+      "title": "「自転車がいるとは思わなかった」 福井市の国道8号で事故 自転車で横断歩道を横断中にはねられ…76歳女性が重体 軽自動車運転の女を逮捕（FBC 福井放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tR1RKQ0xSeFNSSkQ1a2JKdWtqR2FSamJqOVpVYkNBak44Smhoc0V0cmxhb1UzU0xuRmx1T29VQ1RCOXFJRG5FSl95am5INDZfM0ttZDlFMUY3b2p0TFhOLVczS0cwZjVzQm9ybEhvU1Jna2Z3NHJDZGozNG1QMlU?oc=5",
+      "date": "Sat, 19 Dec 2026 03:19:00 GMT"
+    },
+    {
       "title": "横断歩道を渡っていた76歳女性がはねられ意識不明の重体 軽乗用車を運転の47歳女を逮捕 福井市の国道8号交差点",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVeHpMZlJ5bmZma2JfV3kxeHdKd1VTbnJqdHg3OUs4VGFieEtBRFB0RVZDdTJsTE15eGRlMFp1Y0gzRkxsV0czSkF5alByN3Q4d0FuaUNmRWdoUDQ4VWtNOGtfTXJzOFpwVEpqRUhUazMwT1A4UVVtbjV1RGJibmM?oc=5",
       "date": "Sat, 19 Dec 2026 02:27:01 GMT"
     },
     {
-      "title": "3日で死亡事故が3件 福井県内で11月に交通死亡事故が相次ぐ 犠牲者はすでに去年上回る23人 冬の注意点を県警に聞く",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOMzRDRlE3amh1ZUtBUjNqVXlfMzg5UUJzNUt3YkVBWWQteDlwcnU2YzNPbzc2V0tqWWxnUDV0U2dIcGJYSXotYnFKNTdFelU1RzV2RThuTmV4aThrZG43NllDN01oSFIzMFRCdWZTOC1sdmJRanVWOWhia3R5a2VnZGxLSnh0Qm1tNmdtazN4VHVKRkRyMXdkbE8zSXJoX0R1ajJTeVJlQXNCTnRHTWtkOTdyTHZqNlBJYkVlU0paNHgtQ0RFMUQzNlZ0ZWEydzctOXRfUlltWmRTM2pmRkFoZV8xVmZxRzlYQVNjTXlWTkNsTGxiUGdXZWlYMEJnc3VrT1NrNk1idDBDWkRpQmo0TlpEbUZJbzVZT0p0dGFra285aXNWN3VKUnV5cjlWUzAwNDc2MnpNYzBMaTAxM3VYdVdIbl9mNEZXWkJzaG1vYUtjdw?oc=5",
-      "date": "Tue, 01 Dec 2026 11:34:47 GMT"
-    },
-    {
-      "title": "深夜の温泉街を歩いていた女性、後ろから車にはねられ死亡 福井県あわら市",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hdjRuLWlPZ29aWGV4UUQwTzlHa1NwT3RrdlhfZ3pWdS1TS2x0STJLVUt4Q0pwMHRTQXpBZ2REdjI5OU8wX1ZNMTZ4LXJMdHVXVi1ielBPMkJWR2hibHc?oc=5",
-      "date": "Mon, 07 Dec 2026 08:00:00 GMT"
+      "title": "土砂運搬ダンプカーによる死亡事故から2週間 福井アリーナ建設予定地での作業再開は見通し立たず 28年秋開業には「影響なし」と福井市",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQNEh0QWhET3BMX3NCSjU5ODh6dHhMQW1JWnpKMHYyU08tWThUNUp4QmNDbVpHTDRramtwTDJvRGh3d1JHQVI0NXhfVDlocDludUVxY2tHbmxzMjlFQVI4dENib0lrSW9TdjFhWVNaYVFWNGhzLUF3MHFKMDQxejgyelZHXzhJS1hZQU0xVldNN1pIVnlGMXR4S2RFcy1uLVpiTWQzZnBzVHUtMW5tbUFISmlQbEtBalBtbjREYUFLYkpIWkFJMXl1MWVhVmk4c29jaUxsQmF6OW01UlJ0WGhUMFdDY0ptb0YzTk5fV1NrZkthMm1fdUtaQ1hHNUVuSlMzVFBqZkRsM3BQVUtHaFpBZlo0Z1FQcDZyU0U5Z3AzMWRiWlVFZm9OUk9TaXh5dXkxMmpXQ2dZTXdOZUE2N2gzZFJ2T2NJWlE3Z2E0X015dW8wVlBzM3l0dXNB?oc=5",
+      "date": "Wed, 14 Oct 2026 07:00:00 GMT"
     }
   ],
   "official_links": [

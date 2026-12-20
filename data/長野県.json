@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-20T21:05:05.557502",
+  "generated_at": "2026-12-21T00:05:15.890303",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
-  "weather": {},
+  "weather": {
+    "code": 71,
+    "weather": "弱い雪",
+    "temp_now": -0.1,
+    "temp_max": 5.7,
+    "temp_min": -1.3,
+    "precip_prob_max": 100,
+    "precip_sum": 0.3,
+    "wind_speed": 2.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -0.1,
+        "weather": "弱い雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": -0.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 69
+      },
+      {
+        "time": "06:00",
+        "temp": -0.5,
+        "weather": "晴れ",
+        "precip_prob": 8
+      },
+      {
+        "time": "09:00",
+        "temp": 1.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 5.1,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 5.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 1.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 0.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "【生活道路の法定速度・30キロに引き下げ】「オービス・速度違反自動取締装置」設置して長野県警が違反の取り締まり「速度抑止によって交通事故をなくす、これが一番のねらい」 | SBC NEWS | 長野のニュース | SBC信越放送",
@@ -33,6 +92,11 @@
   ],
   "accident_news": [
     {
+      "title": "スキー場に通じる道で10件以上の交通事故 主要地方道・東御嬬恋線の通行止め解除",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNOGd0bXFVaHdyUTZfQmRGOHd3NGdVLUpwUmpuYmpPWmQ1UzFxQ1otSmhVaTd0VWNjWXNMeUQyWlNaS05RckpWZ1J5NW0wRkRTaEJLZzFtTGN2dw?oc=5",
+      "date": "Sun, 20 Dec 2026 09:39:00 GMT"
+    },
+    {
       "title": "通行止め続く「七曲り」 18日から一時解除 交通事故で壊れたスノーシェッドを撤去「雪がある時の通行は注意を」 本格的な復旧工事のため、2027年9月から再び通行止めに（NBS長野放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52UTJUN2otYVV0NEpsdUU5ZF9DbEY0eXNVcnlWOVFTWWJhMVVvRjNpc0N1Sm55NWJhYl9nOElUSnhBSEQwTG9ZVEVQWlZQSHA4YnNIbUY3bnN3Rkx4enNrUHZhdzJOOHpyNi1kYmpESjd5aHI5NW9FOHo3UTQwcDQ?oc=5",
       "date": "Fri, 18 Dec 2026 07:50:00 GMT"
@@ -46,11 +110,6 @@
       "title": "年末の交通事故防止運動(12月1日～31日)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10d2RpYW1ZVjFRQTBNNE8talJmRUlTVUdVV2JCalVhV3AtQi1wT2hST0NuX09Yal9GRmJYZVJ4OThqRW1lc1BNdGtjVEtydUlaaDRWLVJleDNMLUJfWTFFT2tfUEl0amRkM29B?oc=5",
       "date": "Wed, 25 Nov 2026 01:59:13 GMT"
-    },
-    {
-      "title": "長野県内で死亡事故相次ぐ…2年ぶりに「交通死亡事故多発警報」 死者は今年に入り42人で前の年に比べ6人増加 10月と11月だけで9件と多発 長野 | SBC NEWS | 長野のニュース | SBC信越放送",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0N2s4WXN2R2dwSG9oN243MXFHMG9TdTJ2cXBWeWltTTVlNF9EODFaZkFUYXlFc2FmRHZ0cC1YaDVNaVJwVlBSNFRlS3pKdUdxMEd3cUNfZy12dw?oc=5",
-      "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "長野県内で2026年の交通事故による死者は45人 前年の同時期より5人多く 「慌てないで運転を」 年末の交通安全運動スタート",
