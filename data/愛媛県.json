@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-22T00:06:47.369132",
+  "generated_at": "2026-12-22T03:03:47.433238",
   "pref": "愛媛県",
   "region": "四国地方",
   "capital": "松山",
-  "weather": {},
+  "weather": {
+    "code": 1,
+    "weather": "晴れ",
+    "temp_now": 6.7,
+    "temp_max": 11.7,
+    "temp_min": 5.7,
+    "precip_prob_max": 0,
+    "precip_sum": 0,
+    "wind_speed": 6.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 6.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 6.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 6.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 7.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 11.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 11.7,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 9.9,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 7.8,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "飲酒運転が5年前の“2倍以上\"に急増…摘発の4割は「自転車」 愛媛県警が年末の取り締まり強化",
@@ -11,14 +70,14 @@
       "date": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "相次ぐ交通死亡事故 愛媛県警、可搬式オービスで取り締まり強化",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MWmZJVWRmamlYMWIzU3FUOWdvd1RsVGpXLW1aRk54UThJUkJoXzFiLXBHQkV1YU1aVmJoa0gwMC1ETmV5elMwU05GYUkxUER1WUdNSWZ2X2tnclRhUkh3UA?oc=5",
+      "date": "Tue, 28 Apr 2026 07:00:00 GMT"
+    },
+    {
       "title": "飲酒運転根絶を前面に 年末の交通安全県民運動スタート、31日まで検問強化",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UWmt0RVZ6MDdaZFY4ZE9oYi0yN1lHU01mQ3ZUb29VN2NERGNHUjU4VEtfUDRhbDdpWGxLeHVva3JSRXhTSy1XYkZZX3ZpamlGZGE4XzhrMGc1UVotTVhqeg?oc=5",
       "date": "Mon, 21 Dec 2026 11:10:36 GMT"
-    },
-    {
-      "title": "「酒酔い運転」アルコール濃度・呼気1リットル当たり0.5ミリグラム以上に明確化 改正道交法施行にあわせ大規模飲酒検問【愛媛】",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fX2E3QWs3VWZ1MTNqMjdrZ2pIUS00UzluTURJSTM1N1ZBZE80TVZkREVlcFdjNGYyb2FqZUJVc0dhZ1FBSmxRMFNVbTAtUTBTMVlTWDNtekFiTEtWMU5oZjZuYU5Lb1BxRHBmSHdMUEVJMzdjZ01zSGY0emtiRkU?oc=5",
-      "date": "Mon, 03 Aug 2026 07:00:00 GMT"
     },
     {
       "title": "一般道を時速160キロ走行の巡査 「摘発難しい」と判断した幹部ら6人処分 愛媛県警",
