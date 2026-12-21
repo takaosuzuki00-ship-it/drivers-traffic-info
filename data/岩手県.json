@@ -1,73 +1,78 @@
 {
-  "generated_at": "2026-12-22T03:01:17.672603",
+  "generated_at": "2026-12-22T06:01:36.850993",
   "pref": "岩手県",
   "region": "東北地方",
   "capital": "盛岡",
   "weather": {
-    "code": 2,
-    "weather": "晴れ時々曇",
-    "temp_now": -4.1,
-    "temp_max": 4.9,
-    "temp_min": -4.4,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": -3.7,
+    "temp_max": 4.7,
+    "temp_min": -4.6,
     "precip_prob_max": 18,
     "precip_sum": 0,
-    "wind_speed": 3.4,
+    "wind_speed": 1.5,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -4.1,
+        "temp": -3.8,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": -4.1,
+        "temp": -4.5,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "06:00",
         "temp": -3.7,
-        "weather": "晴れ",
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": -2.6,
+        "temp": -2.3,
         "weather": "晴れ",
         "precip_prob": 18
       },
       {
         "time": "12:00",
-        "temp": 3.1,
-        "weather": "快晴",
+        "temp": 3.0,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 4.7,
+        "temp": 4.5,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 2.6,
-        "weather": "晴れ時々曇",
+        "temp": 2.3,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 1.9,
-        "weather": "晴れ時々曇",
+        "temp": 1.5,
+        "weather": "晴れ",
         "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "12月21日（月）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FV0dfYmx6SWtUUFlXVnN4SkRiR2MydUpSWHpPVlZlUVJTM2FNQ29CQlJHbGVMWXVQaklXRW1qdTk3OVgxNG1vS0pBUVdKV0llNkE4Zk9mMTdVVm5mWTZscXZqblJNamlBTng5Z0JaWklUZ2FFUGNGWUQwbjdmaGc?oc=5",
-      "date": "Sun, 20 Dec 2026 20:00:33 GMT"
+      "title": "12月19日（土）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fMEREVWUzVEhHZko2YUtaMTlzWFkxdk81MEdNdHFiZnVPNkNEZllKVnJ2MDhjTWl6bFEtUkhWSzl1ZFlIV2JtUDRzbzFPX1JMLWliNUlNZlo1NU1rM2ZZOG9MMWV4MzZqeEYxWmtmM3FSa3ZubkpGZXNsYzZYLU0?oc=5",
+      "date": "Fri, 18 Dec 2026 20:00:32 GMT"
+    },
+    {
+      "title": "12月22日（火）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91ekVrS2VWV0xnT0UxbGhjYnRwWWxSM1pNSmdsTjlnU1Nmc0JWUFJ4RmRLNVZlTml5S3JsZnNzLUVMSk9URGxJWVdLOE5PVE9BRUlvSERQSXk3LXRESlMtaUhsYXlpdkxLYm5zOUVn?oc=5",
+      "date": "Mon, 21 Dec 2026 20:14:18 GMT"
     },
     {
       "title": "12月17日（木）【岩手県】 日中・夜間の交通取締情報",
@@ -76,13 +81,8 @@
     },
     {
       "title": "12月21日（月）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tOWFkOXpfMmFTOG1aVFpDQXdsVENZeTEySk5fZ2h2Wm5yZDExS05waE1ZZzBDanlfeFFaUVZ5TjgyV0lfNVpQTjJxNXFORldqa3ZqRXJmZmdqZnZzNVNHakNyeG5nVnlkUkQyU2t3?oc=5",
-      "date": "Sun, 20 Dec 2026 20:14:28 GMT"
-    },
-    {
-      "title": "12月19日（土）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fMEREVWUzVEhHZko2YUtaMTlzWFkxdk81MEdNdHFiZnVPNkNEZllKVnJ2MDhjTWl6bFEtUkhWSzl1ZFlIV2JtUDRzbzFPX1JMLWliNUlNZlo1NU1rM2ZZOG9MMWV4MzZqeEYxWmtmM3FSa3ZubkpGZXNsYzZYLU0?oc=5",
-      "date": "Fri, 18 Dec 2026 20:00:32 GMT"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EbzdnUldYcVhtNTR4UmNvdHF0UnllcjNQQ21uYXpwWWRzcEZzX3V1eVJLWVlFbm5rd2ZvaHNDSm5Ua3Riek9yZnhtN1FuRFRQcS1Ja2JDM0x6VWxoMG9pT1R1THlEQlhIS1BuaEo0Z9IBdEFVX3lxTE1hY0ozVk9mZFVGc2RZRmRGcE9NdVpiS2l3UzBxWWotckJQZUNVVm9selpzVnNRWDR1cE9IYWZKdmZoTGFhQ0xyTUN2cnltZjBrQnBKWHBvSFJCQ0F0bGxXdFB2RkQxd0FtT0JFVTZjZzVGT0oy?oc=5",
+      "date": "Sun, 20 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "12月19日（土）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送",
@@ -92,29 +92,29 @@
   ],
   "accident_news": [
     {
+      "title": "路面凍結 東北道でスリップ事故相次ぐ ３０分間に５件発生【岩手・北上市】（IAT岩手朝日テレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ubGFqRnN0aF9jVnpTY1FhaTI4YW5qNUQyUlFyZlY1aFl0M1FZNmowN0NZTjVkZE1FTHo1NUFjbGg0YUZyZ0c4ZnFtUEFYYmFQN3dwUV9sNlBTWXBTZ0JBNnJUUnVENFc5Q3JOS1lTdUxhd3MyYUxsb3Bpdjk0Mm8?oc=5",
+      "date": "Thu, 17 Dec 2026 09:23:51 GMT"
+    },
+    {
+      "title": "盛岡市の国道4号で交通事故、付近が渋滞",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XU2otWVBUV1djSmVha1ZhdllEc2FJb2VRbUZnclZDVVMxS0hQSVI0TkQxNXRYcmlwRmtZalBaWW1yVGNiLVhzNDdSQXA3Z1c2RG1mSl9JU0x2YjMtTUVpdA?oc=5",
+      "date": "Tue, 01 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "2026年、岩手で起きたニュースや話題を振り返る「いわてこの一年2026①事件・事故」 | IBC NEWS | IBC岩手放送 (6ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB0QWRSdGpqelAtVC1yRzFWSnA3VEdBM0lSTlRzUzg5NWVodHJCcXRjOGRhRHY5N3NkaE96OVVRLTZ6cTNVSFpzWElxeEdEX2lzZmpHVVVLQllXVWVtMjhnTk93RQ?oc=5",
+      "date": "Fri, 18 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": "【事故の瞬間の映像】国道でスクールバスとダンプカー衝突3人けが 岩手・盛岡市 （2026年12月11日掲載）｜TVI NEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSEZpbTFrX0hJZ0RWak1sYVc0dG8xOWVhdkJIU2stck9IYWF4bkN1YndSSEktUWN1LVExNlhSQXNfWVRYN1J4Q2xtbkNoSGpWZHB0Mmx2OUFKWUhhaC1aWFJNYWlQZE1iQVRITXNzV0RmN25sYWMtMHpGOWk3b21XdHFQNnJVU00?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "奥州市前沢の市道 高齢夫婦はねられ84歳妻死亡 88歳の夫けが 岩手県",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rX0tBNU90RDJIVXEyelJ5T2ZRY2tUYUllcmQ1cTZzNHhWREJpWjltU2ZJd0RTOXdDRkMzZmVHdHZJTHJkSXEtSmR1YnluLW9Bck1QRTVoNVZMMlZiQ2JDdE5ydmpJcWk1a0c2VHEwdFFLbDNpczlGbXNJUUdRRDA?oc=5",
       "date": "Wed, 16 Dec 2026 15:03:00 GMT"
-    },
-    {
-      "title": "岩手県内で死亡事故増加、県警が花巻市と金ケ崎町で啓発活動 薄暮時の道路横断に注意を",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vUE9xdG1DVHpzTUJINDhyQWFLT1FCRVRKT3R0NjlOY1JzTS1uc3lGWmNTNHJYUHYxUnVtSGxFWUltbTEtenJ2Y0ZROHU2WnZ5ZVItUmxia3B1eWlaWUFwdg?oc=5",
-      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "盛岡市 軽乗用車にはねられ６３歳男性死亡 岩手県",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZdVhCZ3lsd2U0V05LSldJUnpteGx2djRUQ2JTWDg0WlVfSC1fdW1FX1lXZTBndkpKRmk4REZMZUZGSU9oZ3NhcFdCa1hfdw?oc=5",
-      "date": "Sun, 06 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "【交通死亡事故1週間で3件発生】県警が「交通死亡事故多発注意報」発令 ライト早め点灯など指導取り締まり強化",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeEZHdWlITW5ZamVBUmRaM3FOYmZuc0QwQmY3NkRWXzR2dEpCSXFyWXM3VVd2YzVaRGMwQ2JHem5VOU1xajRWVWloaVBoeTIzLU1FTVNoTVZEZWczbFNuOVdxbVVDRFd0TDMtOW9VRGthdmFOTVhzd0JxMnV4M0VtRG5FR2s4X1E?oc=5",
-      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "岩手 宮城で事故 2人死亡 盛岡ではトラックなど6台絡み…",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OZHBCV3ZaYlBiQUQwd0xncDZ3SlZQVFJKMDNZSnBFVURmOTdZcUx3ZmpyWER1MG9uME0wcGg1YVFHY1RDa0FsOUN2b3hpRWFZZTZWMUF3Y2ZScE50cXBkQUUxRFlHQ2VDT1l2NjRlRHdZZw?oc=5",
-      "date": "Tue, 20 Oct 2026 07:00:00 GMT"
     }
   ],
   "official_links": [
