@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-21T06:03:23.086522",
+  "generated_at": "2026-12-21T09:03:50.351529",
   "pref": "富山県",
   "region": "中部地方",
   "capital": "富山",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 2.7,
+    "temp_now": 4.0,
     "temp_max": 7.6,
     "temp_min": 1.1,
-    "precip_prob_max": 24,
+    "precip_prob_max": 67,
     "precip_sum": 0,
-    "wind_speed": 4.4,
+    "wind_speed": 4.7,
     "hourly": [
       {
         "time": "00:00",
         "temp": 3.9,
         "weather": "曇り",
-        "precip_prob": 24
+        "precip_prob": 67
       },
       {
         "time": "03:00",
         "temp": 3.2,
         "weather": "曇り",
-        "precip_prob": 6
+        "precip_prob": 4
       },
       {
         "time": "06:00",
@@ -53,13 +53,13 @@
         "time": "18:00",
         "temp": 5.2,
         "weather": "快晴",
-        "precip_prob": 6
+        "precip_prob": 0
       },
       {
         "time": "21:00",
         "temp": 2.7,
         "weather": "快晴",
-        "precip_prob": 4
+        "precip_prob": 0
       }
     ]
   },
