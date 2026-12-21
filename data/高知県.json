@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-21T18:05:53.385954",
+  "generated_at": "2026-12-21T21:07:14.607476",
   "pref": "高知県",
   "region": "四国地方",
   "capital": "高知",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 10.0,
+    "temp_now": 8.7,
     "temp_max": 13.8,
-    "temp_min": 6.2,
-    "precip_prob_max": 2,
+    "temp_min": 6.7,
+    "precip_prob_max": 10,
     "precip_sum": 0,
-    "wind_speed": 7.9,
+    "wind_speed": 2.8,
     "hourly": [
       {
         "time": "00:00",
@@ -45,19 +45,19 @@
       },
       {
         "time": "15:00",
-        "temp": 12.5,
-        "weather": "晴れ",
-        "precip_prob": 0
-      },
-      {
-        "time": "18:00",
-        "temp": 10.0,
+        "temp": 13.3,
         "weather": "快晴",
         "precip_prob": 2
       },
       {
+        "time": "18:00",
+        "temp": 10.2,
+        "weather": "晴れ",
+        "precip_prob": 10
+      },
+      {
         "time": "21:00",
-        "temp": 8.0,
+        "temp": 8.7,
         "weather": "快晴",
         "precip_prob": 0
       }
