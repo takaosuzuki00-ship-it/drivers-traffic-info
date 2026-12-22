@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-22T06:01:41.103774",
+  "generated_at": "2026-12-22T09:03:23.310975",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
   "weather": {
     "code": 1,
     "weather": "晴れ",
-    "temp_now": -2.9,
-    "temp_max": 6.7,
-    "temp_min": -2.9,
+    "temp_now": -0.6,
+    "temp_max": 6.2,
+    "temp_min": -2.8,
     "precip_prob_max": 0,
     "precip_sum": 0,
-    "wind_speed": 3.1,
+    "wind_speed": 2.2,
     "hourly": [
       {
         "time": "00:00",
@@ -21,14 +21,14 @@
       },
       {
         "time": "03:00",
-        "temp": -2.2,
+        "temp": -1.9,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": -2.9,
-        "weather": "晴れ",
+        "temp": -2.8,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
@@ -39,25 +39,25 @@
       },
       {
         "time": "12:00",
-        "temp": 5.3,
-        "weather": "快晴",
+        "temp": 4.6,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 6.6,
+        "temp": 6.2,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 4.8,
-        "weather": "晴れ",
+        "temp": 4.3,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 3.3,
+        "temp": 2.6,
         "weather": "晴れ",
         "precip_prob": 0
       }
@@ -85,12 +85,38 @@
       "date": "Thu, 11 Jun 2026 09:31:18 GMT"
     },
     {
-      "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCYWJhREFyczJCWk1OUGNtbEZPOWg3WGRZRS1TdGJXRlZmWGhYZEdqemVIVE85c0hoZXgyT0lyaHRPeEJyQUJ4ZFlrT1c5LVBQLWthaGtZUTBOQQ?oc=5",
-      "date": "Sat, 05 Dec 2026 08:00:00 GMT"
+      "title": "衆院選へ 選挙違反取締本部を設置 宮城県警",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9xRlVOUzJwUFpWYkJEMjY5b2VYcUxQaHBtQ3NnUW1XdzNHdGgxRE9GZ2hFRzJLVzZyQ0lGRW5Xbm1tWl9FUGFsajFPVXdHR1U?oc=5",
+      "date": "Sat, 24 Jan 2026 08:00:00 GMT"
     }
   ],
-  "accident_news": [],
+  "accident_news": [
+    {
+      "title": "「悲惨な事故をゼロにする」 宮城交通グループが署名簿提出、飲酒運転根絶誓う 仙台東署",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zUU1JWktmVkJQYThFaG5Ec0JRSW5WRFlWTFc2QzFDQnF2c1BjVjhycDdUYmJHT0gyR0dqRFoyQmMwRE1qbjR3c1BfV05zZ0tDS2E0MnZvNks3blE?oc=5",
+      "date": "Mon, 21 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "生活道路の交通事故 法定速度引き下げから３カ月 宮城県では前年に比べ増加",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00enZOTm1UdmwzVXVPaG92VUQtV0FWT3NnN09zSmVXbnE2LW4wNEl2Z2VrWTRZSWlIMm96UGRZTm9tcVJiaDE0dE1ITHJ2cWM?oc=5",
+      "date": "Mon, 14 Dec 2026 09:38:49 GMT"
+    },
+    {
+      "title": "大型トラックどうしが正面衝突の事故で2人搬送 宮城 名取",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84UHV5VS0tOU1fOVZERVYxa1ZITm9GVlpJOU9TRE5ZRENuQ3ZGeU8tcnh5MzZDbHpMeDQ2aTRTQ0ZCaEZlbllkLTR4R2hzME52d29Xb0poaUFvdnA4a3M0?oc=5",
+      "date": "Thu, 17 Dec 2026 11:22:00 GMT"
+    },
+    {
+      "title": "横転事故・県道23号で軽自動車同士が衝突 男性2人が病院に搬送＜宮城・仙台＞",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcWdtSzRvdUdDZlNOSkN1TkFCOG1BQ3VyaTVXNmYzRndqZFVNVWpvc2FhM0JhZlBXVlcxV09faWE0V0RtQjJWeTlkakhGVG0wOGNjelMxNmI3SEU4UmVfbUM0bVVSZV9wajN2TWZTLTZQR3phNzBBYkt0dWZtRU5kcGY3bmF2MDQ?oc=5",
+      "date": "Sat, 12 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "死亡事故で起訴された３０歳の宮城県職員を分限休職処分 起訴に伴う休職は１０年ぶり〈宮城〉（仙台放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tRnFLUGptTFQzeUM3VzBmRXB3NTNtTW5OMWczMTNLUzg3RGtOZDZDOWdOT1dtMm9FRDJBYXlQY2ZqQjV0TmV2Mm4xekZ6ZHVOOG5ReWJ2WHdyR1VvZjlzbnRGN0JXNUhoUVAyQ3lzbExlbFE3NHVaTW5GR3hvRUE?oc=5",
+      "date": "Tue, 15 Dec 2026 07:38:01 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "宮城県警察 公式サイトを検索",
