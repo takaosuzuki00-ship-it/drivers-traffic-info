@@ -1,73 +1,83 @@
 {
-  "generated_at": "2026-12-22T21:08:18.975104",
+  "generated_at": "2026-12-23T00:06:10.261416",
   "pref": "和歌山県",
   "region": "近畿地方",
   "capital": "和歌山",
   "weather": {
-    "code": 2,
-    "weather": "晴れ時々曇",
-    "temp_now": 8.0,
-    "temp_max": 12.6,
-    "temp_min": 4.0,
-    "precip_prob_max": 25,
-    "precip_sum": 0,
-    "wind_speed": 4.7,
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 7.4,
+    "temp_max": 12.8,
+    "temp_min": 6.7,
+    "precip_prob_max": 88,
+    "precip_sum": 2.4,
+    "wind_speed": 4.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 5.3,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 7.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 10
       },
       {
         "time": "03:00",
-        "temp": 4.1,
-        "weather": "快晴",
+        "temp": 6.9,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 4.3,
-        "weather": "快晴",
+        "temp": 6.9,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 6.6,
-        "weather": "快晴",
+        "temp": 9.2,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 12.4,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "15:00",
-        "temp": 12.2,
+        "temp": 12.6,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
+        "time": "15:00",
+        "temp": 12.6,
+        "weather": "曇り",
+        "precip_prob": 2
+      },
+      {
         "time": "18:00",
-        "temp": 9.4,
-        "weather": "快晴",
-        "precip_prob": 10
+        "temp": 11.8,
+        "weather": "曇り",
+        "precip_prob": 29
       },
       {
         "time": "21:00",
-        "temp": 8.0,
-        "weather": "晴れ",
-        "precip_prob": 25
+        "temp": 11.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 76
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "正体判明！最新のレーザー式速度測定機LSM-200はオービスではなくネズミ捕り用だった!!",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE15UjJ3SWlGdlhEVTNsZkkzSWdkanFZQ0t5d245YVB3UUpGX20zQ3NjbmVUcXpMd1phekxDNkVqT0pzN01fMXltUGt2T0hOWkVf?oc=5",
-      "date": "Wed, 11 Mar 2020 07:00:00 GMT"
+      "title": "１２月２２日（火）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VYVdMYjdqM2dMaXdsazZ2WlFsVVNwSTFxb2ktS3dkVFd1aV9laWNISE9vVE41TGZteGtSVGxINFpJTURUQkdaeXE2Ym12bFE4djJlTFhEeUp1TWh3WjJPdEtVaXhJajBMTjZTUXBmaFc1UdIBd0FVX3lxTE5LbDFyb1k3YkZZYTh1cm9JVGdxZVZuakRuNS1DNi1wZWNTUE1waE5JWFJ6VnJwUko5NzBQZXROR2NWN2dqZEpMbEZQTjl0NnNGQVJRd0plN1NwR2drNk05MEV6bGV4U2o5aXNHNW9yRmdqamxsemJn?oc=5",
+      "date": "Mon, 21 Dec 2026 20:06:51 GMT"
+    },
+    {
+      "title": "１２月１９日（土）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SNW5WX0tzTC1ZNWZXS2g3aG9OYWxkeUZEbS1FOGl6Mjg5eUU1d3ZSZWVOSHlzN3ExTElCSjNQaGRZajhxSHNIVFhPN3g2Y2ptYkhPN3pXbGpuRHlHWU1WdmpPM2pWeFhxZ2RLZV9B?oc=5",
+      "date": "Fri, 18 Dec 2026 20:11:14 GMT"
+    },
+    {
+      "title": "１２月１７日（木）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1YNFJvbHdxUjRpQUcwbjA4MS1JQXNZQ1lQc29MSmpiODA0eEJKVHRkWDhEWlQ2M3dFNU1yYmI0NV9zeFlVYkdCS1EtMWloV3l1VWNpSTBMbjBOZHJrTzJETUxmd19WWHVSQU1FMndiRDEtd9IBd0FVX3lxTE9jQ2NfMko3a1B5VjU3N01WVFpQeW5PczBub21zX0Zqd2d2REZtbFpoMFBIWXg1YmFZNm9lY00tT2ZJdDl4VDBXNmpVajEweEZaOW5XSW1Wa3pRQ1F0bEZuMmZ4dmo4eEdNcnd5YlZGbkpEalRUaDVB?oc=5",
+      "date": "Wed, 16 Dec 2026 20:00:00 GMT"
     }
   ],
   "accident_news": [

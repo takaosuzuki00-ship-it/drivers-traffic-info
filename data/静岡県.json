@@ -1,69 +1,84 @@
 {
-  "generated_at": "2026-12-22T21:07:03.776606",
+  "generated_at": "2026-12-23T00:04:44.267672",
   "pref": "静岡県",
   "region": "中部地方",
   "capital": "静岡",
   "weather": {
-    "code": 2,
-    "weather": "晴れ時々曇",
-    "temp_now": 7.5,
-    "temp_max": 12.7,
-    "temp_min": 3.5,
-    "precip_prob_max": 12,
-    "precip_sum": 0,
-    "wind_speed": 5.8,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 6.5,
+    "temp_max": 13.9,
+    "temp_min": 5.1,
+    "precip_prob_max": 51,
+    "precip_sum": 10.4,
+    "wind_speed": 6.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 5.3,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 6.5,
+        "weather": "晴れ",
+        "precip_prob": 16
       },
       {
         "time": "03:00",
-        "temp": 4.2,
+        "temp": 6.2,
         "weather": "快晴",
-        "precip_prob": 0
+        "precip_prob": 8
       },
       {
         "time": "06:00",
-        "temp": 3.7,
+        "temp": 5.4,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 7.3,
+        "temp": 9.0,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 11.7,
-        "weather": "快晴",
+        "temp": 13.3,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 12.7,
-        "weather": "快晴",
+        "temp": 13.6,
+        "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 10.0,
+        "temp": 11.4,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 7.5,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 9.4,
+        "weather": "雨",
+        "precip_prob": 16
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "速度取締り指針",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnNnUzRmWDJGcVd2MVJISkZlTnp5MjA3WDNRWmwwaFpiblFOVEozV2VJOVNFc3JkS202X1BZRERUTnphdXZNd3FBSk4xRDhTTzR6TnVMdG5NU2IybzdzY2ZSQlhwU0dHMk1sR19UNGJvWm51QjdfenhHb2toWGRLdlNEYTl5dkdfSnk4UmhocEdMaDNtMlE?oc=5",
+      "date": "Thu, 01 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "連休中の事故防止へ 静岡県警高速隊・交機隊が交通取締りの強化の出発式",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aTkZmTlBwNlNfOFEyTy1SVEVOMWZwZGowcWl2d3dOeFE2b05icWh6SWl5YnZ3ZVZIQm43RXdMbktOREtjU1NNOVhYalhNOHEwQjBvZUczVk1Qd0k?oc=5",
+      "date": "Mon, 25 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "12月20日（日）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNVlpvaVlpaldnMGVBYjVjem13amF3NmRWeDZFcEhFNHZtcldhdzRudTlkVjhkXzRHSG1aQVNOWXZFWkg4ODlJamRqQm8ycE5jcnRxenJKTlYzVWl4bS1sNE5DUVB0cUpzZ2Fka2Zn?oc=5",
+      "date": "Sat, 19 Dec 2026 20:14:09 GMT"
+    },
     {
       "title": "年末年始に向け夜の温泉街で警察官が飲酒運転の検問・取り締まりを実施 静岡・伊豆の国市（静岡朝日テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ENU90SlcyWDQtaGtHSVA5MzlJdGJERjd0eHVWRU9JRnB5cEpPenZBNTdiLTQycTJvbjcyeG9aM0lzTGJuTzVxV2g3MThJMDV1UjlPQWN2TVZwaTNYTTJQS3hBZDhJM19SQzhBc2VjM3RKNnhvNXhzZHE0QVozQTQ?oc=5",
@@ -73,28 +88,13 @@
       "title": "年末年始に向け夜の温泉街で警察官が飲酒運転の検問・取り締まりを実施 静岡・伊豆の国市",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWUS1kbmxuamN4d0x2ZmU0NENrcGFCTklmaVFlb1RvaWlDd091Z1hRX0tQR1ZjSU9yVmd0ZW9yZE1jbnRrbndESzBXQ09yQWR2aF85X196RkFqSWFlMUpnRDBsd1JNR2JqZUNaV3hydw?oc=5",
       "date": "Sat, 19 Dec 2026 20:12:00 GMT"
-    },
-    {
-      "title": "川のレジャーから車で帰宅「飲酒運転やめて」 静岡中央署が啓発や検問",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13bG50eGRqLUhldlBFOThJSXhsMGZNZncyNHBiVU9lQmd5d1QwNnE1clFPdFIwSVI5bVllWTF1MF9PTGhleTdsTjh6bjZUQQ?oc=5",
-      "date": "Mon, 17 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "title": "「秋の交通安全運動」繁華街で飲酒検問 静岡中央署と県警",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SM0FCcHZpdEIxZkFRcUUzMDNaRmlmRjdWZk96MElVZ0ZVM3M0OE5NLXh2LTNpSWY2eHF6SDVfZVRoby01c1RvSVc0V0FfUQ?oc=5",
-      "date": "Tue, 29 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "「酒酔い運転」数値基準新設後の摘発13件 静岡県警、8月末までの1カ月余り 改正法施行後ペース上がる",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwU2RJbnRoUXZwaENjOFc3NWJqZTdpb2VQQTZtZjRaLXIwN3BTVXVpcVRDWmdCMVRPWDlGSFNXTHRDQ1lnVTlKdFE3cS00UQ?oc=5",
-      "date": "Wed, 07 Oct 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
     {
-      "title": "自転車に乗っていた男子中学生(14)がタクシーにはねられ重体「意識がない」友人が通報=静岡市",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IYmVxN196aXV4dkE5ZWhaTllQdC02XzZOTjd0c3NSU1lGTnI0RGZBYU11cEtmYjJldjk4aWFaT0Zwczd6WTBxcTVxZ3U3RENKcTYzbFI5VllOMy1zT2Izcw?oc=5",
-      "date": "Sun, 20 Dec 2026 03:30:00 GMT"
+      "title": "静岡県内で交通事故相次ぐ 80代女性と高齢男性が死亡 男子中学生（14）が意識不明の重体",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aYlM1ZzhHdnk5TmxkRGhfUnZwNllFRkpMQVZGWEdKc2F4WVZ1WXc4VGIxbkxPRVhXd3pkWlhLZTd2U1pSWEZPSGMyUFRCRDJsOUwwdmYxSjVzZw?oc=5",
+      "date": "Sun, 20 Dec 2026 03:20:00 GMT"
     },
     {
       "title": "交通事故や飲酒運転根絶へ 静岡の事業所、３警察署に宣言書",
@@ -102,9 +102,9 @@
       "date": "Mon, 21 Dec 2026 21:00:00 GMT"
     },
     {
-      "title": "男子中学生が意識不明の重体 静岡市葵区の国道でタクシーにはねられる 19日夜",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBZemFiOUVDUTE2bUJBeTBlYzZxMlFuQVV2dTlxemtLaHBtRkhGUC1EUDhJNXJPWEpKVkRhazBqRGlVWkUzYWdSS0xjcHNOdw?oc=5",
-      "date": "Sun, 20 Dec 2026 00:00:00 GMT"
+      "title": "静岡県内で交通事故相次ぐ 富士宮市や焼津市で死亡事故 静岡市で自転車の男子中学生重体",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ORXplYmEtUFcycXBKN0dJTk5NSTBlQjAzSnBobnhkZVhPQlFMRDlWTkJiTTFWWGhVT1Q1M3ZHSl9ienBVdi15dlVMMUhPd29XaWlDbWs4OG5rVU04ZHkzSHVSSQ?oc=5",
+      "date": "Sun, 20 Dec 2026 02:15:00 GMT"
     },
     {
       "title": "信号機のない交差点でタクシーと自転車が衝突 14歳の男子中学生が意識不明の重体=静岡市（静岡放送（SBS））",
