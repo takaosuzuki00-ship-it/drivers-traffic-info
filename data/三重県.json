@@ -1,83 +1,73 @@
 {
-  "generated_at": "2026-12-23T00:05:03.693345",
+  "generated_at": "2026-12-23T03:07:12.475231",
   "pref": "三重県",
   "region": "近畿地方",
   "capital": "津",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 6.7,
-    "temp_max": 12.5,
-    "temp_min": 5.7,
-    "precip_prob_max": 72,
-    "precip_sum": 5.2,
-    "wind_speed": 6.3,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 6.5,
+    "temp_max": 12.2,
+    "temp_min": 5.2,
+    "precip_prob_max": 87,
+    "precip_sum": 0.3,
+    "wind_speed": 6.8,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.7,
+        "temp": 6.8,
         "weather": "晴れ",
-        "precip_prob": 6
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 7.2,
+        "temp": 6.5,
         "weather": "晴れ",
-        "precip_prob": 4
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 5.7,
+        "temp": 5.4,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 7.8,
+        "temp": 7.6,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 11.5,
+        "temp": 11.0,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 12.5,
+        "temp": 12.1,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 10.8,
-        "weather": "曇り",
-        "precip_prob": 6
+        "temp": 10.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 18
       },
       {
         "time": "21:00",
-        "temp": 8.6,
-        "weather": "雨",
-        "precip_prob": 49
+        "temp": 9.8,
+        "weather": "曇り",
+        "precip_prob": 61
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "12月22日（火）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOa3d2ck5BWFc5NS10anBhaG91WkM5cTUzamNuUlpqQ3lxcGlIZkZYMVkxUEJ4aUtMM3ZhajdFMVotUXhIYkExd1FHeVBTTGR6MzlrclA2RjVlblVyY0ZpaXZRam13aVVUdUpKSUdpTdIBdEFVX3lxTE1jcjU0UE9jQWFLRlYxTUd1WXN5TVJ6OW5OTS1tRkFYWWJ2VUVCNW5PWjJPVi1Kci1uVFRjdk00Vy1vRndjODdUMlh0OFM2VldoTk9xQnA3UjJYN04yTTJIbXdnZjdTQUd5ZFV3M3hnWU5qR1Rn?oc=5",
-      "date": "Mon, 21 Dec 2026 20:02:00 GMT"
-    },
-    {
       "title": "１２月１８日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0wNXd3U0JKNWpkZi1Oa3dOaU1oTy1ZNEpha2h6MjBBckdkRHFIbEZVTDl5V2ZmRkxiZjZBUTNaYXlpNkxNdmFlbGlPSFd1ZGkydVhnOGx4bzNOa2thZkFkRjZZTFZ3VFljSkRIM2V3?oc=5",
       "date": "Thu, 17 Dec 2026 20:11:19 GMT"
-    },
-    {
-      "title": "三重県警一斉取り締まり 「ながらスマホ」６５件摘発…死亡事故多発受け：地域ニュース",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WMl83RlpLZVpYTWVYbnU2bXJ1Z0pITnFyRVVJYkM3ei1yT1hjZ0pVaWg2QWdPal9MZUpOM2VvSFpnN2x6b1E0RGdjVFNTMW1ja3RPZDB0T2FIaGlTVEdsSE1WS0QzU2dsQXlGVXVZZGM?oc=5",
-      "date": "Sat, 20 Jun 2026 07:00:00 GMT"
     },
     {
       "title": "１２月２２日（火）【高知県 交通取締情報】午前・午後　各警察署別一覧",
@@ -85,9 +75,19 @@
       "date": "Mon, 21 Dec 2026 20:06:51 GMT"
     },
     {
-      "title": "低速から高速までの速度違反を繰り返し、約60kmを走行",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wdm5jZG5DTWYwMEZxbFlhVExXVGJZQWFtaGJhaFNVTlFrcDVUVVBKMWFoMmlmaENXZjJRWF9KQnFtWVcydVVFMVYzc2c5X3BHU29oc3NudmpGajV1YlY0?oc=5",
-      "date": "Wed, 28 Mar 2018 07:00:00 GMT"
+      "title": "三重県警一斉取り締まり 「ながらスマホ」６５件摘発…死亡事故多発受け：地域ニュース",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5WMl83RlpLZVpYTWVYbnU2bXJ1Z0pITnFyRVVJYkM3ei1yT1hjZ0pVaWg2QWdPal9MZUpOM2VvSFpnN2x6b1E0RGdjVFNTMW1ja3RPZDB0T2FIaGlTVEdsSE1WS0QzU2dsQXlGVXVZZGM?oc=5",
+      "date": "Sat, 20 Jun 2026 07:00:00 GMT"
+    },
+    {
+      "title": "12月22日（火）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOa3d2ck5BWFc5NS10anBhaG91WkM5cTUzamNuUlpqQ3lxcGlIZkZYMVkxUEJ4aUtMM3ZhajdFMVotUXhIYkExd1FHeVBTTGR6MzlrclA2RjVlblVyY0ZpaXZRam13aVVUdUpKSUdpTdIBdEFVX3lxTE1jcjU0UE9jQWFLRlYxTUd1WXN5TVJ6OW5OTS1tRkFYWWJ2VUVCNW5PWjJPVi1Kci1uVFRjdk00Vy1vRndjODdUMlh0OFM2VldoTk9xQnA3UjJYN04yTTJIbXdnZjdTQUd5ZFV3M3hnWU5qR1Rn?oc=5",
+      "date": "Mon, 21 Dec 2026 20:02:00 GMT"
+    },
+    {
+      "title": "ひき逃げ情報募り検問 現場付近で三重・松阪署（夕刊三重）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QWi1yRzlxVlItSE0yT0doMzJMWDdLaVdWUlFvMVl3ZDZObmF3cW9ROEx2Ri1zY21HWEd1YU8yOGpJcWhPTm5DMVpkRmhGWUhkWklYQWxxektnUV9PSXd2aFR3YVhRTklHV01vaWRlanBab1JJVWxmRFZPQ29TVjg?oc=5",
+      "date": "Tue, 15 Dec 2026 09:53:11 GMT"
     }
   ],
   "accident_news": [
@@ -97,24 +97,24 @@
       "date": "Thu, 17 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "交通事故遺族が高校生に安全運転訴える 三重 鈴鹿",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxNndvTjNaelBFbVJtVlhxcFBoYWxmZ25UV2xFc2hES2dRWkMzZnJLRDljbVVaNnllMTUxd3M1U3RXeFlkQ0o5X0UzVEVrMzc3eXE4a1ZPMmdDZmw2bzE0?oc=5",
-      "date": "Thu, 17 Dec 2026 08:29:00 GMT"
-    },
-    {
       "title": "三重県で交通死亡事故が急増…県警が出した答えは「赤色灯フル回転」",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rampWVllYaVN0dnBsZy1OOTdMOFdiSXFhNDduU0dRRjFSYkEtRnBvak91ZFRyU1dDMnYzeGo1VUZodnhRc0xGX2R5MlZydzJyZEVwQWcyenpsOU9lOVBTM3VYdnFOSVU?oc=5",
       "date": "Sun, 16 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "発覚直前に事故も　飲酒運転した疑いで三重県警の男性巡査長を逮捕",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBESUtuS1hkTzJpSTNpSV9keXJIZ3g4UlZwX2dfbXhzNTVPZmVyQUwtWGpObWwybHpzT2p6TVlSaVowQnhJNUU0TzlCc01vSzNWRWfSAWRBVV95cUxPWnhGYV9sMVpvcE16WXo5S29NS09ZVzkxRVRiWmlqOUMxbTBiV3F3MkxGbW9jT3U0aGRfOVctdWpFcHRJaXluaHFOV0MyMkh2RF9NTHZpN1dXNElUTGtWQXp6QWJw?oc=5",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+      "title": "交通事故遺族が高校生に安全運転訴える 三重 鈴鹿",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBxNndvTjNaelBFbVJtVlhxcFBoYWxmZ25UV2xFc2hES2dRWkMzZnJLRDljbVVaNnllMTUxd3M1U3RXeFlkQ0o5X0UzVEVrMzc3eXE4a1ZPMmdDZmw2bzE0?oc=5",
+      "date": "Thu, 17 Dec 2026 08:29:00 GMT"
     },
     {
       "title": "ひき逃げ情報募り検問 現場付近で三重・松阪署（夕刊三重）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1QWi1yRzlxVlItSE0yT0doMzJMWDdLaVdWUlFvMVl3ZDZObmF3cW9ROEx2Ri1zY21HWEd1YU8yOGpJcWhPTm5DMVpkRmhGWUhkWklYQWxxektnUV9PSXd2aFR3YVhRTklHV01vaWRlanBab1JJVWxmRFZPQ29TVjg?oc=5",
       "date": "Tue, 15 Dec 2026 09:53:11 GMT"
+    },
+    {
+      "title": "交通事故遺族が高校生に命の大切さ伝える講演 三重 鈴鹿",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZDFUV0NOVEw2VF9sdWhabXVGcXVzVDVKeUxwOXM5dlBlNXZLR1pJcFNPT2k5eWcyZVlwdlNYamVQNXcxNF9DUjRtZVZmT3EzZGhyMEJsMng0Y29zdVdv?oc=5",
+      "date": "Thu, 17 Dec 2026 05:21:00 GMT"
     }
   ],
   "official_links": [
