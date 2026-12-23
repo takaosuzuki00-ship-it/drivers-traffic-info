@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T12:06:52.398791",
+  "generated_at": "2026-12-23T15:04:23.270123",
   "pref": "静岡県",
   "region": "中部地方",
   "capital": "静岡",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 13.6,
-    "temp_max": 13.9,
+    "temp_now": 13.4,
+    "temp_max": 13.5,
     "temp_min": 5.1,
     "precip_prob_max": 74,
-    "precip_sum": 8.1,
-    "wind_speed": 2.5,
+    "precip_sum": 5.6,
+    "wind_speed": 2.3,
     "hourly": [
       {
         "time": "00:00",
@@ -33,32 +33,32 @@
       },
       {
         "time": "09:00",
-        "temp": 8.9,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 13.6,
+        "temp": 8.8,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
+        "time": "12:00",
+        "temp": 13.0,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
         "time": "15:00",
-        "temp": 13.6,
+        "temp": 13.4,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 11.7,
+        "temp": 11.4,
         "weather": "晴れ時々曇",
         "precip_prob": 8
       },
       {
         "time": "21:00",
-        "temp": 9.6,
-        "weather": "弱い雨",
+        "temp": 9.8,
+        "weather": "雨",
         "precip_prob": 39
       }
     ]
@@ -92,19 +92,9 @@
   ],
   "accident_news": [
     {
-      "title": "静岡県内で交通事故相次ぐ 80代女性と高齢男性が死亡 男子中学生（14）が意識不明の重体",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aYlM1ZzhHdnk5TmxkRGhfUnZwNllFRkpMQVZGWEdKc2F4WVZ1WXc4VGIxbkxPRVhXd3pkWlhLZTd2U1pSWEZPSGMyUFRCRDJsOUwwdmYxSjVzZw?oc=5",
-      "date": "Sun, 20 Dec 2026 03:20:00 GMT"
-    },
-    {
       "title": "夜間の交通事故防止啓発 高校生デザインチラシ配布 葵区－静岡",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yVHdSa0s0eEwwbGx6blNyNWViVkVCSDZ5dmdCSU1Vc2RzNWVRTUlzek50UlpoZDlZMlFEbWQ1UlMtdEVOS2Y2b1JNNWlvZw?oc=5",
       "date": "Tue, 22 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "title": "交通事故や飲酒運転根絶へ 静岡の事業所、３警察署に宣言書",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1DWWhNNFpuN05nMFJKeTZiU3VpeHdLNDhYamF6Y0hVekdMLTNqQmxoSXR4dEc1VVJjOFF0eG0xYThEaExLOHhWSTVkOVV1dw?oc=5",
-      "date": "Mon, 21 Dec 2026 21:00:00 GMT"
     },
     {
       "title": "信号機のない交差点でタクシーと自転車が衝突 14歳の男子中学生が意識不明の重体=静岡市（静岡放送（SBS））",
@@ -115,6 +105,16 @@
       "title": "静岡県内で交通事故相次ぐ 富士宮市や焼津市で死亡事故 静岡市で自転車の男子中学生重体",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ORXplYmEtUFcycXBKN0dJTk5NSTBlQjAzSnBobnhkZVhPQlFMRDlWTkJiTTFWWGhVT1Q1M3ZHSl9ienBVdi15dlVMMUhPd29XaWlDbWs4OG5rVU04ZHkzSHVSSQ?oc=5",
       "date": "Sun, 20 Dec 2026 02:15:00 GMT"
+    },
+    {
+      "title": "静岡県内で交通事故相次ぐ 80代女性と高齢男性が死亡 男子中学生（14）が意識不明の重体",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aYlM1ZzhHdnk5TmxkRGhfUnZwNllFRkpMQVZGWEdKc2F4WVZ1WXc4VGIxbkxPRVhXd3pkWlhLZTd2U1pSWEZPSGMyUFRCRDJsOUwwdmYxSjVzZw?oc=5",
+      "date": "Sun, 20 Dec 2026 03:20:00 GMT"
+    },
+    {
+      "title": "【交通事故】海岸沿いの国道150号で自転車が軽自動車にはねられ男性死亡 車の男性も重傷（静岡市駿河区）",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQkJxTjNqMi03SUlta1MtOGdzWkd3dFlHMy1QbkFuTEtFZmxVdFZ6dU8zNHRDMmZEUm1wc014T1g1NTdEWWtvOGVzUnNJU0I2ZFJRZ3ZLV1RXLXREYllZbk9nNU5OSmxWNUlQR0dKczA0bnQya1lZOTdyemR0Yjkza01aancwcGc?oc=5",
+      "date": "Thu, 17 Dec 2026 03:21:00 GMT"
     }
   ],
   "official_links": [
