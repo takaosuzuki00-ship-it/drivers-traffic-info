@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-23T18:03:24.576872",
+  "generated_at": "2026-12-23T21:04:10.714903",
   "pref": "埼玉県",
   "region": "関東地方",
   "capital": "さいたま",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 7.5,
+    "temp_max": 11.6,
+    "temp_min": 1.1,
+    "precip_prob_max": 56,
+    "precip_sum": 1.7,
+    "wind_speed": 6.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 3.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 1.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 1.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 3.5,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 9.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 11.0,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 8.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 7.5,
+        "weather": "曇り",
+        "precip_prob": 8
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "埼玉の国道で持ち運び可能なオービス盗まれる 速度取り締まり中",
@@ -21,7 +80,7 @@
       "date": "Fri, 19 Jun 2026 07:00:00 GMT"
     },
     {
-      "title": "埼玉・加須市で交通違反取締中に移動式オービス盗難「犯人確保に向け捜査を尽くす」埼玉県警",
+      "title": "埼玉・加須市で交通違反取締中に移動式オービス盗難「犯人確保に向け捜査を尽くす」埼玉県警（2026年6月19日掲載）",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhV1F5NGFNSnA4VDM1N25ud3BhMk5PT2pOUUN3UUpLMFVKOE5wdkt4QTdfenRMR1o2bHF0V3hhZ21TTnhhTXNHM0xTR1F6LWRKWEM3TVhnYjdUNjQzT3FaOFZ6Qm1EM1plZ09aR21aUTBWTkEwcjZYZnhpTVI?oc=5",
       "date": "Fri, 19 Jun 2026 07:00:00 GMT"
     },
@@ -33,14 +92,14 @@
   ],
   "accident_news": [
     {
+      "title": "令和8年冬の交通事故防止運動を実施します",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFQkswZlN4VFhuQ3l3dmNxQzdKWlhoWmk2T2YwbEhuWU5NQUVhd0c1YnU2YUZRRGM5TGpFYlpIYU40eDZYS1BTc2hLR2hYdURxTDk1ZGY5TFpWZV9leVh3dV9kR3ZhaU9zYkNn?oc=5",
+      "date": "Fri, 13 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title": "懲戒処分…朝事故を起こした女性教諭 車を運転中に確認不十分のまま進路変更、渋滞で停車しつつあった車に衝突 男性が全治3カ月 教諭はトラックに続いて進路変更していた（埼玉新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1ZWpiODJRaXhEWVEyZWxxZUVqRFQyaWJqYnB3bmRZRy1JaXVfaXM5TlR3TmtRV1ppQTgzUzVBVFJTem9sU3BzSm5HUEdaRnd4Vkw4YWRyT3h0aWExRFpRNGs1NDR3Nzc0aC1hOXk3ZnV0T09lT3Z1TDBJdkZLODQ?oc=5",
       "date": "Tue, 22 Dec 2026 04:10:26 GMT"
-    },
-    {
-      "title": "埼玉 越谷レイクタウン駅前 歩道に車突っ込み3人はね1人大けが | NHKニュース | 事件・事故、埼玉県",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjZTZBa2dMWDB0bEZoTXR4LTBvbnF6STdESFgxLTFMNm81OGFLcnp0NFoxbkduLTdXSE1Tbi1NUWVPX1pSbmF4RXpSRUJBcmxVendqd3VCbFhwckNwRjAw?oc=5",
-      "date": "Sun, 20 Dec 2026 04:16:57 GMT"
     },
     {
       "title": "【速報】交通事故で歩行者ら巻き込み男性4人重軽傷 埼玉・川口市で車2台衝突",
@@ -53,9 +112,9 @@
       "date": "Sun, 20 Dec 2026 05:58:00 GMT"
     },
     {
-      "title": "埼玉栄高事故で学校側告訴 生徒遺族「車管理怠った」 | | 全国のニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52Zi1kRUdaTkJSWll4X21jN0VEZGxZTGxmbWFFS1NQcVhoSXBIcC12VmFrdm16OTdQOTdBeGczeGR5VFdDeGk1dWF6RmljaGZScFRrbVFn?oc=5",
-      "date": "Wed, 23 Dec 2026 07:21:00 GMT"
+      "title": "自転車の女性死亡…車にはねられる 市道の十字路交差点を車が右折、右側からきた自転車と衝突 搬送先で亡くなる（埼玉新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9kVjljenhwcmdweVJ0SjNfMnZLNWhlQlhsRUg5TG5VUU43aC1SbVlTWkNwcE5lcWhZc1p5MjBBSWtwMWJmeXlpWEpoVHFaSmVyVUgyUVR0Y0djTGhhWXJ5dGlDRTBzbkRQYXhlZzcwMU83NDdWN1VJamZRMmUwR3c?oc=5",
+      "date": "Wed, 23 Dec 2026 00:49:57 GMT"
     }
   ],
   "official_links": [

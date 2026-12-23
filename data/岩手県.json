@@ -1,36 +1,120 @@
 {
-  "generated_at": "2026-12-23T18:01:43.999460",
+  "generated_at": "2026-12-23T21:03:37.954669",
   "pref": "岩手県",
   "region": "東北地方",
   "capital": "盛岡",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 3.9,
+    "temp_max": 7.1,
+    "temp_min": -0.3,
+    "precip_prob_max": 25,
+    "precip_sum": 0,
+    "wind_speed": 7.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 0.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": -0.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 4
+      },
+      {
+        "time": "06:00",
+        "temp": 0.3,
+        "weather": "晴れ",
+        "precip_prob": 25
+      },
+      {
+        "time": "09:00",
+        "temp": 1.5,
+        "weather": "晴れ",
+        "precip_prob": 6
+      },
+      {
+        "time": "12:00",
+        "temp": 5.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "15:00",
+        "temp": 6.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 4
+      },
+      {
+        "time": "18:00",
+        "temp": 5.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 8
+      },
+      {
+        "time": "21:00",
+        "temp": 3.9,
+        "weather": "晴れ",
+        "precip_prob": 6
+      }
+    ]
+  },
   "enforcement_news": [
     {
-      "title": "「法定速度30キロ引き下げ」で初摘発 通学路でスピード違反 9月に生活道路のルール変更 熊本",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yYzBnUXZTWXFJLVlmME8zMzRua05MX2tmWTFSMTF2LUs2STFHT19qVVkzWlpPVlRqMXF4STQwaXFYN2dPUkFBZUVzMUlxSjNDTURDUUVGUQ?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+      "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtUlp5amNjWW04S2Q1eUJGRUZqQkFyQlkzUm53b3hjcWpTMGpXcUVNa0QwdDdmUml6S1NaZUt5S29tSjZudFZwZ00yTFZKSmNlQ0IwS3ZENjRhdDQxM0JPcnQtd2JEbDRFYUgzOGpBVTBHMklSNjZ2N1FvUTJtSXM?oc=5",
+      "date": "Tue, 22 Dec 2026 20:00:34 GMT"
     },
     {
-      "title": "岩手県教育委員会 酒気帯び運転で摘発された46歳の男性教諭を懲戒免職処分に 岩手大学でも酒気帯び運転による懲戒解雇",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0yN3Y4WVhXNDZXOFk5aTJGa0lDdXllTjNsUll3bGF1d2NwQ2pyXzhUckZoYVI2TmxKYThVNy1kUkVkSGwwVE1iSTMtb2FZVGNxeGowdWgwYlhiWTR6a0dF?oc=5",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+      "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82TW9UTjNLRUpTREFTRVUzV0tCd0xYQ25wWkpPM290MDRQU2lDODdKMTRNaFFmRUZKWlBXRWRUbXlvNnUwRnM0bWZ4TTk1TGt3S1VoYUM5SQ?oc=5",
+      "date": "Tue, 22 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "酒気帯び・速度違反で書類送検 岩手県警、職員を懲戒免",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE00U3h2OUVjT1c5WVhVQ1ZqN1otcTQtYkZvTTY1VlJ4TmEwZXpEZVRydjBsaWNyaVFRUUFCSDJwbU5OZlFuY0Z4bkRFUmtYeGdERHdGOXNja2pteXpGamRIcldUM0RyQ2h1dlV1WFdzSmplLXN6N0E?oc=5",
-      "date": "Sat, 30 May 2015 07:00:00 GMT"
+      "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMblN0NkpFZW1MM2RhNC04UjFDWVkwdXFaNE5VbDN1TlJidzhPd0ZxY1hTRlRRWlFGZjh3bWpMUGRGMkZDbktkOEJFcEEzWGZJLXZsaFJLQmh2RTM5VG1IMXFUWjJnZGFPbHVpb083WdIBdEFVX3lxTE1RblVrdEIwNnZrTUxDSFNrbWltMTV5TU9Na0syVWstZElxR2NhNXNGc2oxMjU3LTJodHRwck1OLVMySGQ0U1I4LUI0RldVS0xvVHBNd3oya3VMdElZaHBPSGt4TUZqUHAzbmU3a1pKbXcwTVVf?oc=5",
+      "date": "Tue, 22 Dec 2026 20:07:55 GMT"
+    },
+    {
+      "title": "12月22日（火）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBRG9JUGFQSUh2U3l4NmdpdDVYUmNkRG8xbFd4T1IxV3JuM2RFNFhfRG12TVhENFk4NVU4OW16TkxhbUNoVTNHZnlhYTIyQmp0bkEtWnN2WEZJV05XVUYzQVY5NGdOeXhYTmltQlQ3ZzNVSkw5d285SW5DblY4X2s?oc=5",
+      "date": "Mon, 21 Dec 2026 20:00:32 GMT"
+    },
+    {
+      "title": "12月19日（土）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCQUIydmEyM2FyRk9uSEdFcVpzaGNBaXhGYksyNjRoQ2ZCcXh5cmRKcjhTSXhGeGktZDJTQ0VIOGtGc0djRVdTQ2VLOUhodWYzdTFoWkFYSkFSQQ?oc=5",
+      "date": "Fri, 18 Dec 2026 20:00:00 GMT"
     }
   ],
   "accident_news": [
+    {
+      "title": "【画像あり】タクシーがフェンスに衝突 男女4人重軽傷 運転手「アクセルとブレーキを踏み間違えた」 岩手・宮古市（IBC岩手放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hX0FWVFhUSVVPa3hWeG94d3c1d09FU3NBSGQ0dlA4UkllTG5QcjB6NXVONzlUR0JpOUUzNjN1TnFEcUhaZW5MY044X19SYlVWQ1VKWXBiY0ZBVDRpSi1HdTdEbDA3aHc2MjhMcDRXNWkxNHllU2NvYzFYUURPMmM?oc=5",
+      "date": "Wed, 23 Dec 2026 03:48:18 GMT"
+    },
     {
       "title": "盛岡市の国道4号で交通事故、付近が渋滞",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XU2otWVBUV1djSmVha1ZhdllEc2FJb2VRbUZnclZDVVMxS0hQSVI0TkQxNXRYcmlwRmtZalBaWW1yVGNiLVhzNDdSQXA3Z1c2RG1mSl9JU0x2YjMtTUVpdA?oc=5",
       "date": "Tue, 01 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "路面凍結 東北道でスリップ事故相次ぐ ３０分間に５件発生【岩手・北上市】（IAT岩手朝日テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ubGFqRnN0aF9jVnpTY1FhaTI4YW5qNUQyUlFyZlY1aFl0M1FZNmowN0NZTjVkZE1FTHo1NUFjbGg0YUZyZ0c4ZnFtUEFYYmFQN3dwUV9sNlBTWXBTZ0JBNnJUUnVENFc5Q3JOS1lTdUxhd3MyYUxsb3Bpdjk0Mm8?oc=5",
-      "date": "Thu, 17 Dec 2026 09:23:51 GMT"
+      "title": "2026年、岩手で起きたニュースや話題を振り返る「いわてこの一年2026①事件・事故」",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FTDlaTFNJblhuazd3Z01xWkNNcVRpZXBxbEZSTDc0ZDhTRmZsNFFqcEg1dzdSRkM3VGtvRnFuNGQyZG45cXpVRVhLTHYxYURKTWZfX29yNA?oc=5",
+      "date": "Fri, 18 Dec 2026 11:00:00 GMT"
+    },
+    {
+      "title": "岩手県内で死亡事故増加、県警が花巻市と金ケ崎町で啓発活動 薄暮時の道路横断に注意を",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vUE9xdG1DVHpzTUJINDhyQWFLT1FCRVRKT3R0NjlOY1JzTS1uc3lGWmNTNHJYUHYxUnVtSGxFWUltbTEtenJ2Y0ZROHU2WnZ5ZVItUmxia3B1eWlaWUFwdg?oc=5",
+      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "盛岡市 軽乗用車にはねられ６３歳男性死亡 岩手県",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ZdVhCZ3lsd2U0V05LSldJUnpteGx2djRUQ2JTWDg0WlVfSC1fdW1FX1lXZTBndkpKRmk4REZMZUZGSU9oZ3NhcFdCa1hfdw?oc=5",
+      "date": "Sun, 06 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [

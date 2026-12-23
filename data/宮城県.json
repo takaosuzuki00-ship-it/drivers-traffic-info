@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-23T18:01:59.474757",
+  "generated_at": "2026-12-23T21:03:41.852080",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 5.0,
+    "temp_max": 10.0,
+    "temp_min": 0.3,
+    "precip_prob_max": 0,
+    "precip_sum": 0,
+    "wind_speed": 3.5,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 1.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 1.0,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 0.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 3.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 8.6,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 9.6,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 6.5,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 5.0,
+        "weather": "曇り",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "新学期に通学路で速度違反の取り締まり 春の交通安全運動 宮城・大河原町",
@@ -14,6 +73,21 @@
       "title": "自転車\"右側通行\"で4人に指導警告\"スピード違反\"や自転車\"右側通行\"を交通安全運動最終日に取り締まり 宮城",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OdGdibkh4Zk9nV0M4VXV6TlhKVHBTcGJPU1JVWHVJdTlvZFVpcmVodERZdTlhcGRiT24tdERpN2s5YzVIOGFmX1lOelVWQUNQVUVnSHRWSQ?oc=5",
       "date": "Wed, 15 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "title": "安全運転支援企画！ 紅葉狩りドライブのメッカ、東北自動車道のオービスはここが危ない!!【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VR2JIQ0Z4WEI2T3FNbnhrcGJ3T1RWd24wU2hTV0U3QXdjck9CYjhFdTlzRkdxcGVuNmVtc05rdHp6ekkwbV95S3dNZERfUQ?oc=5",
+      "date": "Thu, 11 Jun 2026 09:31:18 GMT"
+    },
+    {
+      "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCYWJhREFyczJCWk1OUGNtbEZPOWg3WGRZRS1TdGJXRlZmWGhYZEdqemVIVE85c0hoZXgyT0lyaHRPeEJyQUJ4ZFlrT1c5LVBQLWthaGtZUTBOQQ?oc=5",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "飲酒機会の増える師走　宮城・石巻市で飲酒検問",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sWXBxN29YMWJLOUREaGF3VEdaNU8xVXAwUEVBdWpUN3FhNEFLaGc5YXdSTUhjVDg1Ul8xc2VXU1laTjZBeWhfdU5qNm1qX3dXckdaN2stVkV4M1hmdUVRTmlEcUFQRTRLVDlkSWRjR2RoRDhhanIzbEhJajdGNjjSAYQBQVVfeXFMUC1tZ2g5emtGS0hYbUJrNTh2UUVtcU91TU5CMHZvTlVkOEdxMTF2RjRRV3hNR2RrRkRERlRGLUFTb05NVzktN1EzMlZfTzZQTVF4a0VmOE9YMVdSNHpSb2I3UThwQkhHX0l1MWZNZ01OQmlOcTZaenZlakNRc0hTN0o2Sjhk?oc=5",
+      "date": "Sat, 05 Dec 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -28,14 +102,19 @@
       "date": "Mon, 21 Dec 2026 20:00:00 GMT"
     },
     {
+      "title": "朝の通勤ラッシュに事故 交差点で直進車とUターン車が衝突 運転手1人搬送 一時渋滞も 宮城・仙台市",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBBVmpDZkp4eHc5S0k1bmY2V0w0WEtfdXkxTEl3VkY5M3JBbTlrZnBPV0dzU3hwcVR2Zm9LeUNqZTBaUHkwSWk0OEZKUnJCZw?oc=5",
+      "date": "Wed, 23 Dec 2026 11:31:00 GMT"
+    },
+    {
+      "title": "４年７カ月近く死亡事故ゼロ　登米警察署にジャンボ門松　小学生の手書きメッセージも初めて添える〈宮城〉",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRmt1aVFTRXdlRzlzMFBUalJUbXdIUmJHS2FFc1VGQ1ZkdzZkMzRkV2RkNHFLTml1NnBuZi1MYndyc3l4VDZDTjRGWGtPNVh2MnNlYWNwSXdYelY2dHNfMm9hZVBuUXRtS18xRklXOElCeURUYzgwaGk2UEUzdWZ5c1Zhc0lET3dBdzYxSnhKRDZsNXJjY253WUtEVzBDS0hiR3VWdnBXWk1RclZIXzNCQ0ktZ0h1ekNrN2xBdHRKUjJ6Y1k3bXfSAXRBVV95cUxQc3B0aVFEdE85VktTUUtDcGxnTlpNQjdtakZNcDQ0ZUlIeVhmTm8yZlZrRjVnWlRGWXZfeHBHeFhNV2gtY3RXa3NyMDhUbEc4ekp5b2dHTE5Hd1h6RDRFNkIyYmxabjhsSTR2NHV0VjA4YkVoWA?oc=5",
+      "date": "Wed, 23 Dec 2026 08:56:00 GMT"
+    },
+    {
       "title": "大型トラックどうしが正面衝突の事故で2人搬送 宮城 名取",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84UHV5VS0tOU1fOVZERVYxa1ZITm9GVlpJOU9TRE5ZRENuQ3ZGeU8tcnh5MzZDbHpMeDQ2aTRTQ0ZCaEZlbllkLTR4R2hzME52d29Xb0poaUFvdnA4a3M0?oc=5",
       "date": "Thu, 17 Dec 2026 11:22:00 GMT"
-    },
-    {
-      "title": "「事故防止に役立てて」JU宮城 集めた募金計110万円を寄付 | 宮城のニュース│tbc NEWS│tbc東北放送 (1ページ)",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FOS1mZEcxeXV2eUYyTWlJeTFsZFc4LTdkWlhyajZRT0VNOHhmdFhrY1pVZWt4SFlEZ1dKQVhXall5ZVBFMTNYRmVkbXp3TG5mcnlROGRkSTJRMFVsM1VMWTliYzRtZWc?oc=5",
-      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [
