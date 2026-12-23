@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-23T09:03:26.860023",
+  "generated_at": "2026-12-23T12:03:42.255356",
   "pref": "栃木県",
   "region": "関東地方",
   "capital": "宇都宮",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 4.3,
+    "temp_now": 11.0,
     "temp_max": 12.2,
-    "temp_min": 0.9,
-    "precip_prob_max": 3,
+    "temp_min": 0.8,
+    "precip_prob_max": 17,
     "precip_sum": 0,
-    "wind_speed": 1.8,
+    "wind_speed": 2.3,
     "hourly": [
       {
         "time": "00:00",
@@ -27,7 +27,7 @@
       },
       {
         "time": "06:00",
-        "temp": 0.9,
+        "temp": 0.8,
         "weather": "快晴",
         "precip_prob": 0
       },
@@ -39,25 +39,25 @@
       },
       {
         "time": "12:00",
-        "temp": 10.8,
+        "temp": 11.0,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 12.1,
+        "temp": 11.9,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 9.2,
+        "temp": 9.1,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 6.7,
+        "temp": 6.3,
         "weather": "晴れ時々曇",
         "precip_prob": 0
       }
@@ -92,6 +92,16 @@
   ],
   "accident_news": [
     {
+      "title": "栃木県内に交通死亡事故多発警報 12月29日まで啓発や取り締まり強化",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBldThwT0pKemlYdHhGM1dPQU9CWU4tdlgxdmtJaHJkTVI5c3NaNzhDellSUHRJODJEeFlFc2ZzUFNKakZodTNrdTZSaDBKLTNJRzFjZXlkVW1qS3FsSmtOMXR5VXFiQjJNa1VXa2Jicw?oc=5",
+      "date": "Wed, 23 Dec 2026 02:58:21 GMT"
+    },
+    {
+      "title": "栃木 那須塩原 3台絡む事故で1人死亡 スリップが原因か",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fVHhBemgwYkJsU1lfTldSSmVXbkZrcWZTblBtU2NPRGlheHhsUkdSRmZtdWRwOXBCRk5RdDZ4OWhCM3o1WXAwZDdTTTc3a01jZFIzSFc0aEFwdzgtV0hR?oc=5",
+      "date": "Tue, 22 Dec 2026 05:49:59 GMT"
+    },
+    {
       "title": "路面凍結でスリップか 車3台絡む事故 軽トラックに乗っていた男性が死亡 栃木・那須塩原市",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQeWZ6Wlo0anJpamxhY0E4MVluWmJYNDgtdERES01wYVdOS0tLdWpWMHRMTlY5bU83c2NGUUstUVVlbFVOTVpqSF9CbnVTOFJIalZqLUFjU0lqdkRKTDkwbEdoOFgwZUM4NXljVWtEb3dwMjNMM3U0a2RNMGRmejA?oc=5",
       "date": "Tue, 22 Dec 2026 05:30:15 GMT"
@@ -102,19 +112,9 @@
       "date": "Sat, 19 Dec 2026 00:56:00 GMT"
     },
     {
-      "title": "栃木 那須塩原 3台絡む事故で1人死亡 スリップが原因か",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1fVHhBemgwYkJsU1lfTldSSmVXbkZrcWZTblBtU2NPRGlheHhsUkdSRmZtdWRwOXBCRk5RdDZ4OWhCM3o1WXAwZDdTTTc3a01jZFIzSFc0aEFwdzgtV0hR?oc=5",
-      "date": "Tue, 22 Dec 2026 05:49:59 GMT"
-    },
-    {
-      "title": "栃木で乗用車が全焼、交差点の事故後 女性2人負傷か",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hQUxOb0szbVF0Y3VDSEdCNEtUZHpzdUJWanVGREJFc1JvNmZkV1I4RUliZHhxZEhwcWNfYlpkRG5OQzlsTmpKMmZwSHFaR3ZGekpJMG1vMjV1YjA?oc=5",
-      "date": "Fri, 04 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "3台絡むスリップ事故 男性死亡 路面が凍結 栃木・那須塩原市",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MazFxN1k3LS1UTV9UVkZWRmMtZDVYVnE0c2JHWlZSb29iWG1nNU11WGhxbEFjdEpWWFJ0NU9aYk9rZk5zelJfSi1qcWg1Zw?oc=5",
-      "date": "Tue, 22 Dec 2026 06:59:00 GMT"
+      "title": "交通事故死者数、栃木県は全国ワースト10位 人口10万人当たり",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrLVpGMnVFZDV6Y3MydlBWZG9Vc0xoUGdycGhsOWtiREtpTE8tVmJjNlJJTy1Jc3gyUWZNS0dSRGJVUnlKMEI3SVFOS2FTNFRJbEM3M3hDZVZXVVZHNF9iNkF4cmtTUmc?oc=5",
+      "date": "Thu, 24 Sep 2026 07:00:00 GMT"
     }
   ],
   "official_links": [
