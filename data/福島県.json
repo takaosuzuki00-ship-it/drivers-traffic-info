@@ -1,95 +1,69 @@
 {
-  "generated_at": "2026-12-23T21:03:54.702269",
+  "generated_at": "2026-12-24T00:01:26.965546",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 4.7,
-    "temp_max": 11.7,
-    "temp_min": 0.2,
-    "precip_prob_max": 0,
-    "precip_sum": 0,
-    "wind_speed": 3.2,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 5.0,
+    "temp_max": 13.4,
+    "temp_min": 3.3,
+    "precip_prob_max": 51,
+    "precip_sum": 0.1,
+    "wind_speed": 2.5,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 1.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 5.0,
+        "weather": "曇り",
+        "precip_prob": 2
       },
       {
         "time": "03:00",
-        "temp": 0.7,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 5.6,
+        "weather": "曇り",
+        "precip_prob": 51
       },
       {
         "time": "06:00",
-        "temp": 0.7,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 5.1,
+        "weather": "曇り",
+        "precip_prob": 24
       },
       {
         "time": "09:00",
-        "temp": 2.4,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 7.1,
+        "weather": "晴れ",
+        "precip_prob": 2
       },
       {
         "time": "12:00",
-        "temp": 9.0,
+        "temp": 13.3,
         "weather": "快晴",
-        "precip_prob": 0
+        "precip_prob": 12
       },
       {
         "time": "15:00",
-        "temp": 11.1,
-        "weather": "曇り",
-        "precip_prob": 0
+        "temp": 9.4,
+        "weather": "晴れ",
+        "precip_prob": 45
       },
       {
         "time": "18:00",
-        "temp": 7.6,
-        "weather": "晴れ",
+        "temp": 6.7,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 4.7,
-        "weather": "晴れ時々曇",
+        "temp": 5.1,
+        "weather": "快晴",
         "precip_prob": 0
       }
     ]
   },
-  "enforcement_news": [
-    {
-      "title": "１２月２２日（火）【高知県 交通取締情報】午前・午後 各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54YkF6SmJlZ2trTTVHOUhHeXNMd3M4anB1STdHNldZVEVpeGZlcnRFR1cwSnRaYVVlbkhyRWhEenpaTWpuaEVZYm42VE9FY09pWVEyYmZsdw?oc=5",
-      "date": "Mon, 21 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "１２月２３日（水）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EZDdrOVlpVmx0MTZ0bExla1duZkl4dVYtU1p1UUlBUFdreml2RUZNeWZLTG5uUHhoeVRJOGFyQlYzVDhsNFYyY1A3QnVzTkFiWGJsRk5BbHI0U1lKYnhtcWZOM01NTGlLU09BOXJxcVhBUdIBd0FVX3lxTFB5LXNnY0pCWk1VMnZZWlI3c0JUcTJyMUFsc2FJU0kyZ296RTltV2pvR3pWNlNsaWRwVEk1QmVZdjB0amlSYjZoQTF0WXpyOFhsNnVrbUlIdDRZMkdUNXFxNDJoNkZSZnV5WGtwVjlVeFBiOWQxTFEw?oc=5",
-      "date": "Tue, 22 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "１２月２１日（月）【高知県 交通取締情報】午前・午後 各警察署別一覧 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uWUsxRGtZWHN5T1FWMTVPcE5ySEEtT0RYR25OUUR0cGhRek1jVnZRNE81QWhtRk5zWTJSVElhTkRseVJtLXJpbDltbDlaT3BINHViMWlFYWdnUzQ?oc=5",
-      "date": "Sun, 20 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "自転車ルール…漫画に 福島・会津若松署制作、青切符の違反具体例紹介（福島民友新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZWRKbnd0V0tBdk5fektObzljdFFxSDl1X1dSOGYtRFZfQ3BKOHE4WkpfMmt2UWRGdTk3REwyZDFoRWQ2a1cyMzUtWFRudS1ucUY1SEM3RllnOGpoSzFlLWc4Vm1QcURKcFVnM1BTc0RVZDlTNHlLUFhHWkRxak0?oc=5",
-      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "12月23日（水）【熊本県 交通取締情報 午前・午後・夜間】携帯電話・シートベルトなど",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSUxNQzhoVElpaExDU0RRRlRGbWdBNGFUbHRFdlRwQTRMdU1oakZUR19vS0xLcWZEQTlNaXZFbVczLUx0VlZUcXNNa1J1dEtQbFJTTFVqOHlSR3RIaFRfVzdvdnA0aDNKeHFlV2M2NNIBdEFVX3lxTFBoRnlnS3ZrZG14RHl6MzJPTHlZTmFLX2Fic1FaWFZyYzNpaEJ2cE9OQ0dadW9wekVqbFlaZkoyTkp1S2JXVkNUUmFybVM0c1JONVBXLTFnbzE1bDJnWVdWU0tfd284OHcxcENvZ25scmNZV1Z3?oc=5",
-      "date": "Tue, 22 Dec 2026 20:05:20 GMT"
-    }
-  ],
+  "enforcement_news": [],
   "accident_news": [
     {
       "title": "白河市の市道で酒気帯び運転か 27歳の女を現行犯逮捕 交通事故の通報で発覚 福島",
@@ -102,14 +76,14 @@
       "date": "Thu, 17 Dec 2026 08:27:00 GMT"
     },
     {
-      "title": "【交通事故】福島市",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FMmx0RU8xSjJUZU90UFJEN2ZPUnE3cW9NMHA5X3NSTjBQMjJuZlNUdUhkRElzdlBXNFZhZUZNWmVrdDl5WjY0Q1lUX3d0WGs?oc=5",
-      "date": "Sat, 19 Dec 2026 00:09:00 GMT"
-    },
-    {
       "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委:福島ニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KeU16bVNEeGpabUdra3J1bDN0X1NoMUNyM1BPbG8yMWtFekhxNkduS1l0STBpU256WTU5dnpFWGc0ZWdDR1BXTjRrUXBlNVYwRWcxYV9MZ1czalN3dzc2ZEdDRDRDVG9o?oc=5",
       "date": "Wed, 09 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "【交通事故】福島市",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FMmx0RU8xSjJUZU90UFJEN2ZPUnE3cW9NMHA5X3NSTjBQMjJuZlNUdUhkRElzdlBXNFZhZUZNWmVrdDl5WjY0Q1lUX3d0WGs?oc=5",
+      "date": "Sat, 19 Dec 2026 00:09:00 GMT"
     },
     {
       "title": "高速道路のバス事故想定、福島交通などが訓練 軽井沢バス事故受け毎年実施 福島（TUFテレビユー福島）",

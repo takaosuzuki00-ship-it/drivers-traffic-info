@@ -1,83 +1,73 @@
 {
-  "generated_at": "2026-12-23T21:04:31.605714",
+  "generated_at": "2026-12-24T00:02:14.728538",
   "pref": "新潟県",
   "region": "中部地方",
   "capital": "新潟",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 8.6,
-    "temp_max": 12.6,
-    "temp_min": 5.2,
-    "precip_prob_max": 16,
-    "precip_sum": 0.1,
-    "wind_speed": 13.5,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 7.6,
+    "temp_max": 12.9,
+    "temp_min": 6.9,
+    "precip_prob_max": 100,
+    "precip_sum": 1.3,
+    "wind_speed": 16.7,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 5.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 10
+        "temp": 7.6,
+        "weather": "曇り",
+        "precip_prob": 12
       },
       {
         "time": "03:00",
-        "temp": 5.4,
-        "weather": "晴れ",
-        "precip_prob": 10
+        "temp": 7.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 57
       },
       {
         "time": "06:00",
-        "temp": 5.2,
-        "weather": "晴れ",
-        "precip_prob": 16
+        "temp": 7.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 33
       },
       {
         "time": "09:00",
-        "temp": 6.2,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 12.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 10.6,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 11.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 51
       },
       {
         "time": "15:00",
-        "temp": 12.3,
-        "weather": "曇り",
-        "precip_prob": 2
+        "temp": 9.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 53
       },
       {
         "time": "18:00",
-        "temp": 9.8,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 8.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
       },
       {
         "time": "21:00",
-        "temp": 8.6,
-        "weather": "晴れ時々曇",
+        "temp": 7.5,
+        "weather": "晴れ",
         "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "12月20日（日）【熊本県 交通取締情報 午前・午後・夜間】自転車・交差点違反",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsbVdaTV9nMHVXREFyT1RPZDExa0xPdWp1T2dEUUhwYzdFNTBEMkYyWGw3cUk4SXM4RzFQdlpKckdGc0xUUl9PSTRyNHVqNkc5TG1sWHdDMmZpTWgwYnNXRUJ3MWZGSGlzc3B3ZHFPONIBdEFVX3lxTFBNUUxpZ1hXNFBIOWVwaHNqZzNDc0t3aC0zQmFtb3lJekhzeXBERjNTdU0tUS1vR1hZQ01Ud3RfN2RiS2ZibU5PZ3cwVWt0MGR3em1keXlGWDlLcG5OeVM3b2V5M2FjNnNJbXJQR19OV1FxR0Zi?oc=5",
-      "date": "Sat, 19 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "新潟県警、21日に可搬型オービスで速度違反取り締まり 県内高速道",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wN1dGOXJMTVFZQ3VKbFVxYm1SUTY4c2xMTm12MVNTZEUyWlZRMmo0QnBTUW81Y1ByYzI1eUFvWFc1MHEzcUotcWFXYW1WYXE1dXhnZHd5VjN0MzhMcHc?oc=5",
-      "date": "Thu, 19 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "速度違反の取り締まりに新兵器「可搬式の自動取締装置」夏の交通事故防止運動【新潟・佐渡市】",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPT0FlTFVzM3VJNXhTMFZ0UEdjUDl6XzZTX2ZCVDB3N1lpaEl3T1ZKNVBXdkZ6MmZmWGx5WHhoSnlERF93cGRVRWUzaVYyb0ZyZWpfeHprUXhjU0QxVmE2REFOU2VQZ3NfWnNVYkNGcFZTbHZWSkNrRXZDbmEyUE1hZ1FIbXV0V1dhTmRDQkpUWktYYkZNZUlMR2xNZmRzWjF1WERGR0thNUpac0J6clZNdW1sSzNmY3JrV3JUMF9lVGlDd1d6VDNfeGJYT2F0d0tQLXpEaDhnWmtEb18wMS02MUdrMGxGZ3dPVUx3c2hUMmhZSWUxVTdzdU15bHlld3Z2NEhURG1wSW1ad05GckRMLUtmVzRieFZMMEU0QW5UVERBTk8tMGtZYTg1VjRWYWRmSmowbm5LTEZ6YzU1Q2JOalI4UzhJc1puS3lENWNKdw?oc=5",
-      "date": "Mon, 27 Jul 2026 07:00:00 GMT"
+      "title": "12月20日（日）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNVlpvaVlpaldnMGVBYjVjem13amF3NmRWeDZFcEhFNHZtcldhdzRudTlkVjhkXzRHSG1aQVNOWXZFWkg4ODlJamRqQm8ycE5jcnRxenJKTlYzVWl4bS1sNE5DUVB0cUpzZ2Fka2Zn?oc=5",
+      "date": "Sat, 19 Dec 2026 20:14:09 GMT"
     },
     {
       "title": "［交通取り締まり情報・新潟］飲酒、横断歩行者妨害…3月の交通違反「公開取り締まり」",
@@ -85,9 +75,19 @@
       "date": "Sun, 01 Mar 2026 08:00:00 GMT"
     },
     {
-      "title": "警察の検問中に車を急発進させ逃走 無免許運転の疑いで会社員の26歳男を逮捕《新潟》",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZnlCYjlQNlE4WkpvMWRDcDlJeFctTVNGOUZOMmwySVBzU0w1cVNfclhKQjI1LWNSbVJ1ZTB5M2xVbklIX1BmWFBZUk9EMU44S25KanV6SnpRdEpTQ2pWT1ZxbzJVTmg0YTBVcXJzQnFBamE2SllXcXBOeXZQM0lZVTNxbk5lWnFh?oc=5",
-      "date": "Sun, 20 Dec 2026 05:02:00 GMT"
+      "title": "速度違反の取り締まりに新兵器「可搬式の自動取締装置」夏の交通事故防止運動【新潟・佐渡市】",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPT0FlTFVzM3VJNXhTMFZ0UEdjUDl6XzZTX2ZCVDB3N1lpaEl3T1ZKNVBXdkZ6MmZmWGx5WHhoSnlERF93cGRVRWUzaVYyb0ZyZWpfeHprUXhjU0QxVmE2REFOU2VQZ3NfWnNVYkNGcFZTbHZWSkNrRXZDbmEyUE1hZ1FIbXV0V1dhTmRDQkpUWktYYkZNZUlMR2xNZmRzWjF1WERGR0thNUpac0J6clZNdW1sSzNmY3JrV3JUMF9lVGlDd1d6VDNfeGJYT2F0d0tQLXpEaDhnWmtEb18wMS02MUdrMGxGZ3dPVUx3c2hUMmhZSWUxVTdzdU15bHlld3Z2NEhURG1wSW1ad05GckRMLUtmVzRieFZMMEU0QW5UVERBTk8tMGtZYTg1VjRWYWRmSmowbm5LTEZ6YzU1Q2JOalI4UzhJc1puS3lENWNKdw?oc=5",
+      "date": "Mon, 27 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "12月21日（月）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tOWFkOXpfMmFTOG1aVFpDQXdsVENZeTEySk5fZ2h2Wm5yZDExS05waE1ZZzBDanlfeFFaUVZ5TjgyV0lfNVpQTjJxNXFORldqa3ZqRXJmZmdqZnZzNVNHakNyeG5nVnlkUkQyU2t3?oc=5",
+      "date": "Sun, 20 Dec 2026 20:14:28 GMT"
+    },
+    {
+      "title": "新潟県警、21日に可搬型オービスで速度違反取り締まり 県内高速道",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wN1dGOXJMTVFZQ3VKbFVxYm1SUTY4c2xMTm12MVNTZEUyWlZRMmo0QnBTUW81Y1ByYzI1eUFvWFc1MHEzcUotcWFXYW1WYXE1dXhnZHd5VjN0MzhMcHc?oc=5",
+      "date": "Thu, 19 Nov 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -102,14 +102,14 @@
       "date": "Wed, 23 Dec 2026 09:01:00 GMT"
     },
     {
-      "title": "新潟市教委が60代男性講師の懲戒処分を発表 退勤時に交通事故を起こし被害者に重傷負わせる《新潟》",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8taWNhRXRVOU1NOGh2bWZ2WmcwWm9FUWdvTS1JWDRmVlJKdEhFUndUMW1SYWVicndwR1E3OGhoaFZyWWRSY3duZFJ5YmJrcVlQaVdWQlNrM0xUb0h6YXJ4VjJFZFBKcFVLYzgxamN3?oc=5",
-      "date": "Wed, 23 Dec 2026 09:02:15 GMT"
-    },
-    {
       "title": "国道でトラックと正面衝突する事故で発覚 酒気帯び運転の疑い 乗用車を運転していた自称・会社員の50歳男を現行犯逮捕《新潟》（2026年12月21日掲載）｜TeNY NEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLTIzVWRZZjgxWkU5UFBtVDA4bHJzR0p2WjlPUl9IZXpBY1lYYXk4WGllQ1lYZjh5cWdERVNXTTNNc29GczhMZ2lGRnc4UjNtWERyNlp2WWxSTnJWM19DZy1JTDkydXBMaXo3VEE5MWk3ZHA4MFQ5RS00ZjZJSldBa2RmYjZiaWZI?oc=5",
       "date": "Mon, 21 Dec 2026 11:15:00 GMT"
+    },
+    {
+      "title": "新潟市教委が60代男性講師の懲戒処分を発表 退勤時に交通事故を起こし被害者に重傷負わせる《新潟》",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8taWNhRXRVOU1NOGh2bWZ2WmcwWm9FUWdvTS1JWDRmVlJKdEhFUndUMW1SYWVicndwR1E3OGhoaFZyWWRSY3duZFJ5YmJrcVlQaVdWQlNrM0xUb0h6YXJ4VjJFZFBKcFVLYzgxamN3?oc=5",
+      "date": "Wed, 23 Dec 2026 09:02:15 GMT"
     },
     {
       "title": "【道路交通情報】国道8号・桜木ICで交通事故、黒埼方向で車線減少",
