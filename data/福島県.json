@@ -1,45 +1,45 @@
 {
-  "generated_at": "2026-12-24T00:01:26.965546",
+  "generated_at": "2026-12-24T03:01:44.500771",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 5.0,
+    "temp_now": 6.2,
     "temp_max": 13.4,
-    "temp_min": 3.3,
+    "temp_min": 3.5,
     "precip_prob_max": 51,
-    "precip_sum": 0.1,
-    "wind_speed": 2.5,
+    "precip_sum": 0.3,
+    "wind_speed": 5.0,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 5.0,
+        "temp": 5.6,
         "weather": "曇り",
         "precip_prob": 2
       },
       {
         "time": "03:00",
-        "temp": 5.6,
+        "temp": 6.2,
         "weather": "曇り",
         "precip_prob": 51
       },
       {
         "time": "06:00",
-        "temp": 5.1,
+        "temp": 5.2,
         "weather": "曇り",
         "precip_prob": 24
       },
       {
         "time": "09:00",
-        "temp": 7.1,
-        "weather": "晴れ",
+        "temp": 6.8,
+        "weather": "晴れ時々曇",
         "precip_prob": 2
       },
       {
         "time": "12:00",
-        "temp": 13.3,
+        "temp": 13.4,
         "weather": "快晴",
         "precip_prob": 12
       },
@@ -63,7 +63,33 @@
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "国道４号で夜間検問実施 須賀川署",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUWlWdlVEelhiRWFYdWNfRFdPYkRfMmhsalVCZC1UcXM1cXpvUmo4QkZPd0FRZkJzajBtdjE5dkRxbnVkUW1sdjJUV2Z1dEU?oc=5",
+      "date": "Thu, 23 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "飲酒運転根絶へ厳罰化 県警が検問強化し撲滅目指す 福島（2026年8月5日掲載）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTENMZVZnN2tFSk1vWFNtVzVFYm5FbDBoTXI1RWl3YTBxUDBVbVpteHd4MXI4aFh0TG9MNF9sTUR4Q2M1M20tMEJlaXlUSHZLNUo1TkpYWUV3dTdMS3VhOVdIWnRURF9oYm16VFZRWG14dWZKZVpvcDFXbU5qRlU?oc=5",
+      "date": "Wed, 05 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "飲酒運転根絶へ 石川署が夜間検問",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIemJvTTRyblN5c0NHUW9mRHdNdVZKRjFoZDV1NkNZS2ExamVNNVJYSUxwSFc0TTZER2E5Z2x1X0pzYjVGRmNwQld2SQ?oc=5",
+      "date": "Tue, 29 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "松明通りで夜間検問実施 須賀川署",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9LSElLUmoweGJfR3pHNEN2bDE0U3pRVTNGWGVDbGtUS0l2Rk1Lb09tOEdrak9nWUNJMEJEMGlSTzZhUThQV3QxbXBTemdndGM?oc=5",
+      "date": "Wed, 07 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "2019年も自動速度違反取締装置、オービス大量撤去の嵐が吹き荒れる？ なんと、上四半期だけで15機が消えた！【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3eVZBaE5zREd0NGswbjcydzRPazZzUVJPSmNPWG50Z0QtQkZ3ekxSNFJUZGItWTBkYndSamFleDVmcU42dTlkT3lzQXRobEgtc3lUVl9aR1ZSVE44RzNESVFVSlo?oc=5",
+      "date": "Sat, 30 Mar 2019 07:00:00 GMT"
+    }
+  ],
   "accident_news": [
     {
       "title": "白河市の市道で酒気帯び運転か 27歳の女を現行犯逮捕 交通事故の通報で発覚 福島",
@@ -86,9 +112,9 @@
       "date": "Sat, 19 Dec 2026 00:09:00 GMT"
     },
     {
-      "title": "高速道路のバス事故想定、福島交通などが訓練 軽井沢バス事故受け毎年実施 福島（TUFテレビユー福島）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jMmpWeFBfRTNpNzdCUlFhZTR6WlpHUTB2Y1dJbzVraUlVUG1aZHBXUm4wMkU4eUN3T1QzaHZOdzBmNlBoZE10RDZ3bXJmYm9uSmw4Y1NqQ0REM3hmczQ1UHZjSnZDczNNd1NiRHY4NFNaTVJ4MjAyc1NwbFlLWjA?oc=5",
-      "date": "Thu, 17 Dec 2026 08:28:14 GMT"
+      "title": "福島県内で死亡事故相次ぐ いわきで車と衝突の自転車女性・東北道追突で80代男性",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Cd0YtMzdXS1VmeVJULXQtLXZEdXJ0M0NINlZkSkRiSjc5Y1ZqTUNHUk1EeXMwWDkzQVAyVWFBdkxaV3hqZkdPN2JhMlpaMkpjNDBnMVFR?oc=5",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [
