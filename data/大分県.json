@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T15:08:13.926677",
+  "generated_at": "2026-12-24T18:10:32.752660",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 14.1,
-    "temp_max": 14.1,
-    "temp_min": 10.0,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 13.0,
+    "temp_max": 13.7,
+    "temp_min": 10.5,
     "precip_prob_max": 29,
-    "precip_sum": 0.3,
-    "wind_speed": 13.7,
+    "precip_sum": 0,
+    "wind_speed": 8.7,
     "hourly": [
       {
         "time": "00:00",
@@ -39,14 +39,14 @@
       },
       {
         "time": "12:00",
-        "temp": 13.4,
-        "weather": "快晴",
+        "temp": 13.2,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 14.1,
-        "weather": "晴れ",
+        "temp": 13.6,
+        "weather": "晴れ時々曇",
         "precip_prob": 2
       },
       {
@@ -58,7 +58,7 @@
       {
         "time": "21:00",
         "temp": 12.4,
-        "weather": "晴れ",
+        "weather": "晴れ時々曇",
         "precip_prob": 20
       }
     ]
