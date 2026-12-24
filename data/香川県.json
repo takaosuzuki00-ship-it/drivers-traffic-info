@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-25T03:07:06.363049",
+  "generated_at": "2026-12-25T06:05:01.893789",
   "pref": "香川県",
   "region": "四国地方",
   "capital": "高松",
-  "weather": {},
+  "weather": {
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 9.6,
+    "temp_max": 12.2,
+    "temp_min": 6.9,
+    "precip_prob_max": 100,
+    "precip_sum": 29.9,
+    "wind_speed": 4.3,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 10.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 10.5,
+        "weather": "弱い雨",
+        "precip_prob": 24
+      },
+      {
+        "time": "06:00",
+        "temp": 9.6,
+        "weather": "雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 10.2,
+        "weather": "雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 9.1,
+        "weather": "弱い雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 10.7,
+        "weather": "晴れ",
+        "precip_prob": 69
+      },
+      {
+        "time": "18:00",
+        "temp": 12.2,
+        "weather": "曇り",
+        "precip_prob": 45
+      },
+      {
+        "time": "21:00",
+        "temp": 9.3,
+        "weather": "快晴",
+        "precip_prob": 45
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "交通指導取締り情報 11月6日（金曜日)",
@@ -21,14 +80,14 @@
       "date": "Fri, 10 Jul 2026 07:37:30 GMT"
     },
     {
-      "title": "違反したら一発免停も 「生活道路」での自動車の法定速度が60キロから30キロに引き下げ その「生活道路」とは？【岡山】",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CZGptMHNwZXVfLW4yX211MEZBSVBOMmptamRmTno3MWVrTE5Nb1c3czk1aGpEUFNxNEtodUQxSmZBSWQ2WXlmanhoemhwcTJWYjUwRWxBbmhOSW4tUk0xNW1kUTdfU3M?oc=5",
-      "date": "Tue, 01 Sep 2026 07:00:00 GMT"
+      "title": "12月21日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”多数",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xbmlEWkMzaFB6WWc0Yy1GR2RMbVhPazdKR0gyTVlCU005YTVVTjA0SnJKZXRkbzZseWFkMmh4RXI5dXJTZ0dianRMSGpRNnV1andkT1Rjc0NYbDNwWlBR?oc=5",
+      "date": "Sun, 20 Dec 2026 20:02:00 GMT"
     },
     {
-      "title": "電動キックボードなどが分類される特定小型原動機付自転車で交通違反 香川県で初めて【香川】",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUTHcwNDZ3NnFnZW9kcjZSX21jcTJyOWNkazdPRUpwZmZmNFpzMGY5UWhoeFl1YTRsMW1Nc2l2UUNxY0VZSURBOUVmYVA5djREaWhqc2JrNGx3MjN3NF9oLUFPbzEtdw?oc=5",
-      "date": "Tue, 30 Jan 2024 08:00:00 GMT"
+      "title": "香川県警が一斉検問で交通安全呼びかけ 危険運転の数値基準導入受け [香川県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51ZG93cmZJT1FOMUxjQWRiaHNra1RNTW1VUU5KSldreTJXcTRnOUQ0OXMwSlIyemtWSGF1R3lLMDMzcnNqclpzNk05d3UycVBrOWQxY2hBd0lIcEY2M05uZFBVaWJBdUk?oc=5",
+      "date": "Wed, 29 Jul 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [

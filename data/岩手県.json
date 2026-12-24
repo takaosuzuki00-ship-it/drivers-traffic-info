@@ -1,19 +1,83 @@
 {
-  "generated_at": "2026-12-25T03:03:55.654003",
+  "generated_at": "2026-12-25T06:01:35.975200",
   "pref": "岩手県",
   "region": "東北地方",
   "capital": "盛岡",
-  "weather": {},
+  "weather": {
+    "code": 75,
+    "weather": "強い雪",
+    "temp_now": -2.2,
+    "temp_max": 0.3,
+    "temp_min": -2.7,
+    "precip_prob_max": 100,
+    "precip_sum": 19.7,
+    "wind_speed": 3.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -0.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": -2.6,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": -2.2,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": -0.9,
+        "weather": "曇り",
+        "precip_prob": 6
+      },
+      {
+        "time": "12:00",
+        "temp": -1.0,
+        "weather": "雪",
+        "precip_prob": 53
+      },
+      {
+        "time": "15:00",
+        "temp": -0.8,
+        "weather": "強い雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "18:00",
+        "temp": -0.3,
+        "weather": "強い雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "21:00",
+        "temp": -0.2,
+        "weather": "雪",
+        "precip_prob": 96
+      }
+    ]
+  },
   "enforcement_news": [
+    {
+      "title": "12月25日（金）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OUHlPTlFsUjZRLU4yQ0hhdXB4ZzM1dk5SMEpfcnA4LXdhRmw4LXkxSWl6VHE3MU51V0Q4TTVnamhFZEFMN3FnVHA3Q1J0ZVVOcTVkU01RVjZpWE9CSmcwUEREd0h2VWRSY2lPdFhac9IBdEFVX3lxTE5rVDYxR2hfR0NqemlKMWFvNWRZd2g5T3R5dnRWRjVBbGtHOWFyUl9PQVJkZjNaWXpOdUstMnJ6QldWd2RNVlF6TXFldXNpM0pYUlh2Yi1uMjByNXFWTzRYWi1yTG5KeXVuSWdDaXNfQlhxdzhV?oc=5",
+      "date": "Thu, 24 Dec 2026 20:06:40 GMT"
+    },
     {
       "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82TW9UTjNLRUpTREFTRVUzV0tCd0xYQ25wWkpPM290MDRQU2lDODdKMTRNaFFmRUZKWlBXRWRUbXlvNnUwRnM0bWZ4TTk1TGt3S1VoYUM5SQ?oc=5",
       "date": "Tue, 22 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "12月24日（木）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rV2tpbDFtUmFra2ZVaV9sQU82WHNDUGl6dlFPSE5NLW84SExHVzlUbl9jZ1c5T3V1VWUya3FXcGxBeWNFZDNYakZvY0tMWXZWbnJBSVN0OTZPLUN3bnpxU2dIeTMwbEZFeHpOcXB6Q1RSQW1HWmk4cEdDRDVVSkE?oc=5",
-      "date": "Wed, 23 Dec 2026 12:33:15 GMT"
+      "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBtUlp5amNjWW04S2Q1eUJGRUZqQkFyQlkzUm53b3hjcWpTMGpXcUVNa0QwdDdmUml6S1NaZUt5S29tSjZudFZwZ00yTFZKSmNlQ0IwS3ZENjRhdDQxM0JPcnQtd2JEbDRFYUgzOGpBVTBHMklSNjZ2N1FvUTJtSXM?oc=5",
+      "date": "Tue, 22 Dec 2026 20:00:34 GMT"
     },
     {
       "title": "12月24日（木）【岩手県】 日中・夜間の交通取締情報",
@@ -21,14 +85,9 @@
       "date": "Wed, 23 Dec 2026 20:14:11 GMT"
     },
     {
-      "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMblN0NkpFZW1MM2RhNC04UjFDWVkwdXFaNE5VbDN1TlJidzhPd0ZxY1hTRlRRWlFGZjh3bWpMUGRGMkZDbktkOEJFcEEzWGZJLXZsaFJLQmh2RTM5VG1IMXFUWjJnZGFPbHVpb083WdIBdEFVX3lxTE1RblVrdEIwNnZrTUxDSFNrbWltMTV5TU9Na0syVWstZElxR2NhNXNGc2oxMjU3LTJodHRwck1OLVMySGQ0U1I4LUI0RldVS0xvVHBNd3oya3VMdElZaHBPSGt4TUZqUHAzbmU3a1pKbXcwTVVf?oc=5",
-      "date": "Tue, 22 Dec 2026 20:07:55 GMT"
-    },
-    {
-      "title": "12月22日（火）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MWFpNZDhtYnRLSVdlSXJ4TjFhTk9ISjU3TzN0clBOdlpBZWZha0J5bzlNcmZqdmJfaUxWQWw5LVdxSXRHR1NScFhENHhWSUZvajNjS1ktYw?oc=5",
-      "date": "Mon, 21 Dec 2026 20:00:00 GMT"
+      "title": "12月22日（火）【岩手県】 日中・夜間の交通取締情報（IBC岩手放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBRG9JUGFQSUh2U3l4NmdpdDVYUmNkRG8xbFd4T1IxV3JuM2RFNFhfRG12TVhENFk4NVU4OW16TkxhbUNoVTNHZnlhYTIyQmp0bkEtWnN2WEZJV05XVUYzQVY5NGdOeXhYTmltQlQ3ZzNVSkw5d285SW5DblY4X2s?oc=5",
+      "date": "Mon, 21 Dec 2026 20:00:32 GMT"
     }
   ],
   "accident_news": [
