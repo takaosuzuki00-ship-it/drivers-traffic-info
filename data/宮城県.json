@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-24T21:04:01.478397",
+  "generated_at": "2026-12-25T00:01:55.337636",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 3.2,
-    "temp_max": 11.0,
-    "temp_min": 2.4,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 2.3,
+    "temp_max": 2.4,
+    "temp_min": 0.3,
     "precip_prob_max": 100,
-    "precip_sum": 0.2,
-    "wind_speed": 2.9,
+    "precip_sum": 14.9,
+    "wind_speed": 3.8,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 4.1,
-        "weather": "曇り",
+        "temp": 2.3,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 4.5,
+        "temp": 1.4,
         "weather": "曇り",
-        "precip_prob": 8
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 4.7,
+        "temp": 1.2,
         "weather": "曇り",
-        "precip_prob": 49
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 6.3,
-        "weather": "晴れ",
-        "precip_prob": 14
+        "temp": 1.3,
+        "weather": "曇り",
+        "precip_prob": 29
       },
       {
         "time": "12:00",
-        "temp": 10.9,
-        "weather": "快晴",
-        "precip_prob": 98
+        "temp": 0.4,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 8.2,
-        "weather": "快晴",
-        "precip_prob": 78
+        "temp": 0.4,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 5.9,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 0.5,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": 3.2,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 1.1,
+        "weather": "晴れ",
+        "precip_prob": 61
       }
     ]
   },

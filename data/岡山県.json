@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-24T21:08:43.703694",
+  "generated_at": "2026-12-25T00:04:28.115413",
   "pref": "岡山県",
   "region": "中国地方",
   "capital": "岡山",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 8.0,
-    "temp_max": 13.3,
-    "temp_min": 4.3,
-    "precip_prob_max": 35,
-    "precip_sum": 0,
-    "wind_speed": 3.8,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 7.1,
+    "temp_max": 10.2,
+    "temp_min": 5.4,
+    "precip_prob_max": 100,
+    "precip_sum": 20.2,
+    "wind_speed": 3.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 7.0,
+        "temp": 7.1,
         "weather": "曇り",
-        "precip_prob": 35
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 5.9,
-        "weather": "曇り",
-        "precip_prob": 0
+        "temp": 6.8,
+        "weather": "強い霧雨",
+        "precip_prob": 57
       },
       {
         "time": "06:00",
-        "temp": 4.9,
-        "weather": "曇り",
-        "precip_prob": 0
+        "temp": 6.4,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 6.2,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 6.6,
+        "weather": "雨",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 12.1,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 7.6,
+        "weather": "霧雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 12.5,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 9.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 51
       },
       {
         "time": "18:00",
-        "temp": 10.0,
-        "weather": "晴れ",
+        "temp": 9.9,
+        "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 8.0,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 7.9,
+        "weather": "快晴",
+        "precip_prob": 2
       }
     ]
   },

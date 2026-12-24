@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-24T21:06:02.755024",
+  "generated_at": "2026-12-25T00:03:11.348532",
   "pref": "石川県",
   "region": "中部地方",
   "capital": "金沢",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 7.9,
-    "temp_max": 12.8,
-    "temp_min": 6.5,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 6.2,
+    "temp_max": 11.4,
+    "temp_min": 5.5,
     "precip_prob_max": 100,
-    "precip_sum": 1.4,
-    "wind_speed": 9.0,
+    "precip_sum": 13.6,
+    "wind_speed": 9.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 8.7,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 6.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 9.4,
+        "temp": 5.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 92
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 10.6,
+        "temp": 5.8,
         "weather": "曇り",
-        "precip_prob": 14
+        "precip_prob": 53
       },
       {
         "time": "09:00",
-        "temp": 12.2,
-        "weather": "晴れ時々曇",
-        "precip_prob": 92
+        "temp": 5.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 12.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 88
+        "temp": 5.9,
+        "weather": "弱い雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 11.0,
-        "weather": "晴れ時々曇",
-        "precip_prob": 96
+        "temp": 7.0,
+        "weather": "曇り",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 9.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 25
+        "temp": 9.4,
+        "weather": "強い霧雨",
+        "precip_prob": 86
       },
       {
         "time": "21:00",
-        "temp": 7.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 10.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       }
     ]
   },

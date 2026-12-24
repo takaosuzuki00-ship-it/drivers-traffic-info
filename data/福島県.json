@@ -1,69 +1,74 @@
 {
-  "generated_at": "2026-12-24T21:04:32.490405",
+  "generated_at": "2026-12-25T00:02:12.081261",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 4.8,
-    "temp_max": 12.8,
-    "temp_min": 3.0,
-    "precip_prob_max": 90,
-    "precip_sum": 0.6,
-    "wind_speed": 6.0,
+    "code": 63,
+    "weather": "雨",
+    "temp_now": 2.4,
+    "temp_max": 2.4,
+    "temp_min": 0.4,
+    "precip_prob_max": 100,
+    "precip_sum": 24.6,
+    "wind_speed": 2.4,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 4.8,
-        "weather": "曇り",
-        "precip_prob": 6
+        "temp": 2.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 5.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 24
+        "temp": 1.8,
+        "weather": "曇り",
+        "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 5.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 57
+        "temp": 1.5,
+        "weather": "曇り",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 6.9,
-        "weather": "晴れ",
-        "precip_prob": 2
+        "temp": 1.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 92
       },
       {
         "time": "12:00",
-        "temp": 12.7,
-        "weather": "快晴",
-        "precip_prob": 31
+        "temp": 0.9,
+        "weather": "雨",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 8.3,
-        "weather": "弱い霧雨",
-        "precip_prob": 90
+        "temp": 0.9,
+        "weather": "雨",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 6.4,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 0.9,
+        "weather": "霧雨",
+        "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": 4.8,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 0.6,
+        "weather": "晴れ",
+        "precip_prob": 22
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "１２月２２日（火）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE54YkF6SmJlZ2trTTVHOUhHeXNMd3M4anB1STdHNldZVEVpeGZlcnRFR1cwSnRaYVVlbkhyRWhEenpaTWpuaEVZYm42VE9FY09pWVEyYmZsdw?oc=5",
+      "date": "Mon, 21 Dec 2026 20:00:00 GMT"
+    },
     {
       "title": "１２月２４日（木）【高知県 交通取締情報】午前・午後　各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TT05nSXJGQXBIVVZKa0pYNFNWQzl0cE0xUUtodjFNOGRGc2kwejluTnpfVG5UVHd3Vk1ZUXFWRkFUeTVVenQxRXB5T3ZrTGxpb2lmT2w3b3J6MXM3TEhqdkt2Ry1rSHFGdWVoeTh5OTV4QdIBd0FVX3lxTE5uS3VqTlJsOWpLc19JS3VKTWJqRi1qeWZTZ1pXc082ZklMXzFkbGNvaW9ZZHhac2JzZVJZc1Bkc05GbGk2SkcyY1RoU1N0ZFRkdElDbFQ5ZkN2VmVIQk9vRTJwa0FEYy02VFg0T0RIR0U1R0hMR1lF?oc=5",
@@ -75,26 +80,16 @@
       "date": "Mon, 14 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "朝の交通指導取締中に職務質問で発覚 酒気帯び運転の疑いで会社員の男(32)現行犯逮捕 福島・棚倉町",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwYlRkLVppQ1hHN3ZKVG0xVWJJU2JFSm5iNXRnaHR5WU5PYU5MbjNpSEtZYWZscExBM3haNDF3b0tmMkJZY19ZajhTU3BEOHdZZ2JDVGlkaktTcFk3SHhzcjl3dUdpdjQ?oc=5",
-      "date": "Fri, 06 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title": "12月24日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MYjBOc015c0FuS2lHeGRTQnZqYnh0N3FnMHVhaV84ZlpRNVY5V3NET1poelNZSEs5b2JqamJJSHgxWkFTMmxkUEt1dk54NVZQcnZta2dWeWRQWS1OZ2k1S0xiRDFnRlNHcVpWcTdBZ9IBdEFVX3lxTE9EZl9mcnRhVXpOSExCcUtNOXJSc0pQb1ZSX05YeTQxY3FUdDlET05RdWdsR0pYcXZMWWduT3Jtd1Vwd2tWVDZqSmpNaWpxbGloNTJqbUZfX2VxVV9VanAzR1M2eVFJcHNySjY2TmZYV29kcVdV?oc=5",
       "date": "Wed, 23 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "国道４号で夜間検問実施 須賀川署",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUWlWdlVEelhiRWFYdWNfRFdPYkRfMmhsalVCZC1UcXM1cXpvUmo4QkZPd0FRZkJzajBtdjE5dkRxbnVkUW1sdjJUV2Z1dEU?oc=5",
-      "date": "Thu, 23 Jul 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
     {
       "title": "乗用車が店舗外壁に衝突 80代女性が意識不明の重体＜福島県いわき市＞（福島テレビ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aZzgzUmpuLW5RWU4yd0FkQUhPNGMxMTF3UGJKazl5WEJ3ZTEwX3k3M0FCNWJZa0JtNTI5UkJXcXJtWUhQaG43a3YtaUhKcU9hRDVpa0NhRDFCVlZETVluVTlRR0swTFRXQWVuQlFhUE1KVTFvdUNjdkkzWkpmZjA?oc=5",
-      "date": "Thu, 24 Dec 2026 09:51:02 GMT"
+      "date": "Thu, 24 Dec 2026 06:22:01 GMT"
     },
     {
       "title": "【交通事故】二本松市",
@@ -102,19 +97,19 @@
       "date": "Thu, 24 Dec 2026 00:01:00 GMT"
     },
     {
-      "title": "白河市の市道で酒気帯び運転か 27歳の女を現行犯逮捕 交通事故の通報で発覚 福島",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1Eyc0I5RkgtN1ZBc196QzRDTnZxQ3l0NTFkcXBGRnU1TExNckRqaTRQd1VUNHBNaXRhYVJFbDBnOG9OeFhmU1o5UDJPX0xpOHJDbDJndE5DVkgwQV9HSnBld3RDY3ZNWm1lYkdUOFo4VTBvNmVTem9wMW9keXA4eEJ6VGNmTmc?oc=5",
-      "date": "Fri, 18 Dec 2026 03:03:00 GMT"
-    },
-    {
       "title": "交通事故多発７地点に対策 福島県道路環境整備技術調査委:福島ニュース",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KeU16bVNEeGpabUdra3J1bDN0X1NoMUNyM1BPbG8yMWtFekhxNkduS1l0STBpU256WTU5dnpFWGc0ZWdDR1BXTjRrUXBlNVYwRWcxYV9MZ1czalN3dzc2ZEdDRDRDVG9o?oc=5",
       "date": "Wed, 09 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "高速道路のバス事故想定、福島交通などが訓練 軽井沢バス事故受け毎年実施 福島",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5melpEU1hYQUU3SGozSEU5bll3aVAwdnh6R3A5UEZQdzV1cWtzN1lYN0ZhaG5VazFGUGVtWGw2NDFPYzI4RkJqMW9hbnJfQUdvNnljeGNhTDNiNEZzZ29r?oc=5",
-      "date": "Thu, 17 Dec 2026 08:27:00 GMT"
+      "title": "白河市の市道で酒気帯び運転か 27歳の女を現行犯逮捕 交通事故の通報で発覚 福島",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1Eyc0I5RkgtN1ZBc196QzRDTnZxQ3l0NTFkcXBGRnU1TExNckRqaTRQd1VUNHBNaXRhYVJFbDBnOG9OeFhmU1o5UDJPX0xpOHJDbDJndE5DVkgwQV9HSnBld3RDY3ZNWm1lYkdUOFo4VTBvNmVTem9wMW9keXA4eEJ6VGNmTmc?oc=5",
+      "date": "Fri, 18 Dec 2026 03:03:00 GMT"
+    },
+    {
+      "title": "福島県内で死亡事故相次ぐ いわきで車と衝突の自転車女性・東北道追突で80代男性",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Cd0YtMzdXS1VmeVJULXQtLXZEdXJ0M0NINlZkSkRiSjc5Y1ZqTUNHUk1EeXMwWDkzQVAyVWFBdkxaV3hqZkdPN2JhMlpaMkpjNDBnMVFR?oc=5",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [
