@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-24T09:03:02.321600",
+  "generated_at": "2026-12-24T12:04:37.271514",
   "pref": "富山県",
   "region": "中部地方",
   "capital": "富山",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 10.0,
-    "temp_max": 12.9,
+    "temp_now": 13.5,
+    "temp_max": 13.5,
     "temp_min": 6.9,
     "precip_prob_max": 100,
     "precip_sum": 3.9,
-    "wind_speed": 5.8,
+    "wind_speed": 9.0,
     "hourly": [
       {
         "time": "00:00",
@@ -27,39 +27,39 @@
       },
       {
         "time": "06:00",
-        "temp": 8.4,
-        "weather": "曇り",
-        "precip_prob": 4
+        "temp": 7.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 20
       },
       {
         "time": "09:00",
-        "temp": 10.0,
-        "weather": "晴れ",
-        "precip_prob": 37
+        "temp": 9.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 59
       },
       {
         "time": "12:00",
-        "temp": 12.8,
-        "weather": "晴れ時々曇",
-        "precip_prob": 18
+        "temp": 13.5,
+        "weather": "晴れ",
+        "precip_prob": 55
       },
       {
         "time": "15:00",
         "temp": 12.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 18
+        "weather": "曇り",
+        "precip_prob": 41
       },
       {
         "time": "18:00",
-        "temp": 9.8,
+        "temp": 9.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 14
+        "precip_prob": 24
       },
       {
         "time": "21:00",
-        "temp": 8.8,
+        "temp": 9.0,
         "weather": "曇り",
-        "precip_prob": 27
+        "precip_prob": 33
       }
     ]
   },
