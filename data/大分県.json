@@ -1,10 +1,79 @@
 {
-  "generated_at": "2026-12-26T03:05:35.247766",
+  "generated_at": "2026-12-26T06:05:52.200295",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
-  "weather": {},
+  "weather": {
+    "code": 1,
+    "weather": "晴れ",
+    "temp_now": 4.1,
+    "temp_max": 7.3,
+    "temp_min": 2.1,
+    "precip_prob_max": 4,
+    "precip_sum": 0,
+    "wind_speed": 30.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 7.3,
+        "weather": "快晴",
+        "precip_prob": 4
+      },
+      {
+        "time": "03:00",
+        "temp": 5.0,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 4.1,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 3.3,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 4.3,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 4.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 3.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 2.4,
+        "weather": "快晴",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
+    {
+      "title": "12月26日（土）【熊本県 交通取締情報 午前・午後・夜間】交差点違反",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjNzVwRWxpSU81cFc3RThhUld1WmZVTGZoaGpETTlkek10TW53NTA3X19ETGFtNFc5SVlmTUJMbWp3cGFSLWxBemdHaGZLVVNNLVNCMVpTcEtqYmZHTy0yejlNSGJxcVF5SGNwcmxR?oc=5",
+      "date": "Fri, 25 Dec 2026 20:06:08 GMT"
+    },
+    {
+      "title": "１２月２５日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BbktlNGNnUTdteDR3ckY2WjBVUVJjSmlzQmotTjg0YUppcFZtUlRyTE5YVVdrQ19Qa241Q2czQmM4d1ZaTHl6S0lXVWJZUDI1eEZfV3VISGlwQjY5dnRyaE1HTjdONVRO?oc=5",
+      "date": "Thu, 24 Dec 2026 20:00:00 GMT"
+    },
     {
       "title": "なぜ追い越し区間で？ 東九州道のオービス取り締まりにＳＮＳで反響 大分県警に狙いを聞く（ＯＡＢ大分朝日放送）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1OGRYcGd0RmVkMWtkWjNuQXBRaFpXR0tSZnkzWDJ6eC1FZmFwZ2FWSWk3dS1naVNlYUxJcjQwSWZjeGVTelVvZVBOUWVfQ1M2X2lLX3dlV0pPaE4wUndXVUc0UWpERWhhMl9HUmtTOTk5UlRTcF9aR09rS1cyUWs?oc=5",
@@ -16,19 +85,9 @@
       "date": "Mon, 21 Dec 2026 20:00:00 GMT"
     },
     {
-      "title": "12月24日（木）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FSm1DaHZCRElUYmR4U2ZuS205YmFMeXp4ZEN4UkdHaGZnLUV3aWk1c0NlaFNQOEhTYjROaTVHcTVNbnp4Y0E2b3M5TldzWFdxajV0NGZoel9vVDVqaEVxMTZDbUY0S3hYbF9KR0VR?oc=5",
-      "date": "Wed, 23 Dec 2026 20:14:11 GMT"
-    },
-    {
       "title": "県内での摘発ゼロ 生活道路30キロ引き下げから1か月 「出会い頭」事故は多発…安全確認を 大分",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hbFJRem11dExzUkF6REhKZ2lNVEdLOVQ1c3N2Z2NDMzhJUmNtUWZqcUVxTFc4S21JMndzNV9PbjVDcnFmNnR3c2NiVmt5RUpCNm5lSGFnYWZKbTRwRUcyTEtUWmZjXzA?oc=5",
       "date": "Wed, 14 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "れいわ・山本太郎代表、大分市の高速道を時速149キロで走行 速度超過で摘発…罰金9万円、90日の運転免許停止処分",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQbU8zaGYwbnFJWnoyWjlnYWpWQTFqV0ZOT1czUWZ2Vk4tUm5XTnEyWnRCTzdSbTZqNVB6M3JyWDVWUTRDaWVCczFMU2FzU1pFQW1qWDB3?oc=5",
-      "date": "Fri, 03 Jul 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
