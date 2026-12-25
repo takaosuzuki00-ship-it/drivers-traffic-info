@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T09:01:06.918261",
+  "generated_at": "2026-12-25T12:01:15.407830",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 0.6,
-    "temp_max": 5.7,
-    "temp_min": -0.6,
-    "precip_prob_max": 100,
-    "precip_sum": 0,
-    "wind_speed": 4.7,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 2.7,
+    "temp_max": 6.1,
+    "temp_min": -0.5,
+    "precip_prob_max": 99,
+    "precip_sum": 0.1,
+    "wind_speed": 4.0,
     "hourly": [
       {
         "time": "00:00",
@@ -27,43 +27,48 @@
       },
       {
         "time": "06:00",
-        "temp": -0.5,
+        "temp": -0.4,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 0.6,
-        "weather": "曇り",
-        "precip_prob": 16
+        "temp": 0.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 12
       },
       {
         "time": "12:00",
-        "temp": 2.4,
+        "temp": 2.7,
         "weather": "曇り",
-        "precip_prob": 4
+        "precip_prob": 20
       },
       {
         "time": "15:00",
-        "temp": 2.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 69
+        "temp": 2.5,
+        "weather": "曇り",
+        "precip_prob": 88
       },
       {
         "time": "18:00",
-        "temp": 1.1,
+        "temp": 1.9,
         "weather": "晴れ時々曇",
-        "precip_prob": 100
+        "precip_prob": 98
       },
       {
         "time": "21:00",
-        "temp": 2.6,
+        "temp": 2.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 98
+        "precip_prob": 73
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "12月25日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1waE10OTRUcF9Mb0puQmVrT2JUZ0wtbW9yLV9RYV9IOE01NWF1Tllxcl9teE1hTkhQdG5tdTdFRmtTZ01GUmFuczdERjNpYlpYeEk4MjFUQ091b1lJVkhNaXVVbDFXZ2IxVlpqZ3kwc9IBdEFVX3lxTE9CZFpIU0FYbWpaZUItZldKbVRzR21KbU1qMVM0aUJJdldVdTNhbUhCbjdTR2hjdEpOaEl5M0tRZmdnZEZkRHA4UExVNzBZRHN2cm04YlVoOE5LbFhINGxqOHllak8zb2Z1UVl5QkdWa2NSeHZw?oc=5",
+      "date": "Thu, 24 Dec 2026 20:02:00 GMT"
+    },
     {
       "title": "凶悪犯罪や飲酒運転に目を光らせパトロール強化 年末の特別警戒取締り 青森警察署",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlWWtaX2ZZcFowalUyVURVYlVGVGdBOUhDSVpnYWZIemFNNEJzekRaY1JRb1JDaWVEcVJtcUFZUjZaWGhXV3h0TExzTDdHa3owZnZhNFR5MG5OYkpqV0IwVXZWNTVkVmNVZGNLQ0VndktQS0F5cmMyejFBNll0VWc?oc=5",
@@ -78,11 +83,6 @@
       "title": "12月17日（木）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BRWE2RWMtMkU5RnUzU2cybFpvTFBuUWlpaTVaOGZOdDBFWGg3Z19TbjBscjgzYWdOLXRZdG1UNTBzdHlhUkNlRWpvSFVCWEdWV3U2c3NQX0NUdi1aY0tN?oc=5",
       "date": "Wed, 16 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "安全運転支援企画！ 紅葉狩りドライブのメッカ、東北自動車道のオービスはここが危ない!!【交通取締情報】",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VR2JIQ0Z4WEI2T3FNbnhrcGJ3T1RWd24wU2hTV0U3QXdjck9CYjhFdTlzRkdxcGVuNmVtc05rdHp6ekkwbV95S3dNZERfUQ?oc=5",
-      "date": "Thu, 11 Jun 2026 09:31:18 GMT"
     },
     {
       "title": "広域化犯罪へ 合同「検問」訓練 青森・岩手4警察署 初の取り組み（ABA青森朝日放送）",
@@ -102,19 +102,19 @@
       "date": "Thu, 17 Dec 2026 09:45:00 GMT"
     },
     {
-      "title": "急ブレーキ、急ハンドルは事故のもと 12月11日～20日は冬の交通安全県民運動 青森市で街頭キャンペーン",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXJDZVFWeTNJQVJyb0hfbkVmYk0yN1FueGcyRkZyMWpaLTlZaGM1REM1UzN3RHlTUlhlVXBRRDZ6elhHWEVsdzdQa01NUkc1OGM4T3FCdTVOOE5sZjZJRWYtQ0lNWEw4aXBYVzBZVTNmWkdtSVJxbnQwNnd1VXhHQU1kUnVmUzQ?oc=5",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "青森中央IC出入口付近の交差点で交通事故 55歳女性が重傷（ABA青森朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvY2NmTEVhX1Nya2pPVFh0S1RiQ3ZVUVVPWmZTUWhBeEI1Q2FiT2VRV2tZT3F4OGtxQ0pVTWJJUEJTQTFTRzVYQ0JQeHhwQy1GLS1VdEVzeDJaTk1EdktuN2NIV2M4Y3BSbS14MmgtanFLNmVfbXNyc1pKUGlqYkU?oc=5",
-      "date": "Fri, 18 Dec 2026 03:15:37 GMT"
+      "title": "裏切られた信頼と事故の教訓…相次ぐ公務員不祥事や重大事故に揺れた1年 青森の2026年「事件・事故」振り返る",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZFE3RlJjd0Vtb0UtRWN1ekhvVk96VzN3RTljMXRueHVjdFZHWk1MTkFUbm9waGl0a2FaZkg2dlEtSmdIUzVkdlYtMHU5RHQ1MWhUSGVVNExfbWl3VVFHcUFqNHl2N2dXRHN4RDhGSDk1OUpHNmN0QmJGRUllYzVMVUs1MUNoV00?oc=5",
+      "date": "Mon, 21 Dec 2026 11:07:00 GMT"
     },
     {
       "title": "急ブレーキ、急ハンドルは事故のもと 12月11日～20日は冬の交通安全県民運動 青森市で街頭キャンペーン",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBZVS1nUm54SmljTU5UYWtxV0F5LWxFdEVJUkhpM1VERlZNQ2NNUkRRYWJTMDZYQkNlTzRRWVg1Mi1XV255WFJxUllCUQ?oc=5",
       "date": "Wed, 09 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "青森中央IC出入口付近の交差点で交通事故 55歳女性が重傷（ABA青森朝日放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvY2NmTEVhX1Nya2pPVFh0S1RiQ3ZVUVVPWmZTUWhBeEI1Q2FiT2VRV2tZT3F4OGtxQ0pVTWJJUEJTQTFTRzVYQ0JQeHhwQy1GLS1VdEVzeDJaTk1EdktuN2NIV2M4Y3BSbS14MmgtanFLNmVfbXNyc1pKUGlqYkU?oc=5",
+      "date": "Fri, 18 Dec 2026 03:15:37 GMT"
     }
   ],
   "official_links": [
