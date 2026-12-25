@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-25T21:02:32.338150",
+  "generated_at": "2026-12-26T00:02:46.803555",
   "pref": "茨城県",
   "region": "関東地方",
   "capital": "水戸",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 4.5,
-    "temp_max": 7.8,
-    "temp_min": 3.5,
-    "precip_prob_max": 100,
-    "precip_sum": 18.1,
-    "wind_speed": 4.1,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 3.3,
+    "temp_max": 6.4,
+    "temp_min": -1.0,
+    "precip_prob_max": 41,
+    "precip_sum": 0,
+    "wind_speed": 6.0,
     "hourly": [
       {
         "time": "00:00",
+        "temp": 3.3,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
         "temp": 4.8,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
-        "time": "03:00",
-        "temp": 3.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
-      },
-      {
         "time": "06:00",
-        "temp": 4.5,
-        "weather": "曇り",
-        "precip_prob": 59
+        "temp": 5.0,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 5.4,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 4.9,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 7.8,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 6.3,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 6.5,
-        "weather": "強い霧雨",
-        "precip_prob": 100
+        "temp": 5.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 14
       },
       {
         "time": "18:00",
-        "temp": 6.1,
+        "temp": 2.3,
         "weather": "晴れ時々曇",
-        "precip_prob": 100
+        "precip_prob": 41
       },
       {
         "time": "21:00",
-        "temp": 4.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 0.5,
+        "weather": "晴れ",
+        "precip_prob": 12
       }
     ]
   },
@@ -97,24 +97,24 @@
       "date": "Fri, 25 Dec 2026 05:12:36 GMT"
     },
     {
-      "title": "逆走した車が他の車両と衝突、多重事故か 49歳男性死亡、茨城・土浦の国道",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Oa3RQRHNTeFlwZDFVSEFMSk1CY0ZRSWtpQTVsWndERUNRbFB2bGtxNDE2alpnLVJxOW5TSnB6WEVlSVh3SVdlWUFFTXFjdXVFM3BvR3hwcnI1b1ZWTmd1aHVORE84VEh2YWpaQ3ZaZURrTm96MlE?oc=5",
-      "date": "Thu, 24 Dec 2026 22:23:24 GMT"
-    },
-    {
       "title": "逆走ワゴン車が正面衝突し5台絡む事故 1人死亡 逆走男性は病死の可能性も 茨城・土浦市",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DTk13Z2NwUG5PeWZ0c0R4YjVvTXkzTzNfNGtxbFgzV25IbDg0MFpFTEZwRGxDRmwwWHlSTmo1ZWczZjRZY2ZNeTJHd3RBZDRPVzdtVXh1dUhyLTUyVGdlSTBNMjBqYXpuZjFVRFVyZWVQODB6WVJyaUJYSTdrdUE?oc=5",
       "date": "Thu, 24 Dec 2026 21:47:19 GMT"
     },
     {
+      "title": "逆走した車が他の車両と衝突、多重事故か 49歳男性死亡、茨城・土浦の国道",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Oa3RQRHNTeFlwZDFVSEFMSk1CY0ZRSWtpQTVsWndERUNRbFB2bGtxNDE2alpnLVJxOW5TSnB6WEVlSVh3SVdlWUFFTXFjdXVFM3BvR3hwcnI1b1ZWTmd1aHVORE84VEh2YWpaQ3ZaZURrTm96MlE?oc=5",
+      "date": "Thu, 24 Dec 2026 22:23:24 GMT"
+    },
+    {
+      "title": "茨城・土浦市の国道125号で5台が絡む事故 逆走車に乗っていた49歳の男性死亡 病死の可能性含め捜査 茨城県警",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZLWlJZUNTTW01cjJ3ZjBuTm1mUlJ6cjBjU0pEVTdLdWZQT2lHWVVsX3BTQl8xNGFxVTYyRVY2ZDJqQzdLSVUwNVhNOS1QYnNJMmxpQk9WNFNtQkxZdk5z?oc=5",
+      "date": "Fri, 25 Dec 2026 00:10:28 GMT"
+    },
+    {
       "title": "国道で車5台が絡む事故 1人死亡、3人重軽傷 茨城・土浦市（2026年12月24日掲載）｜日テレNEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSYVZNd19lcHpEckw4cnlLakNhVk9oTFJoN3ZKQmVUYkdQclRVUzh0S2ZWUlprVUpGNEh1Mnd3REsxdlNJUWdEbUZIdFdPUDVhMDMzZThHOTBmVHZuUG9aV3g2ekF2UmJTYmpQSktBeEYtS1hXMkFSM1hwNng?oc=5",
       "date": "Thu, 24 Dec 2026 22:14:01 GMT"
-    },
-    {
-      "title": "茨城・土浦の国道で乗用車が逆走、５台が絡む事故に…１人意識不明",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qZThnMXJqNi15dTdCd0M4aWpHbWRaWkdKNDhDZzdfWlgtc3ZObnEyd2s4d3JJUkNBTDlEc25LQXM5X0c1b3hWRWVhQ0t5RmtSZ1NhOU1JbUJDVi1SdlMyUlJGXzA0UmkxNnJ3QUxIUXBvZw?oc=5",
-      "date": "Thu, 24 Dec 2026 13:45:00 GMT"
     }
   ],
   "official_links": [
