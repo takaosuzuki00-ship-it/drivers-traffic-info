@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-25T06:03:36.228954",
+  "generated_at": "2026-12-25T09:02:33.250662",
   "pref": "愛知県",
   "region": "中部地方",
   "capital": "名古屋",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 5.3,
-    "temp_max": 8.0,
-    "temp_min": 5.0,
+    "temp_now": 5.9,
+    "temp_max": 8.1,
+    "temp_min": 4.9,
     "precip_prob_max": 100,
-    "precip_sum": 17.8,
-    "wind_speed": 2.1,
+    "precip_sum": 19.3,
+    "wind_speed": 1.6,
     "hourly": [
       {
         "time": "00:00",
@@ -27,39 +27,39 @@
       },
       {
         "time": "06:00",
-        "temp": 5.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 92
+        "temp": 5.0,
+        "weather": "弱い霧雨",
+        "precip_prob": 98
       },
       {
         "time": "09:00",
-        "temp": 5.7,
-        "weather": "霧雨",
+        "temp": 5.9,
+        "weather": "弱い霧雨",
         "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 6.3,
+        "temp": 6.4,
         "weather": "雨",
         "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 7.5,
-        "weather": "弱い霧雨",
+        "temp": 7.7,
+        "weather": "霧雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 6.4,
-        "weather": "快晴",
-        "precip_prob": 41
+        "temp": 6.7,
+        "weather": "晴れ",
+        "precip_prob": 12
       },
       {
         "time": "21:00",
-        "temp": 6.8,
+        "temp": 7.5,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 14
       }
     ]
   },
