@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-26T00:02:13.274626",
+  "generated_at": "2026-12-26T03:01:12.009005",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
-  "weather": {},
+  "weather": {
+    "code": 73,
+    "weather": "雪",
+    "temp_now": 0.2,
+    "temp_max": 4.6,
+    "temp_min": -6.9,
+    "precip_prob_max": 100,
+    "precip_sum": 11.4,
+    "wind_speed": 6.8,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 4.6,
+        "weather": "曇り",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": 0.2,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": -1.4,
+        "weather": "雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": -3.9,
+        "weather": "雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": -5.8,
+        "weather": "雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": -6.6,
+        "weather": "雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "18:00",
+        "temp": -6.8,
+        "weather": "雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "21:00",
+        "temp": -6.5,
+        "weather": "雪",
+        "precip_prob": 98
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月24日（木）【岩手県】 日中・夜間の交通取締情報",
@@ -16,9 +75,9 @@
       "date": "Thu, 10 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "12月24日（木）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CekJlQnVDbWtpMHhJSENiWXpHMTlybHlxTDlQcjNYSFBsMHY5dTdTcnpaSmZMUWNleTduMlU3UHFWdkNoMUtTMWxRSnViWm9jLWJGRnd5MkZKRDUxaTB3X1Qtb3d6WEROa3oyVHg4QdIBdEFVX3lxTE02ZVhCRTJRS3A1c09MU2E0NXZtbHBjYjJfWHptTUEtUUtVOUlDWjZtc09KemN2WlBxVzZwd3hSV0dkTDlWZDhibENpb1N4R3RmU3NnaWJ0N1MxNlBwUGtIRG12N3R2a3c0RmNGOXNPSlFFUVFz?oc=5",
-      "date": "Wed, 23 Dec 2026 20:00:00 GMT"
+      "title": "12月22日（火）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOa3d2ck5BWFc5NS10anBhaG91WkM5cTUzamNuUlpqQ3lxcGlIZkZYMVkxUEJ4aUtMM3ZhajdFMVotUXhIYkExd1FHeVBTTGR6MzlrclA2RjVlblVyY0ZpaXZRam13aVVUdUpKSUdpTdIBdEFVX3lxTE1jcjU0UE9jQWFLRlYxTUd1WXN5TVJ6OW5OTS1tRkFYWWJ2VUVCNW5PWjJPVi1Kci1uVFRjdk00Vy1vRndjODdUMlh0OFM2VldoTk9xQnA3UjJYN04yTTJIbXdnZjdTQUd5ZFV3M3hnWU5qR1Rn?oc=5",
+      "date": "Mon, 21 Dec 2026 20:02:00 GMT"
     },
     {
       "title": "【画像】12月21日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”多数",
@@ -26,38 +85,12 @@
       "date": "Sun, 20 Dec 2026 20:02:00 GMT"
     },
     {
-      "title": "安全運転支援企画！ 紅葉狩りドライブのメッカ、東北自動車道のオービスはここが危ない!!【交通取締情報】",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5VR2JIQ0Z4WEI2T3FNbnhrcGJ3T1RWd24wU2hTV0U3QXdjck9CYjhFdTlzRkdxcGVuNmVtc05rdHp6ekkwbV95S3dNZERfUQ?oc=5",
-      "date": "Thu, 11 Jun 2026 09:31:18 GMT"
+      "title": "12月24日（木）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CekJlQnVDbWtpMHhJSENiWXpHMTlybHlxTDlQcjNYSFBsMHY5dTdTcnpaSmZMUWNleTduMlU3UHFWdkNoMUtTMWxRSnViWm9jLWJGRnd5MkZKRDUxaTB3X1Qtb3d6WEROa3oyVHg4QdIBdEFVX3lxTE02ZVhCRTJRS3A1c09MU2E0NXZtbHBjYjJfWHptTUEtUUtVOUlDWjZtc09KemN2WlBxVzZwd3hSV0dkTDlWZDhibENpb1N4R3RmU3NnaWJ0N1MxNlBwUGtIRG12N3R2a3c0RmNGOXNPSlFFUVFz?oc=5",
+      "date": "Wed, 23 Dec 2026 20:00:00 GMT"
     }
   ],
-  "accident_news": [
-    {
-      "title": "酒酔い運転で交通事故 弘前市の職員を懲戒免職（ABA青森朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ac3F0bkhfV3pNLUg1cy1pV3hhZ0RpODJ3cjRHMG5NZUJtaXVPQVZmOGhrWHhxMFBKb1JQZXVYQk83b0ZzNUtPVlV2bDN4VHJXaEY4MWoyeTNpd3YxZGpmajlKOG9qSGJMWGs1X2xUV3ZvU1RQd3F4MnkyUGNPRDg?oc=5",
-      "date": "Fri, 25 Dec 2026 11:25:15 GMT"
-    },
-    {
-      "title": "【速報】青森市の交差点で軽乗用車と自転車の事故 女性が救急搬送 | ABAニュース",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ONGNqWTRuNGdwb0MzY0kzYVhNR1JEbHdmeVplRVFiZzdPS0N5UGVwV3RSMGdRWWNUampLU2dHOUZXek1RYkc3UGp4MVRJN3J6cVNrZHotdms?oc=5",
-      "date": "Thu, 17 Dec 2026 09:45:00 GMT"
-    },
-    {
-      "title": "68歳男性が道路横断中 軽乗用車にはねられ重体／青森・野辺地町（ABA青森朝日放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PeldNLUlSdWJGRFEtV180TzQtOUFmaDZ1VGFtajJLUnR4dUlxb2ZUdVkxaXlIR1Y3R21idzlBdEUwOEkzLXVHd1MwTEppMnFUckQxZlRIcWt5UU9EV0FBRDZ6Qk1fOW9HalhQdURvcjlQbmdwN3NoVXJWTk1pZms?oc=5",
-      "date": "Wed, 23 Dec 2026 09:57:44 GMT"
-    },
-    {
-      "title": "「高齢者の事故防止を徹底」青森市で交通安全県民大会を開催 今年の死者24人のうち6割超が65歳以上",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFZSWWR4UjdyN285Y29qVHZWTHdrdU1ZVzVKOFIzTWljN2wxbjUxNmVZdEVyb250UmpUbnRSOUxzSURJVEhJVjBjdkF5YUNSY1FSd01DTTRPWUVtLXFMdUwxNE5vcWhmMGJjSU94c29QVnNHQ1U5d1dFb0hyZzEtSS1pRkFiWjA?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "青森県内交通事故相次ぐ 青森市で乗用車とトラックが衝突 つがる市で軽乗用車が川に転落",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjQXhCelNUYkozX0dRM2JwdHU2MWpNalJjMjllLU01eDVMa0Voa25vcERKcHZ6Q1hTR3NGTHRVZlN2OWVwMFJBWjlmYkdtY2NEeGd3VUVBRzQ?oc=5",
-      "date": "Tue, 15 Sep 2026 07:00:00 GMT"
-    }
-  ],
+  "accident_news": [],
   "official_links": [
     {
       "label": "青森県警察 公式サイトを検索",

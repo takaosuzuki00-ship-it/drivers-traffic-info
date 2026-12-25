@@ -1,14 +1,73 @@
 {
-  "generated_at": "2026-12-26T00:03:46.850989",
+  "generated_at": "2026-12-26T03:02:19.835549",
   "pref": "東京都",
   "region": "関東地方",
   "capital": "新宿",
-  "weather": {},
+  "weather": {
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 3.1,
+    "temp_max": 6.8,
+    "temp_min": 1.3,
+    "precip_prob_max": 80,
+    "precip_sum": 0,
+    "wind_speed": 2.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 4.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 3.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 5.6,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 6.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 6.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 22
+      },
+      {
+        "time": "15:00",
+        "temp": 5.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 76
+      },
+      {
+        "time": "18:00",
+        "temp": 3.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 71
+      },
+      {
+        "time": "21:00",
+        "temp": 2.3,
+        "weather": "晴れ",
+        "precip_prob": 31
+      }
+    ]
+  },
   "enforcement_news": [
     {
-      "title": "警視庁、8月の速度違反・重点取り締まり場所一覧",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Xc25qcFl4VlRBZnJCQTZ0eWczeERRU0docHdGSFVlT2tURUNoT0pacEdNQnFuT1oyN0Y0X1JIczZoY3hOVnFyeDdzU3d3LVoyUDRHMWpEYm9nX2E4d096ekExd1hpUFp3?oc=5",
-      "date": "Mon, 03 Aug 2026 07:00:00 GMT"
+      "title": "警視庁、7月の速度違反・重点取り締まり場所一覧",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE12UDhOTE5GUWx5TjVCcGtlMC0yTEp1Rl9HNmZGRldpZFRkbWlGdEt0RDVZWnloVGpkem5FeW5xbzdCdmxGN2JDWk50c1lSVG1YYnktcGpaUG9fZ0JrdVNsZ2NtUnZpeG9k?oc=5",
+      "date": "Wed, 01 Jul 2026 07:00:00 GMT"
     },
     {
       "title": "キプロス、検問所新設合意 国連総長と南北首脳会談",
@@ -49,13 +108,13 @@
     },
     {
       "title": "東京・港区の保育施設で乳児死亡 バウンサーの上で顔にタオルかかる 区は年に1度の立ち入り調査実施できず 警視庁も捜査",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SdDI3NW1IZWE0MHV0MVo4bUh2V1VuTXdvbm55ajYyVHJEeHlQclNoMnJiTFVMUzJfN0NNaTVCdHNTQ09CVXlVaXVoRVI2dw?oc=5",
-      "date": "Fri, 25 Dec 2026 08:54:00 GMT"
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82VDlCZE1CbUdJUkN0M1hXNFdfZnRSRVg5eEs4eDIyOE5jdElLRDFJVGlNRUUyVnZNcWl6QVRuZXl0MllqNnRmbTJveUY4eTRrd29MOGZxcWJaZHFFWE9tQ1R6N2NOVlF6OGFnQTN5eXkzZV80b3NFa19GQlg3TEk?oc=5",
+      "date": "Fri, 25 Dec 2026 08:55:32 GMT"
     },
     {
-      "title": "認可外保育施設「ベビーホテル」で乳児死亡 顔にタオルがかかった状態 東京・港区（TBS NEWS DIG Powered by JNN）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZdlZRT0JhV05FcVhOYkxVcWtaQzVXX2x3cllBdGU1M2lpdG1rQmpvRXJJQU9oamZ4aXpCMzhsRUhHamNVVzZENV9yeUhkRDdNQ2dvTGZGZFI0d2NFWHJEcm9iLXBNRTVNVUJ4MUptTFRlS2YtV3gxdFRpYlc4UGM?oc=5",
-      "date": "Fri, 25 Dec 2026 12:29:01 GMT"
+      "title": "東京・港区の認可外保育施設 乳児の顔にタオルかかりその後死亡 バウンサーで睡眠中に…",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBldVNIeWxSeEF3N0NES1F3U1ZaUE1FMXhvd3VuQzRYU3pxbTV1OTJxVkZoZU9MMUdDaUxkcVpTVTV3dDdDNmJ0VmE5VGxEWXpqV3gtaTg1bW42X1dRRjhIVWN4VjBlMXo3eDdkM0VVY3JqOUVqUWFaMkNZZS0?oc=5",
+      "date": "Fri, 25 Dec 2026 08:56:02 GMT"
     }
   ],
   "official_links": [

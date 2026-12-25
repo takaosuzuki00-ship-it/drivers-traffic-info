@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-26T00:03:30.424761",
+  "generated_at": "2026-12-26T03:02:14.427953",
   "pref": "千葉県",
   "region": "関東地方",
   "capital": "千葉",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 8.2,
+    "temp_max": 8.3,
+    "temp_min": 1.8,
+    "precip_prob_max": 37,
+    "precip_sum": 0,
+    "wind_speed": 7.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 6.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 8.2,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 6.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 6.5,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "12:00",
+        "temp": 6.5,
+        "weather": "曇り",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 5.8,
+        "weather": "曇り",
+        "precip_prob": 6
+      },
+      {
+        "time": "18:00",
+        "temp": 4.2,
+        "weather": "晴れ",
+        "precip_prob": 37
+      },
+      {
+        "time": "21:00",
+        "temp": 3.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 10
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月23日（水）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送 (1ページ)",
@@ -38,11 +97,6 @@
       "date": "Tue, 22 Dec 2026 00:14:09 GMT"
     },
     {
-      "title": "関東で路面凍結によるスリップ相次ぐ 千葉で車炎上など事故41件、10人超けが 東京でも12台関係する事故で2人軽傷",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12a0Z4OXhvOTVzLWowbXpPTWxsMHhfMnZvdldBOFhaUVJMYm52LVc0RzYwWnlQekdwY1oxN0dENUVnVUtURXhNcjJySDIzLVZ0SUR4TDY5TUpxdkM1cTIyRWRhU0ExOW03MWFsQWo2LWo0ZGlkaHZFWk1jam9HbEU?oc=5",
-      "date": "Wed, 23 Dec 2026 04:03:00 GMT"
-    },
-    {
       "title": "路面凍結が原因か 車同士の衝突など事故相次ぐ 男性1人病院に搬送も命に別条なし 千葉・館山自動車道",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8xUEphZUs3N0VpbmVaeHozNVp6UEoxYUNYdkVvbTNLeDJUYlJGNXI0aUpISjFWM3BwcEl5MjlyZzh6SFZlazlpYllHRHZtV3NoSTBQT19XUHNCelpma0l6U0o0UEh1RkVSMzlMbEVvZkV1aTV3WGZJMVBQb1o?oc=5",
       "date": "Tue, 22 Dec 2026 03:06:01 GMT"
@@ -53,9 +107,14 @@
       "date": "Wed, 23 Sep 2026 01:15:35 GMT"
     },
     {
-      "title": "60代男性が自宅で死亡 「顔面血だらけ」と119番通報 千葉 [千葉県]",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqT2J5dTY5VkxuQV9ub2dyTEExd3pTV1pORGowemQtckhhVXVIcGs3ZnFHQmtuMENxNndzODZydkFXZWhIWWVhVlZRd3NXYkFpWGN5ODhqeDJlaWpoRmVwQ0l3TTYtVFk?oc=5",
-      "date": "Wed, 23 Dec 2026 10:15:00 GMT"
+      "title": "関東で路面凍結によるスリップ相次ぐ 千葉で車炎上など事故41件、10人超けが 東京でも12台関係する事故で2人軽傷",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12a0Z4OXhvOTVzLWowbXpPTWxsMHhfMnZvdldBOFhaUVJMYm52LVc0RzYwWnlQekdwY1oxN0dENUVnVUtURXhNcjJySDIzLVZ0SUR4TDY5TUpxdkM1cTIyRWRhU0ExOW03MWFsQWo2LWo0ZGlkaHZFWk1jam9HbEU?oc=5",
+      "date": "Wed, 23 Dec 2026 04:03:00 GMT"
+    },
+    {
+      "title": "【速報】「国の道路管理に瑕疵があったと判断」 千葉豪雨のアンダーパス冠水死亡事故 国交省が瑕疵を認める",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QNHFtX1BuZ21MbTNBM1JmelpDMWZocThwc2tTaml5RzlfNVpDdkE1VWM3Q0VBMl9JYkxCeWhWUDl5ODlDZ1Q2WlJya1B6dmhTcndHSy1hRGVmaUlUWG1zZ2VfbkZDYkZOSHo4N0t3MXRBUUlvdFBETEREVm9oWEE?oc=5",
+      "date": "Fri, 25 Dec 2026 09:02:24 GMT"
     }
   ],
   "official_links": [
