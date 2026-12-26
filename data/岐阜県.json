@@ -1,10 +1,74 @@
 {
-  "generated_at": "2026-12-26T06:03:32.893635",
+  "generated_at": "2026-12-26T09:03:03.957318",
   "pref": "岐阜県",
   "region": "中部地方",
   "capital": "岐阜",
-  "weather": {},
+  "weather": {
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 4.7,
+    "temp_max": 7.8,
+    "temp_min": -0.6,
+    "precip_prob_max": 90,
+    "precip_sum": 0.1,
+    "wind_speed": 11.3,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 7.8,
+        "weather": "晴れ",
+        "precip_prob": 90
+      },
+      {
+        "time": "03:00",
+        "temp": 5.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 61
+      },
+      {
+        "time": "06:00",
+        "temp": 4.2,
+        "weather": "晴れ",
+        "precip_prob": 22
+      },
+      {
+        "time": "09:00",
+        "temp": 4.7,
+        "weather": "晴れ",
+        "precip_prob": 16
+      },
+      {
+        "time": "12:00",
+        "temp": 6.3,
+        "weather": "快晴",
+        "precip_prob": 18
+      },
+      {
+        "time": "15:00",
+        "temp": 5.6,
+        "weather": "晴れ",
+        "precip_prob": 29
+      },
+      {
+        "time": "18:00",
+        "temp": 3.0,
+        "weather": "晴れ",
+        "precip_prob": 31
+      },
+      {
+        "time": "21:00",
+        "temp": 0.9,
+        "weather": "快晴",
+        "precip_prob": 35
+      }
+    ]
+  },
   "enforcement_news": [
+    {
+      "title": "12月22日（火）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91ekVrS2VWV0xnT0UxbGhjYnRwWWxSM1pNSmdsTjlnU1Nmc0JWUFJ4RmRLNVZlTml5S3JsZnNzLUVMSk9URGxJWVdLOE5PVE9BRUlvSERQSXk3LXRESlMtaUhsYXlpdkxLYm5zOUVn?oc=5",
+      "date": "Mon, 21 Dec 2026 20:14:18 GMT"
+    },
     {
       "title": "県下一斉飲酒取締りの実施",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNEk5ZUU5eDJvNzdxVXcyYlB1Y0JCdnZqd3JwekZud3hPeWpyUk10c1h4TmJ5LXMwMTZ2blh1SWVUeVZVU0tIUzlGLVhteU1GSzZRSWRib1ptek9TUVQxYnRFQjRVZU85?oc=5",
@@ -16,19 +80,14 @@
       "date": "Thu, 07 May 2026 07:00:00 GMT"
     },
     {
-      "title": "忘年会シーズンを前に…岐阜県警が飲酒運転の一斉取締り 岐阜市内など県内4カ所で約140人態勢で行われる（東海テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzb1VYM2o2SlVmY2Q2LVdqczlTNHI3NGxxRUZGc0xacFpCUHRBM21iRGYxWmhRQmczWkRaT3VOWE9xTkc4LWRhT2FkRGxlUEM0Zk4zaWNGLTgyX3E1QVpqSE80SUdiSExXZWdSTWsya0x5WThkUGZpTUQ1UFhGT2c?oc=5",
-      "date": "Sat, 28 Nov 2026 08:00:00 GMT"
+      "title": "お盆に合わせ飲酒検問、岐阜県内で一斉に 県警が県内１２カ所で",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHQ0xGclRZcS1SQnU5djZaeS04RFJGQnEzU1pLelJZanA4N0lIQUdoSWxMTkVPVlM3Q3FBVVBVRFUwV0lnbTE0SlZIYTZHdmhtLVVKLVZR?oc=5",
+      "date": "Sat, 08 Aug 2026 07:00:00 GMT"
     },
     {
       "title": "交通違反取り締まりで不正か 神奈川県警が違反2700件取り消しへ [神奈川県]",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcUEyMnlBMEZmVldpbXBYTlkzU1lhUmRhRFl0bUZCd2ZLY3JWVEJaVnpwQUlLQkhiSGJzMzJzQlNnRk9paFdRWmEtMzB5aG44ZGctYzRtbDVjdV9JQ201b3BXOHE5MWs?oc=5",
       "date": "Sat, 14 Feb 2026 08:00:00 GMT"
-    },
-    {
-      "title": "「偽基地局」で通信妨害 電波法違反疑い 中国籍の男摘発",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EV1otR1YyemEyblNUUnpUb2dsR0Q4MTZ0bDY3TExFT2pBNG9IQ3paSlNFRndFNVh5dFRyc1BXWl9mVHpSMVlzcVBYRWF5Z09EeGpEN0dR?oc=5",
-      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
