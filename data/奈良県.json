@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T09:03:38.669350",
+  "generated_at": "2026-12-26T12:03:56.170520",
   "pref": "奈良県",
   "region": "近畿地方",
   "capital": "奈良",
   "weather": {
-    "code": 73,
-    "weather": "雪",
-    "temp_now": 3.7,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 3.4,
     "temp_max": 6.9,
-    "temp_min": -0.4,
-    "precip_prob_max": 84,
-    "precip_sum": 4.2,
-    "wind_speed": 7.0,
+    "temp_min": 0.2,
+    "precip_prob_max": 78,
+    "precip_sum": 3.4,
+    "wind_speed": 10.7,
     "hourly": [
       {
         "time": "00:00",
@@ -27,52 +27,52 @@
       },
       {
         "time": "06:00",
-        "temp": 2.9,
+        "temp": 3.2,
         "weather": "晴れ",
-        "precip_prob": 4
+        "precip_prob": 20
       },
       {
         "time": "09:00",
         "temp": 3.7,
         "weather": "晴れ",
-        "precip_prob": 8
+        "precip_prob": 12
       },
       {
         "time": "12:00",
         "temp": 3.4,
         "weather": "弱い霧雨",
-        "precip_prob": 45
+        "precip_prob": 59
       },
       {
         "time": "15:00",
-        "temp": 2.8,
+        "temp": 3.2,
         "weather": "弱い霧雨",
-        "precip_prob": 84
+        "precip_prob": 78
       },
       {
         "time": "18:00",
-        "temp": 0.4,
+        "temp": 0.6,
         "weather": "霧雨",
-        "precip_prob": 49
+        "precip_prob": 55
       },
       {
         "time": "21:00",
-        "temp": -0.4,
-        "weather": "雪",
+        "temp": 0.2,
+        "weather": "弱い霧雨",
         "precip_prob": 8
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "１２月２６日（土）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmQ1aE92RmxMdmNCYTNqeFgtQ1NpQ3hvMUpUX2JfQ1JJRG9JdlVubm05ZGt1VlRwLVNkMlNVSkpYRHJFS1I4bFZoVGZpZkRzdXpQcHNwU1VBZUZCQTd1R1pYU1NPUm1tVHJoTEl1Q3drSVFrSjl4YWtoN0tLWXFOd0JUVWFYTERwckc4T1N2clJIdVJEamVEbGhNT3hmc3A0VFhZZFdYSFQtei05UnNyMU9xT042b3E4Z1RlVUZ4azNmWnEwQTlR0gF3QVVfeXFMTTU1cms1cGR0cFNjWTdlb2ZKNE1mTG10aWxGd3I2UjVBM1JLVUtMQ2NzYW50TEhvU0g2QnlmQWVDeHozdm9MRXlma2ZlaVdBejhuRDB5MUk4UGZDeGNyRzVER3ptdmNTU2U5aTlTYjZRSTRoX1RmVTA?oc=5",
-      "date": "Fri, 25 Dec 2026 20:11:30 GMT"
-    },
-    {
       "title": "12月26日（土）【岩手県】 日中・夜間の交通取締情報",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5taUk4YjlkcU91QlpFM0R1TXd0MXgtRWtZVGZVb0RYblhIcmJUaU5OZ1YxOE1pdG43bkJHbDR1RTZfTlNiYjV5akhmbUU0bWJrQ0VvSVlzdlU2blNDVXZLdl9JQ3pOOW9jZWkxUjc1Z9IBdEFVX3lxTE9fbUFkR2pUa3VheUxnUDRYQ0RhNWVaWUg0cXBKNGwzZVJ6VWpVdVB3WjdPUFdBdlVpbmZtUGRfM19tUkRjbWJuczFSd3hoNXJSbWRzWmhqZE4yNDJhdDVZS296cmJWQkVwNTIzOG1HVlAtSzl1?oc=5",
       "date": "Fri, 25 Dec 2026 20:09:43 GMT"
+    },
+    {
+      "title": "１２月２６日（土）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmQ1aE92RmxMdmNCYTNqeFgtQ1NpQ3hvMUpUX2JfQ1JJRG9JdlVubm05ZGt1VlRwLVNkMlNVSkpYRHJFS1I4bFZoVGZpZkRzdXpQcHNwU1VBZUZCQTd1R1pYU1NPUm1tVHJoTEl1Q3drSVFrSjl4YWtoN0tLWXFOd0JUVWFYTERwckc4T1N2clJIdVJEamVEbGhNT3hmc3A0VFhZZFdYSFQtei05UnNyMU9xT042b3E4Z1RlVUZ4azNmWnEwQTlR0gF3QVVfeXFMTTU1cms1cGR0cFNjWTdlb2ZKNE1mTG10aWxGd3I2UjVBM1JLVUtMQ2NzYW50TEhvU0g2QnlmQWVDeHozdm9MRXlma2ZlaVdBejhuRDB5MUk4UGZDeGNyRzVER3ptdmNTU2U5aTlTYjZRSTRoX1RmVTA?oc=5",
+      "date": "Fri, 25 Dec 2026 20:11:30 GMT"
     },
     {
       "title": "「生活道路は時速30キロに」奈良県警、法改正後初の速度違反取り締まり",
@@ -80,9 +80,9 @@
       "date": "Fri, 09 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "12月25日（金）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OUHlPTlFsUjZRLU4yQ0hhdXB4ZzM1dk5SMEpfcnA4LXdhRmw4LXkxSWl6VHE3MU51V0Q4TTVnamhFZEFMN3FnVHA3Q1J0ZVVOcTVkU01RVjZpWE9CSmcwUEREd0h2VWRSY2lPdFhac9IBdEFVX3lxTE5rVDYxR2hfR0NqemlKMWFvNWRZd2g5T3R5dnRWRjVBbGtHOWFyUl9PQVJkZjNaWXpOdUstMnJ6QldWd2RNVlF6TXFldXNpM0pYUlh2Yi1uMjByNXFWTzRYWi1yTG5KeXVuSWdDaXNfQlhxdzhV?oc=5",
-      "date": "Thu, 24 Dec 2026 20:00:00 GMT"
+      "title": "「検問が嫌なら家にいろ」…著名な韓国人ピアニストがドイツで経験した人種差別（ハンギョレ新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ybS16VC1KSzhCdnRFcXZRcElKMTEyVHpveWxpdEpzSENRYy1NNWw4UHJ5YncxcWpkRzBuZjlWeFFTaU5DaWlGdzRBQVNBTnNFM0lfZmVjZVJkTnBNTlAwV2ttcVhINHhsRUZGUFR5bDVuTG9yMjE4LTZENTZUMjg?oc=5",
+      "date": "Sat, 19 Dec 2026 22:39:04 GMT"
     },
     {
       "title": "「県民に安全で安心な新年を」 奈良県警、年末特別警戒で合同出発式 夜には一斉飲酒検問",
@@ -92,9 +92,19 @@
   ],
   "accident_news": [
     {
-      "title": "奈良県御所市のトンネルで車2台が正面衝突、1人が死亡",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53UEpOblEwVVpFRzJyeXdERS1wOTZEdVdXSVYtbHR5cDVLQ2ZrYVcybnh6QjhjaWtwOHNjd29mZWFHRVlPQkNNRkdMcGphMDY4X05YbzFidmNucUd6NFFKa0VMNkNEMFk?oc=5",
-      "date": "Mon, 31 Aug 2026 07:00:00 GMT"
+      "title": "事故防止へ啓発を 奈良県自動車販売店交通安全対策推進協議会の総会2議案を承認",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QSEp6UzNndUNtcGItTk83VnA1bzVvNG4xR2cxMzZuU0N5N1Fnci1uTHNVWFg5MFFLNXd5Y3ZBdWFNRkV6M1FfNEZ1X1dnakNYWThJbFRfQzktb1dHN3NF?oc=5",
+      "date": "Mon, 13 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "title": "近畿6府県の交通事故多発交差点ワースト1【2026年版】｜自動車交通トピックス",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NQ2pYdXFMRzdwdldKdGhWaHhhM090RFRfbHpoLUp3RlV5cHhhTnJocHRWYlFwVjV6WU1GRzE0UHo3OFFiaXRlaXNJMDZHUHlnY3RrSUd3UW5mTDlVS1hCQk9BVmxhNVZoQ0hB?oc=5",
+      "date": "Wed, 16 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "車2台の正面衝突事故で2人死亡、1人重傷 どちらかが逆走か 奈良 [奈良県]",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XV1pyOEQxN005Sl94UzJzb0FEYllhNkVuUWQ3QXVTaC1Oc1hnNE9BYVJ3dEQ0X3JlcF9vaFAtM3VFTzJXQXQ1Q3VtN2pMVkZ6VDdHYVpJd2NsRXhQeVpQb05ZWHlTdjg?oc=5",
+      "date": "Mon, 20 Jul 2026 07:00:00 GMT"
     },
     {
       "title": "薄暮や夜間の外出時は「反射材」で交通事故防ごう 奈良県警や学生ら着用呼びかけ (産経新聞)",
@@ -102,19 +112,9 @@
       "date": "Sat, 12 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "全国交通事故多発交差点マップを公開中",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxeUMtVHY3LWdrT2tyVVc3QW9vbjdvOW1tMzVQdFFad1FpQzRCbWZjdHZEREtwTno2MUwzTXhsMDducnU3Qkpyek5TOEdabF9nV0RxY3pQTEV3NDdUMEF2RXJOVQ?oc=5",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "奈良県内の令和7年の交通事故死者は25人 過去2番目に少なく半数超が高齢者",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ub1BVNmRLSjM2b2w4UUdJc3dIZmFhMThuRmlFdWs4OWI0Y2QtZU11NlVYSFpPZFRJT3JuMC16ZzE1ZWFZNU9ZdkZ2V0ZyZ0pZOEpzSXMyekdJRnBZSmREQ0E2N2N0UmVxbElyckVYWUgwMzFJeUE?oc=5",
       "date": "Mon, 04 May 2026 07:00:00 GMT"
-    },
-    {
-      "title": "近畿6府県の交通事故多発交差点ワースト1【2026年版】｜自動車交通トピックス",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NQ2pYdXFMRzdwdldKdGhWaHhhM090RFRfbHpoLUp3RlV5cHhhTnJocHRWYlFwVjV6WU1GRzE0UHo3OFFiaXRlaXNJMDZHUHlnY3RrSUd3UW5mTDlVS1hCQk9BVmxhNVZoQ0hB?oc=5",
-      "date": "Wed, 16 Sep 2026 07:00:00 GMT"
     }
   ],
   "official_links": [
