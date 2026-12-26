@@ -1,74 +1,69 @@
 {
-  "generated_at": "2026-12-26T21:05:46.191847",
+  "generated_at": "2026-12-27T00:07:50.133481",
   "pref": "大阪府",
   "region": "近畿地方",
   "capital": "大阪",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 1.7,
-    "temp_max": 7.7,
-    "temp_min": 1.7,
-    "precip_prob_max": 90,
-    "precip_sum": 0.2,
-    "wind_speed": 6.6,
+    "code": 0,
+    "weather": "快晴",
+    "temp_now": 1.9,
+    "temp_max": 4.6,
+    "temp_min": 0.8,
+    "precip_prob_max": 0,
+    "precip_sum": 0,
+    "wind_speed": 10.8,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 7.7,
-        "weather": "晴れ",
+        "temp": 1.9,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 5.3,
+        "temp": 1.6,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 3.6,
-        "weather": "晴れ",
-        "precip_prob": 20
+        "temp": 1.0,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 4.8,
-        "weather": "晴れ",
-        "precip_prob": 6
+        "temp": 1.8,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 4.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 82
+        "temp": 3.9,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 3.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 86
+        "temp": 4.5,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 2.4,
-        "weather": "晴れ",
-        "precip_prob": 61
+        "temp": 3.3,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 1.7,
-        "weather": "晴れ",
-        "precip_prob": 6
+        "temp": 2.4,
+        "weather": "快晴",
+        "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "１２月２５日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QeklseXFKOUUtaW04b0xUMU9FU2d2UTZrZDJoalZFSmdEdzg1SVZkeFdYUHB0cFlaYjdHa2hIQk9KdUtDcW1IdUF0ZEdtcDRoMjVOdExOLTVJRkl2ci1sVFZTR1plUGFCd0thR3ZB?oc=5",
-      "date": "Thu, 24 Dec 2026 20:17:46 GMT"
-    },
     {
       "title": "自転車の交通違反に対する交通反則通告制度の適用について（令和8年4月1日施行）",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBfbndmUzFoNndpdmEtUTFKTGdtWHgxUVJIeWpvTnhjaU52MWNmZ19vZXF3bnhiZG00Y19aT1hpNm5kX3ozckl2cHpSQ05GM0RNNS1RQWZhQ0NyWGZGam5PX1RmaTdFTllNRVhn?oc=5",
@@ -88,6 +83,11 @@
       "title": "吉川友梨さん行方不明から23年、現場で検問 情報提供呼びかける [大阪府]",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qbVlYOVF3OC1zOUx0V00xTWJicmx0TGZPMW43NjZpOF9VM1VCYV9VZU9YZkFqbkRBT3ptNy0xUVhiVjlpLVV1ZFM4bU9WOWkzSUxEWUxoeEZ5N1YwcEVQUEJtcXp2R0k?oc=5",
       "date": "Tue, 19 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "急カーブ続く峠道「関西の走り屋の聖地」で暴走行為 ローリング族38人を摘発 大阪府警",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1yVy1QdnY4OW1adlBFSmRzX2lYTjdwbW1GR0tvOVhIbFRFcGxjRWY1U1pKZm1OUzUxRmZ3ZFFIR1VfRXdwdE55bUdpQUEtdjhVMVlxeFY0REI2R1IyTVcxMDJYak01MEN4S1Q0Q1BFdWdjTkdrM1E?oc=5",
+      "date": "Thu, 13 Aug 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -112,9 +112,9 @@
       "date": "Thu, 24 Dec 2026 04:40:09 GMT"
     },
     {
-      "title": "交通死亡事故多発警報",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkxZM0VXbWF5enVqMDlIb2NqMXpKX0pER2swcUl2bHhuVDlSX3RDSVZiMnpaZFBnbF83M0Q4S2tTQzlPdDI0OTRlcE9ZQWhoRXc4cW9tSEZMNWRJbWlWVmVVeVRyY19uWHBGY1RBamNPdTRvTWNZZ2lEc1FpY0lsSi00dGo3bXhtUXRPVnk1aGF0VTVnM0hIWDhud1k?oc=5",
-      "date": "Thu, 24 Dec 2026 18:40:06 GMT"
+      "title": "大阪市浪速区で7台絡む事故、11人重軽傷 運転手が逃走",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RS3BtXzY2OHNGa1lSN2U3cUt0dkY1SEs5ekNBSmZYRzJaSU5XRDQyUDNnbzhBWTA0R25maGgzS2lsMW1vNVRDNWl5UDZfeUtVSGQ0TU9WX3pWa1FJZFJYM2FuRXFDSjZUckEtdg?oc=5",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [

@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-26T21:04:23.257659",
+  "generated_at": "2026-12-27T00:06:28.100110",
   "pref": "山梨県",
   "region": "中部地方",
   "capital": "甲府",
   "weather": {
-    "code": 1,
-    "weather": "晴れ",
-    "temp_now": -0.1,
-    "temp_max": 9.6,
-    "temp_min": -2.1,
-    "precip_prob_max": 17,
+    "code": 0,
+    "weather": "快晴",
+    "temp_now": -2.0,
+    "temp_max": 5.8,
+    "temp_min": -4.1,
+    "precip_prob_max": 37,
     "precip_sum": 0,
-    "wind_speed": 4.8,
+    "wind_speed": 1.1,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 9.6,
+        "temp": -2.0,
         "weather": "快晴",
-        "precip_prob": 0
+        "precip_prob": 31
       },
       {
         "time": "03:00",
-        "temp": 8.1,
+        "temp": -3.0,
         "weather": "快晴",
-        "precip_prob": 0
+        "precip_prob": 35
       },
       {
         "time": "06:00",
-        "temp": 5.2,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "09:00",
-        "temp": 5.5,
-        "weather": "快晴",
-        "precip_prob": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 7.3,
+        "temp": -4.0,
         "weather": "快晴",
         "precip_prob": 14
       },
       {
-        "time": "15:00",
-        "temp": 5.5,
-        "weather": "晴れ",
+        "time": "09:00",
+        "temp": -1.8,
+        "weather": "快晴",
         "precip_prob": 4
+      },
+      {
+        "time": "12:00",
+        "temp": 3.7,
+        "weather": "快晴",
+        "precip_prob": 2
+      },
+      {
+        "time": "15:00",
+        "temp": 5.7,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 1.8,
-        "weather": "晴れ",
-        "precip_prob": 8
+        "temp": 2.1,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": -0.1,
+        "temp": 0.1,
         "weather": "快晴",
-        "precip_prob": 4
+        "precip_prob": 0
       }
     ]
   },
