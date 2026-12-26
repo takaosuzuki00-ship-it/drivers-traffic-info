@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-26T15:01:37.367135",
+  "generated_at": "2026-12-26T18:01:51.293138",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": -0.1,
+    "temp_now": -2.0,
     "temp_max": 6.4,
-    "temp_min": -4.2,
+    "temp_min": -4.3,
     "precip_prob_max": 100,
     "precip_sum": 0.4,
-    "wind_speed": 10.8,
+    "wind_speed": 7.4,
     "hourly": [
       {
         "time": "00:00",
@@ -39,13 +39,13 @@
       },
       {
         "time": "12:00",
-        "temp": 1.2,
-        "weather": "快晴",
+        "temp": 1.5,
+        "weather": "晴れ",
         "precip_prob": 69
       },
       {
         "time": "15:00",
-        "temp": -0.1,
+        "temp": 0.1,
         "weather": "快晴",
         "precip_prob": 47
       },
@@ -57,23 +57,13 @@
       },
       {
         "time": "21:00",
-        "temp": -3.1,
+        "temp": -3.2,
         "weather": "快晴",
         "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "新学期に通学路で速度違反の取り締まり 春の交通安全運動 宮城・大河原町",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE90RzB2ZEhvUVRSYnVSZXphZjVtLU5IWDJRMnJ6Q29nTjZfN2RLRmtXN2hCY0VJSTBzaDB3ZEdESlZBUkU4ZmFfQ1l5TDZvTWc?oc=5",
-      "date": "Mon, 13 Apr 2026 07:00:00 GMT"
-    },
-    {
-      "title": "自転車\"右側通行\"で4人に指導警告\"スピード違反\"や自転車\"右側通行\"を交通安全運動最終日に取り締まり 宮城",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OdGdibkh4Zk9nV0M4VXV6TlhKVHBTcGJPU1JVWHVJdTlvZFVpcmVodERZdTlhcGRiT24tdERpN2s5YzVIOGFmX1lOelVWQUNQVUVnSHRWSQ?oc=5",
-      "date": "Wed, 15 Apr 2026 07:00:00 GMT"
-    },
     {
       "title": "飲酒機会の増える師走 宮城・石巻市で飲酒検問",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCYWJhREFyczJCWk1OUGNtbEZPOWg3WGRZRS1TdGJXRlZmWGhYZEdqemVIVE85c0hoZXgyT0lyaHRPeEJyQUJ4ZFlrT1c5LVBQLWthaGtZUTBOQQ?oc=5",
@@ -88,6 +78,16 @@
       "title": "仙台育英高の生徒3人犠牲 飲酒事故から21年、宮城で検問実施",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tcG1ZbXVNV2NDRHBNb2xJV0tHQXdpUk9oX1REYW1xQkhlMEVqcW9uRDlUR2tyeWllczhjRnc3TFZGUDlXRzgwUTViMUNzZjV5SlM5TE05UktmX1diWXJyWGtqR3o4SG5l?oc=5",
       "date": "Fri, 22 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "自転車\"右側通行\"で4人に指導警告\"スピード違反\"や自転車\"右側通行\"を交通安全運動最終日に取り締まり 宮城",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10RzRnQVMtekhOQlV2YXBrZS10OVhLUENkZi14QkM1R3RFUVNYbFJpeWNwTG16Z2lrV1NrLVRoQ2llWDRlaExNRUVFX0otbFI2Uk1GZTU1MW5OVnVTSXltc1IxR1otbWs?oc=5",
+      "date": "Wed, 15 Apr 2026 07:00:00 GMT"
+    },
+    {
+      "title": "【９月から】生活道路の法定速度30キロに引き下げへ60キロ走行で“一発免停”違反点数6点で30日間",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE01bm9DUWdGY0JWdFRNVkhRazhLNy1rd1RnN3l3dmVQR3RzYVB2N3ltb0I2R3ZCbmlKNnNZbUdYZ3huanJldDl0VG5UcXZCQXpDV1RjT3VqRFpQU2NUdTRRdEZRaw?oc=5",
+      "date": "Wed, 29 Jul 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
@@ -110,11 +110,6 @@
       "title": "乗用車と自転車が衝突 自転車に乗っていた男性が意識不明の重体＜宮城・仙台＞",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1RrUGQ4S3ZyeWxHeFQ3dU9na0ZJSTlTY3ZyUlRwVGFLRWoxWnFTR09CYWhPN3FkT1ZRZkZOTU94aW5EbHpWTUVnLTNVNlVZdFNaZTRPUExOSnR4TmhNLWxQV3JCM0tudFlmV0dVQ3VidXAxdnRqWWVTVlpfN3NSWmh6M3hiV28?oc=5",
       "date": "Thu, 24 Dec 2026 04:10:01 GMT"
-    },
-    {
-      "title": "作業員の転落死亡事故を受け宮城県などが女川原発に立ち入り調査",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55WlZmNXpocU1ZZW4wUUk2bzVVTEJkRTBBRi0tV3VZcWFCZUxaMTRCanNPR2dyM2JhZGIwM2d0Vzg5cWhDVUh1bnBKbDhJbk0?oc=5",
-      "date": "Thu, 24 Dec 2026 23:59:00 GMT"
     }
   ],
   "official_links": [
