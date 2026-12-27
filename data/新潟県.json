@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-27T12:03:00.075893",
+  "generated_at": "2026-12-27T15:03:32.584316",
   "pref": "新潟県",
   "region": "中部地方",
   "capital": "新潟",
   "weather": {
     "code": 75,
     "weather": "強い雪",
-    "temp_now": 0.5,
+    "temp_now": 1.4,
     "temp_max": 1.8,
     "temp_min": -1.3,
     "precip_prob_max": 80,
-    "precip_sum": 16.2,
-    "wind_speed": 8.3,
+    "precip_sum": 13.1,
+    "wind_speed": 10.8,
     "hourly": [
       {
         "time": "00:00",
@@ -33,32 +33,32 @@
       },
       {
         "time": "09:00",
-        "temp": -0.9,
+        "temp": -0.6,
         "weather": "雪",
         "precip_prob": 61
       },
       {
         "time": "12:00",
-        "temp": 0.5,
-        "weather": "霧雨",
+        "temp": 1.1,
+        "weather": "弱い霧雨",
         "precip_prob": 73
       },
       {
         "time": "15:00",
-        "temp": 0.7,
+        "temp": 1.4,
         "weather": "弱い雨",
         "precip_prob": 75
       },
       {
         "time": "18:00",
         "temp": 1.8,
-        "weather": "晴れ",
+        "weather": "弱い霧雨",
         "precip_prob": 78
       },
       {
         "time": "21:00",
-        "temp": 0.6,
-        "weather": "晴れ時々曇",
+        "temp": 0.4,
+        "weather": "晴れ",
         "precip_prob": 35
       }
     ]
