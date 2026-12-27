@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-28T00:05:14.523472",
+  "generated_at": "2026-12-28T03:06:39.118902",
   "pref": "福岡県",
   "region": "九州・沖縄地方",
   "capital": "福岡",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 3.2,
-    "temp_max": 10.5,
-    "temp_min": 3.1,
+    "temp_now": 4.0,
+    "temp_max": 10.7,
+    "temp_min": 2.9,
     "precip_prob_max": 62,
-    "precip_sum": 19.8,
-    "wind_speed": 5.9,
+    "precip_sum": 17.2,
+    "wind_speed": 3.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 3.2,
-        "weather": "弱い雨",
+        "temp": 2.9,
+        "weather": "霧雨",
         "precip_prob": 29
       },
       {
         "time": "03:00",
-        "temp": 3.4,
-        "weather": "弱い雨",
+        "temp": 4.0,
+        "weather": "弱い霧雨",
         "precip_prob": 55
       },
       {
         "time": "06:00",
-        "temp": 3.8,
-        "weather": "弱い雨",
+        "temp": 3.7,
+        "weather": "雨",
         "precip_prob": 33
       },
       {
         "time": "09:00",
-        "temp": 4.8,
-        "weather": "弱い雨",
+        "temp": 4.4,
+        "weather": "霧雨",
         "precip_prob": 16
       },
       {
         "time": "12:00",
-        "temp": 8.2,
+        "temp": 7.4,
         "weather": "弱い霧雨",
         "precip_prob": 24
       },
       {
         "time": "15:00",
-        "temp": 9.8,
+        "temp": 9.7,
         "weather": "曇り",
         "precip_prob": 59
       },
       {
         "time": "18:00",
-        "temp": 9.6,
-        "weather": "晴れ時々曇",
+        "temp": 9.5,
+        "weather": "晴れ",
         "precip_prob": 55
       },
       {
         "time": "21:00",
-        "temp": 8.1,
-        "weather": "晴れ時々曇",
+        "temp": 8.2,
+        "weather": "弱い霧雨",
         "precip_prob": 24
       }
     ]
@@ -92,11 +92,6 @@
   ],
   "accident_news": [
     {
-      "title": "乗用車と歩行者の事故 道路横断中の女性はねられ意識不明 福岡・古賀市の市道（FBS福岡放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIdndCY1ZFYlRjcWxReEpHV0ZfNmt6QTVEcS1ibFItWlZhb2J2OGhuSV9wMmV6V0dyYVJ4bWhfQ2hhcjJnZ3FzR0tsXzBwX0Z0ai1rYmo1dURtWVNvdUpvOWZHakt5ZTQ3LW1IS1hNQWx2bVJxTXk3b2JJSmJEOE0?oc=5",
-      "date": "Sun, 27 Dec 2026 02:51:02 GMT"
-    },
-    {
       "title": "車が歩道に突っ込む、歩行者3人が接触や転倒 福岡・博多で多重事故 [福岡県]",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZSHNkOEpjUU9fYUF3bDctck1SOU5WNjFvTGU3dUhBejZ4WjlWQWMtSUROZVE0MnUwT0x6MFVIRWJDT0hDbk5hek5JMkQxa0VhcXRtSzh2MEpSYTFTcmVzMzhPQ2NkVmc?oc=5",
       "date": "Thu, 03 Dec 2026 08:00:00 GMT"
@@ -104,7 +99,12 @@
     {
       "title": "国体道路で歩行者の男性が車にはねられる 搬送時に意識なし 信号や横断歩道ない場所を渡っている途中に事故 福岡市",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HWFJ0cGJQTHoyaDV5VnZSMnYyd0FUZzhLcm9KRmVJZElWbUFzRjQ0dzBmSS1US0l5cm1ZMlZsYjRFNGFGQmNlUTBkTklKZw?oc=5",
-      "date": "Sat, 19 Dec 2026 13:55:00 GMT"
+      "date": "Sat, 19 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "乗用車と歩行者の事故　道路横断中の女性はねられ意識不明　福岡・古賀市の市道",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS3I1ZE9Xd3p4eDNMbGxRR1RsWUowNU96X1dEdGxlUmZNM0FxSlU1aGp3NnRlV2tyNlYxSmlKV3drRWtvQTRGQURPNUhkQWVxWVdaNk15N3gwckVfOE9Panc2OHUwS2pLbHlvckRldm5ldlE5Wkc5U094dzdEa1hEZGZuaVBod9IBiwFBVV95cUxPbC15UXJ6UnJmVUlkcEVzQ0JYZUNvQlpCWXYwOGlDcEkzRnNiZk9SZEpUVGdNanFPUnZvRVhrY2h3UURncXdHdUZJWEs2VzdVX0VCQ1pnSzY5UmQ5YXBwSVdzcVUzMm9sV0ZTX3g4OEk0eEZyMTllaTdqcTltbnNIWGpvR3Q3cEM5LU4w?oc=5",
+      "date": "Sun, 27 Dec 2026 02:51:00 GMT"
     },
     {
       "title": "「早めのライト点灯を」夕暮れ以降の交通事故に注意 年末の交通安全運動スタート チラシなど配り呼びかけ 福岡",
