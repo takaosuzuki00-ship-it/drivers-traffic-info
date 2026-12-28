@@ -1,19 +1,78 @@
 {
-  "generated_at": "2026-12-28T06:04:28.860112",
+  "generated_at": "2026-12-28T09:05:29.283212",
   "pref": "愛媛県",
   "region": "四国地方",
   "capital": "松山",
-  "weather": {},
+  "weather": {
+    "code": 61,
+    "weather": "弱い雨",
+    "temp_now": 7.0,
+    "temp_max": 9.2,
+    "temp_min": 3.2,
+    "precip_prob_max": 100,
+    "precip_sum": 8.1,
+    "wind_speed": 11.9,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 3.6,
+        "weather": "晴れ時々曇",
+        "precip_prob": 6
+      },
+      {
+        "time": "03:00",
+        "temp": 4.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 71
+      },
+      {
+        "time": "06:00",
+        "temp": 5.7,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 7.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 90
+      },
+      {
+        "time": "12:00",
+        "temp": 8.5,
+        "weather": "晴れ時々曇",
+        "precip_prob": 69
+      },
+      {
+        "time": "15:00",
+        "temp": 8.9,
+        "weather": "曇り",
+        "precip_prob": 82
+      },
+      {
+        "time": "18:00",
+        "temp": 9.1,
+        "weather": "弱い霧雨",
+        "precip_prob": 96
+      },
+      {
+        "time": "21:00",
+        "temp": 8.5,
+        "weather": "弱い雨",
+        "precip_prob": 98
+      }
+    ]
+  },
   "enforcement_news": [
+    {
+      "title": "12月28日（月）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZQW9FTzZRbml4UmNYUW53U1JiMGJzVnpmWWp4UjVmUE9YTm5fQXJILTdKcWFYWThqMkZZd2pEY3RKSFFGNGNNamJaWTk0TlA2TER6anBvVXBHbGEtdVpkR3U5eXpNcnhxbjVBQzk5b9IBdEFVX3lxTE1nem56ZWZaVWljOU5tUFNhZEJUMW9oQ0FJbWJUblgzYXZpdnV2c1Y1aHpfd2p3M25hUDNydmYwcmhZUmJmXzFQZ1VCQkNmbEZLYUZmRER5djFNNUxHNzRGLTF2amo5Sk1oVWtRVWpKTWFUQndJ?oc=5",
+      "date": "Sun, 27 Dec 2026 20:07:22 GMT"
+    },
     {
       "title": "飲酒運転が5年前の“2倍以上\"に急増…摘発の4割は「自転車」 愛媛県警が年末の取り締まり強化",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ta3dkSDdnclBXV2g2UmxENW1ZUFc0c1RTMWpONm9IM1J6NktrakpZb3BXd3dBUGtJbUNKVVhleG93YzBMN0I0ZFJZR3p4WmVickYwcnJWaVVxVGh0RUh6czFyd2Eyazg?oc=5",
       "date": "Tue, 01 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "12月25日（金）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OUHlPTlFsUjZRLU4yQ0hhdXB4ZzM1dk5SMEpfcnA4LXdhRmw4LXkxSWl6VHE3MU51V0Q4TTVnamhFZEFMN3FnVHA3Q1J0ZVVOcTVkU01RVjZpWE9CSmcwUEREd0h2VWRSY2lPdFhac9IBdEFVX3lxTE5rVDYxR2hfR0NqemlKMWFvNWRZd2g5T3R5dnRWRjVBbGtHOWFyUl9PQVJkZjNaWXpOdUstMnJ6QldWd2RNVlF6TXFldXNpM0pYUlh2Yi1uMjByNXFWTzRYWi1yTG5KeXVuSWdDaXNfQlhxdzhV?oc=5",
-      "date": "Thu, 24 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "飲酒運転根絶を前面に 年末の交通安全県民運動スタート、31日まで検問強化",
@@ -33,9 +92,9 @@
   ],
   "accident_news": [
     {
-      "title": "西予市 交通死亡事故【愛媛】（eat愛媛朝日テレビ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBydTd0U0pnZmRWdm9NX1JNSXY3TGdmeFlHUElwVWFRRzJJaDhSZkhWV05rbnBvOVN0MkswQ3lIZXFRYzVORjRqTjJiLWNhamZFemhwSmxyVXd3WXVROGRlT1hxZDRQOW9Bb21Md3Q3WmJCTEJDWGhac0o4WW0wOXc?oc=5",
-      "date": "Sun, 27 Dec 2026 03:29:10 GMT"
+      "title": "２７日未明 国道で横たわっていた会社員の男性が軽乗用車にはねられ死亡 【愛媛】（テレビ愛媛）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10a2t0eWV0YzJsWm53UktpTE9rc2tpSDZiQXZVRFZhUjNlalR6bHV4YUI4Y0p5dTBJbnRibWl0S3FKSm16VXdOT00yWC1EMzFnV094Y3lvcGJLZE40bzQ0eDRQNVBoRGxwQ1k5Z0Z3STI5aHp2S1lNNHY4Nlk1QVk?oc=5",
+      "date": "Sun, 27 Dec 2026 09:53:01 GMT"
     },
     {
       "title": "交通死亡事故多発 12月死者8人に 自転車の男性 車3台にはねられ死亡【愛媛】",
