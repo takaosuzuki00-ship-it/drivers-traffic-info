@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-28T21:01:45.205631",
+  "generated_at": "2026-12-29T00:01:46.655268",
   "pref": "山形県",
   "region": "東北地方",
   "capital": "山形",
   "weather": {
-    "code": 71,
-    "weather": "弱い雪",
-    "temp_now": 1.8,
-    "temp_max": 6.2,
-    "temp_min": -3.4,
+    "code": 73,
+    "weather": "雪",
+    "temp_now": 0.6,
+    "temp_max": 0.8,
+    "temp_min": -1.8,
     "precip_prob_max": 100,
-    "precip_sum": 9.6,
-    "wind_speed": 5.8,
+    "precip_sum": 4.9,
+    "wind_speed": 4.8,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -3.0,
-        "weather": "曇り",
-        "precip_prob": 6
+        "temp": 0.6,
+        "weather": "霧雨",
+        "precip_prob": 100
       },
       {
         "time": "03:00",
-        "temp": -0.6,
-        "weather": "弱い雪",
-        "precip_prob": 63
+        "temp": -0.0,
+        "weather": "雪",
+        "precip_prob": 100
       },
       {
         "time": "06:00",
-        "temp": 0.8,
-        "weather": "曇り",
-        "precip_prob": 84
+        "temp": -0.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 86
       },
       {
         "time": "09:00",
-        "temp": 3.0,
+        "temp": 0.1,
         "weather": "晴れ",
-        "precip_prob": 63
+        "precip_prob": 78
       },
       {
         "time": "12:00",
-        "temp": 5.7,
-        "weather": "快晴",
-        "precip_prob": 33
+        "temp": 0.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 35
       },
       {
         "time": "15:00",
-        "temp": 4.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 96
+        "temp": 0.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 53
       },
       {
         "time": "18:00",
-        "temp": 2.9,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": -0.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 59
       },
       {
         "time": "21:00",
-        "temp": 1.8,
-        "weather": "強い霧雨",
-        "precip_prob": 100
+        "temp": -1.7,
+        "weather": "弱い雪",
+        "precip_prob": 80
       }
     ]
   },

@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-28T21:01:36.755900",
+  "generated_at": "2026-12-29T00:01:39.667703",
   "pref": "秋田県",
   "region": "東北地方",
   "capital": "秋田",
   "weather": {
-    "code": 75,
-    "weather": "強い雪",
-    "temp_now": 2.4,
-    "temp_max": 4.2,
-    "temp_min": -3.3,
-    "precip_prob_max": 100,
-    "precip_sum": 12.7,
-    "wind_speed": 11.5,
+    "code": 73,
+    "weather": "雪",
+    "temp_now": 1.5,
+    "temp_max": 2.1,
+    "temp_min": -1.4,
+    "precip_prob_max": 98,
+    "precip_sum": 1.4,
+    "wind_speed": 11.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -3.3,
-        "weather": "曇り",
-        "precip_prob": 76
+        "temp": 1.5,
+        "weather": "晴れ",
+        "precip_prob": 8
       },
       {
         "time": "03:00",
-        "temp": -2.9,
+        "temp": 0.8,
         "weather": "晴れ",
-        "precip_prob": 35
+        "precip_prob": 8
       },
       {
         "time": "06:00",
-        "temp": -1.7,
-        "weather": "雪",
-        "precip_prob": 100
+        "temp": 0.2,
+        "weather": "晴れ",
+        "precip_prob": 41
       },
       {
         "time": "09:00",
-        "temp": -0.2,
-        "weather": "強い雪",
-        "precip_prob": 98
+        "temp": -0.9,
+        "weather": "晴れ",
+        "precip_prob": 53
       },
       {
         "time": "12:00",
-        "temp": 0.8,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 1.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 27
       },
       {
         "time": "15:00",
-        "temp": 1.1,
-        "weather": "弱い霧雨",
-        "precip_prob": 100
+        "temp": 0.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 27
       },
       {
         "time": "18:00",
-        "temp": 3.7,
-        "weather": "晴れ",
-        "precip_prob": 98
+        "temp": -0.3,
+        "weather": "雪",
+        "precip_prob": 75
       },
       {
         "time": "21:00",
-        "temp": 2.4,
-        "weather": "晴れ時々曇",
-        "precip_prob": 55
+        "temp": 0.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 96
       }
     ]
   },
