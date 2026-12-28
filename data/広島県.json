@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T18:07:25.633524",
+  "generated_at": "2026-12-28T21:07:08.124385",
   "pref": "広島県",
   "region": "中国地方",
   "capital": "広島",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 7.5,
+    "temp_now": 6.0,
     "temp_max": 8.7,
     "temp_min": 1.6,
-    "precip_prob_max": 29,
+    "precip_prob_max": 22,
     "precip_sum": 0,
-    "wind_speed": 5.8,
+    "wind_speed": 3.4,
     "hourly": [
       {
         "time": "00:00",
@@ -41,34 +41,29 @@
         "time": "12:00",
         "temp": 8.7,
         "weather": "曇り",
-        "precip_prob": 6
+        "precip_prob": 10
       },
       {
         "time": "15:00",
-        "temp": 8.7,
+        "temp": 8.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 29
+        "precip_prob": 22
       },
       {
         "time": "18:00",
-        "temp": 7.5,
+        "temp": 7.2,
         "weather": "晴れ",
-        "precip_prob": 6
+        "precip_prob": 10
       },
       {
         "time": "21:00",
-        "temp": 7.0,
+        "temp": 6.0,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月28日（月）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”複数",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51TkpUQVpOUkVCRDAwdEFTcExBTG9HZEtxTkUxaDRwWW1FbDZzTzQtaW84ejY1RG5JSy16Y1hicV82T0x6QTdpbGNoUUR3QS15dTFIUWtkQ24xT21SalY1bnZoQ1p4dTJ5aDU2UGdRY9IBdEFVX3lxTFA1VDdHQW1wTU1lSlhwamRTeElvVVpBV0J1em5BMTVXT0JFY2FIY0hZYkRXWUpNbm1IQWd2NlN3NWhXaUZjdS14bDV2Wi04QXViVHFiMU10Q3BZZ0drOE1ySkhsTmpJUTVwUUlZSU0tY3BCUWNK?oc=5",
-      "date": "Sun, 27 Dec 2026 20:02:00 GMT"
-    },
     {
       "title": "１２月２４日（木）【高知県 交通取締情報】午前・午後 各警察署別一覧 | 高知のニュース・天気｜KUTV NEWS | KUTVテレビ高知",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yaVRUWXJaZENiaVhvZUM3c1NWTzlkVlk3d3dKRzdZS01kR2dDLXNoTGZxVkY3UDBqdlo4czlvVi1nLWlZQ0U2M0d2QmRiaDY5eEhONUdwMWMtSVE?oc=5",
@@ -78,6 +73,11 @@
       "title": "竹原警察署 令和８年３月中の速度違反取締り計画",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM21CTkJjLVI2OGdYanNSTmg4UUFJNy1BQjJFWV9wZzZWMzEwVlpNNGdhWHhQLWx5YzBJWUYyaWF1bWg1UlE5eG4waUR2X1RuT1lsNGw3LWFxbnkxVDJ0bVVfWmQtaGxxY3cwTE5XSTlndUcwd21GdndwOGM2bWhENEZBNA?oc=5",
       "date": "Mon, 02 Mar 2026 08:00:00 GMT"
+    },
+    {
+      "title": "１２月２６日（土）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KT3JwNzg3VEx5YWw4cTY3MWt5N2lqX1BBR1RNcVRWZ2pnbVhNMlV6Y0VaUDR0bWduZTgzdm5YRi1BWU1pLXVoRDdtYUd1YmFBNnFHUm1aSktqdWxFbzRxUTRFR3YyNlM4cUlMOWNEcEVRUdIBd0FVX3lxTE01NXJrNXBkdHBTY1k3ZW9mSjRNZkxtdGlsRndyNlI1QTNSS1VLTENjc2FudExIb1NINkJ5ZkFlQ3h6M3ZvTEV5ZmtmZWlXQXo4bkQweTFJOFBmQ3hjckc1REd6bXZjU1NlOWk5U2I2UUk0aF9UZlUw?oc=5",
+      "date": "Fri, 25 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "廿日市の道の駅スパ羅漢で暴走対策検問 不正改造車の2人に反則切符",
@@ -92,14 +92,19 @@
   ],
   "accident_news": [
     {
+      "title": "令和８年 広島県内市区町別交通事故発生状況（毎月更新）",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oOERoaVctamlNZnhHTVFEaEtFNUd0UlVpRmNnSkxrbS1TVVJGYnZWb0EycVBMVFdRMUNYRkdwQm9ZOU1FTDFwOHlCcEI2azZWUWthSEUyUVBBOWZleFI1OUZOZzF5dDJNRU5LMkdxbw?oc=5",
+      "date": "Thu, 17 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "広島県内で路面凍結・積雪による交通事故139件 12月26、27日 立ち往生も22件",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0UlF1Zkk5dk9VS0NmWDJDS1NaTXd5NkM1UEtHN19jUDJVZXVTX0ZDWl9XSGpQVGVDUVJNUS1PdXM0T2tiY2hxOXBkM1ZEYy1sQ2NnSG5PZTNSQQ?oc=5",
       "date": "Mon, 28 Dec 2026 05:58:00 GMT"
     },
     {
-      "title": "令和８年 広島県内市区町別交通事故発生状況（毎月更新）",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oOERoaVctamlNZnhHTVFEaEtFNUd0UlVpRmNnSkxrbS1TVVJGYnZWb0EycVBMVFdRMUNYRkdwQm9ZOU1FTDFwOHlCcEI2azZWUWthSEUyUVBBOWZleFI1OUZOZzF5dDJNRU5LMkdxbw?oc=5",
-      "date": "Thu, 17 Dec 2026 08:00:00 GMT"
+      "title": "26・27日に降った雪･･･積雪や凍結のある場所での交通事故把握件数は139件に 東広島が最多の32件（速報値） 広島",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAteHhjR3RIblI2elQ2N1pUZnhPUDBWOHJfcHBQOVUwQ2NtZ1BZb1VtcjBNYmswVDZVaUZmaVBiYm5FZ2xCRFJGcXlmcUt5TFZLX2FFS0J1V29OT2NLanlzaml6bUw2YzNydWxpdV95SmllOU1oZGd0akRTNjZpdWc?oc=5",
+      "date": "Mon, 28 Dec 2026 10:44:14 GMT"
     },
     {
       "title": "雪の影響で交通事故１３９件 県内で２日間に発生 広島県警が公表",
@@ -110,11 +115,6 @@
       "title": "広島県内で路面凍結・積雪による交通事故139件 12月26、27日 立ち往生も22件",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBcEZWZjJXbEJrZjZmVllWMWZxOTVuVkd1c0dzYkZBTU9vTHYtaGdDRElKUTVNT2VqOXhYc21leUJVaF9JYVNjSWVBcw?oc=5",
       "date": "Mon, 28 Dec 2026 05:58:00 GMT"
-    },
-    {
-      "title": "雪の影響で交通事故１３９件　県内で２日間に発生　広島県警が公表",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbmZnUjUxemVFSjZuVzJBNUlOVy0ybUNzZ2dESmJqQXNrZ0RRR3NXRnNXMldlb25lUHZZX3lZUlZ2WVFYVjh0eFhxR0sxWXNXTHJEQUx3bE9DcWFDd0VXcldFUEFlN2JzQ3JSME05ZVp5dE9HV3ZaUWpSV1NJUkVpdWM5Y0g0cEpG0gGIAUFVX3lxTE1uZmdSNTF6ZUVKNm5XMkE1SU5XLTJtQ3NnZ0RKYmpBc2tnRFFHc1dGc1cyV2VvbmVQdllfeVlSVnZZUVhWOHR4WHFHSzFZc1dMckRBTHdsT0NxYUN3RVdyV0VQQWU3YnNDclIwTTllWnl0T0dXdlpRalJXU0lSRWl1YzljSDRwSkY?oc=5",
-      "date": "Mon, 28 Dec 2026 05:47:00 GMT"
     }
   ],
   "official_links": [
