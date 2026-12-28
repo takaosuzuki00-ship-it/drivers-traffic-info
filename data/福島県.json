@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T09:01:49.392916",
+  "generated_at": "2026-12-28T12:01:55.518058",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 2.1,
-    "temp_max": 8.5,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 7.8,
+    "temp_max": 8.6,
     "temp_min": -4.5,
     "precip_prob_max": 99,
-    "precip_sum": 0.7,
-    "wind_speed": 10.0,
+    "precip_sum": 1.1,
+    "wind_speed": 10.7,
     "hourly": [
       {
         "time": "00:00",
@@ -27,13 +27,13 @@
       },
       {
         "time": "06:00",
-        "temp": -3.5,
+        "temp": -4.2,
         "weather": "快晴",
         "precip_prob": 2
       },
       {
         "time": "09:00",
-        "temp": 2.1,
+        "temp": 1.7,
         "weather": "快晴",
         "precip_prob": 0
       },
@@ -51,28 +51,44 @@
       },
       {
         "time": "18:00",
-        "temp": 5.1,
+        "temp": 4.8,
         "weather": "晴れ",
         "precip_prob": 37
       },
       {
         "time": "21:00",
-        "temp": 3.1,
-        "weather": "弱い霧雨",
+        "temp": 3.5,
+        "weather": "霧雨",
         "precip_prob": 88
       }
     ]
   },
-  "enforcement_news": [],
+  "enforcement_news": [
+    {
+      "title": "呼気や免許の有無確認 郡山署、郡山北署など合同検問",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE56NHdTa29YdXpCTVc2dmZNdjUtV2R6Rzh0ZVMwbUpKdHJ4VmdTeWpuYVdJQ0tlRUI1QUlzekt5NnF4R3B6RHBLTEtUOEhzNEE?oc=5",
+      "date": "Sat, 26 Dec 2026 05:36:00 GMT"
+    },
+    {
+      "title": "飲酒運転根絶へ厳罰化 県警が検問強化し撲滅目指す 福島（2026年8月5日掲載）｜中テレNEWS NNN",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mTENMZVZnN2tFSk1vWFNtVzVFYm5FbDBoTXI1RWl3YTBxUDBVbVpteHd4MXI4aFh0TG9MNF9sTUR4Q2M1M20tMEJlaXlUSHZLNUo1TkpYWUV3dTdMS3VhOVdIWnRURF9oYm16VFZRWG14dWZKZVpvcDFXbU5qRlU?oc=5",
+      "date": "Wed, 05 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "飲酒運転根絶へ 石川署が夜間検問",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIemJvTTRyblN5c0NHUW9mRHdNdVZKRjFoZDV1NkNZS2ExamVNNVJYSUxwSFc0TTZER2E5Z2x1X0pzYjVGRmNwQld2SQ?oc=5",
+      "date": "Tue, 29 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "国道４号で夜間検問実施 須賀川署",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBBUWlWdlVEelhiRWFYdWNfRFdPYkRfMmhsalVCZC1UcXM1cXpvUmo4QkZPd0FRZkJzajBtdjE5dkRxbnVkUW1sdjJUV2Z1dEU?oc=5",
+      "date": "Thu, 23 Jul 2026 07:00:00 GMT"
+    }
+  ],
   "accident_news": [
     {
       "title": "高速道の交通事故死者５人 今年の福島県内 令和以降で最多 停車中の事故目立つ",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42OUI1Y3JjTDBCVU05N0hTNWRpMGNoTm12RWZGUTNTU2pXRXJjTXFjbG5HeFZJeU9NSmpRUHFyOE54dHAwUWZjQV8wM1hJUVU?oc=5",
-      "date": "Sun, 27 Dec 2026 06:33:00 GMT"
-    },
-    {
-      "title": "高速道の交通事故死者５人 今年の福島県内 令和以降で最多 停車中の事故目立つ",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJaEZyZHNmNHVCN24xa01oeUFtek9KMllhVnpJWVVZMlNZeS0td1RCRjBSWlo0WUJleHJwZWpJcnNaRUlHa1c2R3BjWQ?oc=5",
       "date": "Sun, 27 Dec 2026 06:33:00 GMT"
     },
     {
@@ -81,14 +97,19 @@
       "date": "Fri, 25 Dec 2026 01:37:01 GMT"
     },
     {
+      "title": "高速道の交通事故死者５人 今年の福島県内 令和以降で最多 停車中の事故目立つ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJaEZyZHNmNHVCN24xa01oeUFtek9KMllhVnpJWVVZMlNZeS0td1RCRjBSWlo0WUJleHJwZWpJcnNaRUlHa1c2R3BjWQ?oc=5",
+      "date": "Sun, 27 Dec 2026 06:33:00 GMT"
+    },
+    {
+      "title": "「イオンモール伊達」開業1カ月、福島県内外から来店客好調 交通量増で渋滞や事故も:地域ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMDFEMUdNVE8yNEpqajlWbnZBeEJDLTRBRWRYbGYweXIwR09KaGlEMXFrZnZzZUdCaWdpYnllWjVpVzBKZ2haUlpYUW1SaHlYOHFVM3JEZHctQ1VrLVY0NmV3eHhUT1A1?oc=5",
+      "date": "Sat, 26 Dec 2026 23:30:00 GMT"
+    },
+    {
       "title": "福島市で8ｃｍの積雪 交通機関にも乱れ スリップ事故も相次ぐ",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sLXVGU2EySmxseDNXWXpkcmFWMVp1OS1QU0NXWWlyUGNNRWFjekVKcUNWQ0NNYTc2amZxZ21LV0RCd19NSFM0YXQ1M2tBNW9yNThReHd3?oc=5",
       "date": "Fri, 25 Dec 2026 07:03:00 GMT"
-    },
-    {
-      "title": "白河市の市道で酒気帯び運転か 27歳の女を現行犯逮捕 交通事故の通報で発覚 福島",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ1Eyc0I5RkgtN1ZBc196QzRDTnZxQ3l0NTFkcXBGRnU1TExNckRqaTRQd1VUNHBNaXRhYVJFbDBnOG9OeFhmU1o5UDJPX0xpOHJDbDJndE5DVkgwQV9HSnBld3RDY3ZNWm1lYkdUOFo4VTBvNmVTem9wMW9keXA4eEJ6VGNmTmc?oc=5",
-      "date": "Thu, 17 Dec 2026 08:00:00 GMT"
     }
   ],
   "official_links": [
