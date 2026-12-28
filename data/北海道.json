@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-29T03:01:35.945907",
+  "generated_at": "2026-12-29T06:01:54.378126",
   "pref": "北海道",
   "region": "北海道地方",
   "capital": "札幌",
-  "weather": {},
+  "weather": {
+    "code": 71,
+    "weather": "弱い雪",
+    "temp_now": -21.0,
+    "temp_max": -7.7,
+    "temp_min": -21.4,
+    "precip_prob_max": 43,
+    "precip_sum": 0.3,
+    "wind_speed": 6.5,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -13.3,
+        "weather": "霧",
+        "precip_prob": 31
+      },
+      {
+        "time": "03:00",
+        "temp": -16.9,
+        "weather": "晴れ",
+        "precip_prob": 2
+      },
+      {
+        "time": "06:00",
+        "temp": -21.0,
+        "weather": "霧",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": -15.9,
+        "weather": "晴れ",
+        "precip_prob": 16
+      },
+      {
+        "time": "12:00",
+        "temp": -8.7,
+        "weather": "曇り",
+        "precip_prob": 18
+      },
+      {
+        "time": "15:00",
+        "temp": -7.9,
+        "weather": "弱い雪",
+        "precip_prob": 35
+      },
+      {
+        "time": "18:00",
+        "temp": -11.2,
+        "weather": "晴れ",
+        "precip_prob": 31
+      },
+      {
+        "time": "21:00",
+        "temp": -16.4,
+        "weather": "晴れ",
+        "precip_prob": 43
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "社説：交通取り締まり 摘発ありきで目的見失ったか",
@@ -26,9 +85,9 @@
       "date": "Sun, 13 Aug 2023 07:00:00 GMT"
     },
     {
-      "title": "年末年始の\"飲酒\"に注意呼びかけ_北海道警察が大型飲酒検問_この日の検挙者は「0」飲んだら運転しない、飲んだ人には運転させない_徹底を呼び掛け〈札幌市〉",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGdElPWEx5ZmxQVmluYzduby1mMUw2VGNhUFREelNqby1telM1TWY0TVFxU0NRTUNqRE14dHBMY3FkaDg1VWJ6ZmFSNXliWXkySm42Q1FMWQ?oc=5",
-      "date": "Sat, 26 Dec 2026 11:02:44 GMT"
+      "title": "北海道で\"過去最高\"の速度超過！ 法定速度時速60kmの市道を「時速183km」で爆走した男が逮捕 「移動式オービス」で検挙される",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE80SUJad0lyM1phcXFBbnc3NkF6VHRRU0RiTEhjd3pCczRQSzlpaWJINWY5MHRtOXJkSkEzZUluQUZYMTdoeEdqTTdR?oc=5",
+      "date": "Mon, 29 Sep 2025 07:00:00 GMT"
     }
   ],
   "accident_news": [
