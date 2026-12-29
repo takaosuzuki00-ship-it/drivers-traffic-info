@@ -1,19 +1,78 @@
 {
-  "generated_at": "2026-12-30T00:04:12.145296",
+  "generated_at": "2026-12-30T03:06:21.544260",
   "pref": "和歌山県",
   "region": "近畿地方",
   "capital": "和歌山",
-  "weather": {},
+  "weather": {
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 5.7,
+    "temp_max": 9.8,
+    "temp_min": 4.7,
+    "precip_prob_max": 0,
+    "precip_sum": 0,
+    "wind_speed": 4.7,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 6.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "03:00",
+        "temp": 5.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "06:00",
+        "temp": 4.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 7.0,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 9.3,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 9.7,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 7.1,
+        "weather": "晴れ",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 5.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 0
+      }
+    ]
+  },
   "enforcement_news": [
-    {
-      "title": "12月29日（火）【熊本県 交通取締情報 午前・午後・夜間】",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YWEs1ZE9OekJ3NWZycEtRcE5XODhTSDlPbGNOUVptY0pVRk1QNUFrcm1CamszclpsWWR1dGszLUZjT0V0NVJqMzF2MEVObTdXcUhlQ2JnNk5kWnVSa3dtTHlnbWRqM2V1bmlGa0FxMNIBdEFVX3lxTE1rNHd6Tk0xOEh0amJDUXZsQXpHa1BvTGZFQXFGTmVLYjFUVWtneG5ZQXlPa1NJdDNtZFMzU1d5TmVRVEpVWWFZYUVHOHFDZHV1T0tnNEk5S2ZLLUNZQUd3R09XUjZ4WEdQcXlVR01xNGl3MENw?oc=5",
-      "date": "Mon, 28 Dec 2026 20:10:02 GMT"
-    },
     {
       "title": "１２月２３日（水）【高知県 交通取締情報】午前・午後 各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqS2xUdXV6WHUybUFNTExxRFlycG5Ib3dSQmd4MHY3MV80dU1DWFZxejNUMFBuam5QS3cwNDZWeFZNY3pUdVRoXzUwSHhXbDdONWxoQTF2MA?oc=5",
       "date": "Tue, 22 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "12月29日（火）【熊本県 交通取締情報 午前・午後・夜間】",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YWEs1ZE9OekJ3NWZycEtRcE5XODhTSDlPbGNOUVptY0pVRk1QNUFrcm1CamszclpsWWR1dGszLUZjT0V0NVJqMzF2MEVObTdXcUhlQ2JnNk5kWnVSa3dtTHlnbWRqM2V1bmlGa0FxMNIBdEFVX3lxTE1rNHd6Tk0xOEh0amJDUXZsQXpHa1BvTGZFQXFGTmVLYjFUVWtneG5ZQXlPa1NJdDNtZFMzU1d5TmVRVEpVWWFZYUVHOHFDZHV1T0tnNEk5S2ZLLUNZQUd3R09XUjZ4WEdQcXlVR01xNGl3MENw?oc=5",
+      "date": "Mon, 28 Dec 2026 20:10:02 GMT"
     },
     {
       "title": "１２月２９日（火）【高知県 交通取締情報】午前・午後　各警察署別一覧",
@@ -21,9 +80,9 @@
       "date": "Mon, 28 Dec 2026 20:16:13 GMT"
     },
     {
-      "title": "１２月２７日（日）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kTVdCSGFDTG9mczN2alVCaTBjS1ZoeWRkUXVEMjZ4VUpBMi1wWl9CNklLNFNFbHR1RTVoLVF5VFRhVHdKWE1obzRpTncwV3ZYcmh0YkZKbnNCcm9taVNVN29UTFEzOUVVR25oSEJOOXRyd9IBd0FVX3lxTE9aN2ZaMlF0dVZSY0xwZDVFakR6RTVNaVRuaWhiY0lNYWxDc3ZJUnZ4Y1RXWDNHQjVRYVBkSDVBTGp6bXhLYlo3VnhMejRyY3ozc2kxWm1UY3VfZ045cWRKalhocFNNTE1TZlFCWkFhcTNyZlNCLUtB?oc=5",
-      "date": "Sat, 26 Dec 2026 20:00:00 GMT"
+      "title": "12月29日（火）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12R2dkSjVGYW1fMG11WUppVF8tNkx6d1JhZXE0RU9wcEFDX2NudDc0RjIyZUJNYm00X05iS1VOam8wel9HZ3o4aGZGZktaZ1N4Njd6Q0l4V1FvRkRiRXRDcndUeHp1WEJiakdDb2hhWdIBdEFVX3lxTE11UnB1Q1N4MlFQNG11VmRSV0dHc09XazZ6QlBZenRFNHdMZktaYXQwbG94d1NyMGFQQWwxaU1ENmV5LXhjaFZCWld6a1hrdVc0ZFJ5TF9XQWZVWG5xQnVVVTRHa3BLT0NjSTA3eHBMUFRBbWEz?oc=5",
+      "date": "Mon, 28 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "都道府県警察／6月の公開交通取締り情報更新、速度違反などを取締り",
@@ -46,16 +105,6 @@
       "title": "交通事故ゼロへ 秋の行楽地で啓発、和歌山県串本",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5JM2hZQlNWdm9CYmhRRUVlNnhOcUNFek9aemg0ZmNybjhmUW43MnYzQlNFaW9EcWZMT0hSdDJqbldWTUdOaDE0Z1l5bHFxbjQ?oc=5",
       "date": "Tue, 22 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "死亡事故 自治体職員を逮捕",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5zS3F5aWZGYWZxbThhcVNLQjRRR2h4TVdzOWQ5TVhNajhkazhqQ01BQUlRbGd1WWNFQkRlb2JEaUVzYzBtcGR6RURfcFhjS3BuamQ2R3pWY0lsZE5OTmtRMnc4M1E?oc=5",
-      "date": "Sun, 27 Dec 2026 06:26:10 GMT"
-    },
-    {
-      "title": "車とロードバイク衝突 男性死亡",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pYTlpN05SM0VURkVuZjl1dl9pZ1JIZlVoMFc3TUw4RGh4R1huQWVZRW1iVS1aSmRDY2ppLWZBRGV5Q1ZkZlNGNGhfM3IySVVm?oc=5",
-      "date": "Sun, 27 Dec 2026 02:17:27 GMT"
     }
   ],
   "official_links": [
