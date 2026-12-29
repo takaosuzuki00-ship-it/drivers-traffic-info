@@ -1,82 +1,72 @@
 {
-  "generated_at": "2026-12-29T21:08:26.754195",
+  "generated_at": "2026-12-30T00:05:17.707150",
   "pref": "佐賀県",
   "region": "九州・沖縄地方",
   "capital": "佐賀",
   "weather": {
-    "code": 53,
-    "weather": "霧雨",
-    "temp_now": 5.5,
-    "temp_max": 10.9,
-    "temp_min": 3.5,
-    "precip_prob_max": 8,
-    "precip_sum": 0.6,
-    "wind_speed": 5.2,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 4.1,
+    "temp_max": 11.0,
+    "temp_min": 0.6,
+    "precip_prob_max": 46,
+    "precip_sum": 0,
+    "wind_speed": 3.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 5.9,
-        "weather": "晴れ時々曇",
+        "temp": 4.1,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 5.8,
-        "weather": "霧雨",
+        "temp": 2.5,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "06:00",
-        "temp": 5.8,
-        "weather": "晴れ",
-        "precip_prob": 8
+        "temp": 0.9,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 6.5,
+        "temp": 2.8,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 10.7,
+        "temp": 9.0,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 10.2,
-        "weather": "快晴",
+        "temp": 11.0,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 7.6,
-        "weather": "快晴",
+        "temp": 8.6,
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 5.5,
-        "weather": "快晴",
-        "precip_prob": 0
+        "temp": 7.5,
+        "weather": "曇り",
+        "precip_prob": 20
       }
     ]
   },
   "enforcement_news": [
     {
-      "title": "12月25日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBJdVU0amNSSHlsMGFNeVlOd0tsZVh0NG80bnQtLU5fSUxXNFMxc2NmOURuNE45RXRPUW9kT2drS1R3TW1xMDI2Ry1NUTlJY3Exb3lYNDRKTGpLUFBtMXVWVWFKRGRLYXAyV05NdTFn?oc=5",
-      "date": "Thu, 24 Dec 2026 20:05:05 GMT"
-    },
-    {
       "title": "知事選告示前にすでに違反警告1件 県警が約1280人体制で取り締まりへ【佐賀県】｜佐賀のニュース",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RZVBPUm9vLXl0QXJ3WkI1MTNUOWcxb1FYbHBFNm5MTk9jOVZmU2J2U0xwQWZMZTlmY2pILWhIUU1WX19fTnJ3TlJWeW5VNDZiMUhjZmRHOXA2Wklac25EaXBB?oc=5",
-      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title": "佐賀県知事選で選挙違反取締本部を設置 佐賀県警、約1280人態勢で警戒 | 行政・社会 | 佐賀県のニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rY0NXYWFrMlVfVGJXRThja1pOVWF5T0ZRTmRaS1EwcVBVUk45OGtEY19TRy1xRjllTGp4Y2NkSWEyaGhZc1JRWUVJYmh1SjdtNjJuMWxB?oc=5",
       "date": "Fri, 27 Nov 2026 08:00:00 GMT"
     },
     {
@@ -85,16 +75,36 @@
       "date": "Wed, 23 Dec 2026 20:11:23 GMT"
     },
     {
+      "title": "佐賀県知事選で選挙違反取締本部を設置 佐賀県警、約1280人態勢で警戒 | 行政・社会 | 佐賀県のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rY0NXYWFrMlVfVGJXRThja1pOVWF5T0ZRTmRaS1EwcVBVUk45OGtEY19TRy1xRjllTGp4Y2NkSWEyaGhZc1JRWUVJYmh1SjdtNjJuMWxB?oc=5",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title": "福岡市博多区中洲で大規模な飲酒検問実施（2026年12月11日掲載）｜FBS NEWS NNN",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeXBvTTVHekRaTkw2RFB0VXE3cFVtaUNJNXJRUFFaeEZQM3I5SURjZnVGc0xjUVQwTFZickdGUThwT05kWkllXzE4c19BSnZBRExmTUdZUEdMQ1VfRHFYZlA0QkpNQ09ETU9MYVFHNXdVZkdzVmJET1pFYjJfT1BNYmthVTNfVW8?oc=5",
       "date": "Sun, 13 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "検問で酒の臭い、車内にこもって飲酒検知を５０分拒否…助手席側の窓ガラス割って２２歳女の容疑者逮捕",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52TXZES0NONWlXQUJwWEpaX3dIWkc1RVU1Z185RG4tc2U0czJTa3ZUOGoteW1MUU5Na0pUdktPbzBrazRUZ1Q4czJEWnROUjZVSE5uYmdlT3duRk5za1kzR2lYTHlDbXpIWUI5TVpkclVHQQ?oc=5",
+      "date": "Tue, 25 Aug 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
     {
+      "title": "交差点に“ほぼ等身大の警察官” 交通死亡事故を防ぐ「見守りポリス」設置【佐賀県】｜佐賀のニュース",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yMEhwV1FMWjF2UG8tRERFUkRyaTFCbFAtLXJ3TUZVc0lrUFBSc3pNNC1SS3JLdncwQ3lDRWVTU21wSmdpTlIxQlc5dVlmUWlSWkdDbGxzcmpYdW53bHgtZHV3?oc=5",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "交通事故抑止へ「見守りポリス」 佐賀県内24カ所に設置へ",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kSXpNVzNERC02UUd1b09femNVU0xMaWFNQWhpMXFOclRFbnpVN2JadGlQS2ZWYzcxVW02b3pEWjhFUGpBUjI0amktV3RhTlViMGpFWnJ3?oc=5",
       "date": "Fri, 18 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "【お知らせ】交通事故被害者の方へのチケット贈呈式を実施しました",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MNDR1dVFUZXNTblpvbnVMWncycXVVVGNxLTUwUXBnQnBCeTVLOFUzNG1kakZ2VHVuSUgxWkU4bkFrMVZXcDc2OGJLWHp2b2F3WFAtYw?oc=5",
+      "date": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
       "title": "佐賀で多重事故、１１人けが 鹿児島の高校生ら",
@@ -102,19 +112,9 @@
       "date": "Mon, 28 Dec 2026 10:46:48 GMT"
     },
     {
-      "title": "交通事故抑止へ「見守りポリス」 佐賀県内24カ所に設置へ",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxZlpyNnBfdlRVc3ZYSVZlbnhIQ3QwWXhESks2YUd4OFd1eFZMaXg1cEU1T0xIblVVQjRmVmlUZUxoYVFrRW5iRU9ySQ?oc=5",
-      "date": "Fri, 18 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "交通死亡事故「ゼロチャレンジ」実施 佐賀県警、10月から啓発強化 例年、年末にかけ増加傾向 | 行政・社会 | 佐賀県のニュース",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9venh0SDE1SzdXZkpUdzdwNFRVS01RWTJzX013QWNqQ2Y0Z1RVOFhwMjZqcVNTdXJPbENhQ0huQmo5RUJLSG5RREl4Z29KcmpPSFRSTlNR?oc=5",
       "date": "Wed, 30 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title": "虹の松原死亡事故 佐賀・唐津市も控訴せず",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iSUt4VndGc0NVUHluUmM5dWpkZ0xQWnlaUWRFdTkzNXpBdmpkNDBvZlVrRlFCaVVEMm5TeFlvaU9jbFZiNkpOOGpKWm1lRXpYbDRXYjJB?oc=5",
-      "date": "Tue, 22 Dec 2026 21:00:00 GMT"
     }
   ],
   "official_links": [
