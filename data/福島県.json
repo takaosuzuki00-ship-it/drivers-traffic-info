@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-12-30T03:04:11.389078",
+  "generated_at": "2026-12-30T06:01:41.534449",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
   "weather": {
     "code": 73,
     "weather": "雪",
-    "temp_now": -1.2,
+    "temp_now": -0.1,
     "temp_max": 3.6,
-    "temp_min": -1.6,
+    "temp_min": -1.7,
     "precip_prob_max": 90,
-    "precip_sum": 1.2,
-    "wind_speed": 4.3,
+    "precip_sum": 1.1,
+    "wind_speed": 9.4,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -0.3,
+        "temp": -0.0,
         "weather": "快晴",
         "precip_prob": 90
       },
       {
         "time": "03:00",
-        "temp": -1.2,
-        "weather": "弱い雪",
+        "temp": -0.3,
+        "weather": "雪",
         "precip_prob": 65
       },
       {
         "time": "06:00",
-        "temp": 0.1,
-        "weather": "弱い霧雨",
+        "temp": -0.1,
+        "weather": "弱い雪",
         "precip_prob": 78
       },
       {
         "time": "09:00",
         "temp": 1.7,
-        "weather": "快晴",
+        "weather": "弱い霧雨",
         "precip_prob": 33
       },
       {
@@ -45,7 +45,7 @@
       },
       {
         "time": "15:00",
-        "temp": 3.2,
+        "temp": 3.1,
         "weather": "快晴",
         "precip_prob": 0
       },
@@ -57,39 +57,13 @@
       },
       {
         "time": "21:00",
-        "temp": -1.0,
+        "temp": -0.6,
         "weather": "晴れ",
         "precip_prob": 0
       }
     ]
   },
-  "enforcement_news": [
-    {
-      "title": "12月29日（火）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12R2dkSjVGYW1fMG11WUppVF8tNkx6d1JhZXE0RU9wcEFDX2NudDc0RjIyZUJNYm00X05iS1VOam8wel9HZ3o4aGZGZktaZ1N4Njd6Q0l4V1FvRkRiRXRDcndUeHp1WEJiakdDb2hhWdIBdEFVX3lxTE11UnB1Q1N4MlFQNG11VmRSV0dHc09XazZ6QlBZenRFNHdMZktaYXQwbG94d1NyMGFQQWwxaU1ENmV5LXhjaFZCWld6a1hrdVc0ZFJ5TF9XQWZVWG5xQnVVVTRHa3BLT0NjSTA3eHBMUFRBbWEz?oc=5",
-      "date": "Mon, 28 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "12月26日（土）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NNnRqSnVRYTd1bE8waGFTRE11NldEdE5QbVNNbkpyMFV0ZTJPME9Xb25mR24xblc4R1Fld0hjTE1XdnZDdWxpbEs2WlVtU1BVZlZFLWVPUVlLNTU3WnY4d1EtMGJEZDdvWGtnSnNB?oc=5",
-      "date": "Fri, 25 Dec 2026 20:14:11 GMT"
-    },
-    {
-      "title": "自転車ルール…漫画に 福島・会津若松署制作、青切符の違反具体例紹介（福島民友新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZWRKbnd0V0tBdk5fektObzljdFFxSDl1X1dSOGYtRFZfQ3BKOHE4WkpfMmt2UWRGdTk3REwyZDFoRWQ2a1cyMzUtWFRudS1ucUY1SEM3RllnOGpoSzFlLWc4Vm1QcURKcFVnM1BTc0RVZDlTNHlLUFhHWkRxak0?oc=5",
-      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "12月25日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり (2026年12月25日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zUW00anBDYldra0xfYWNMZVpZNFo0TXBJMWl4Qll3TWZJWGh1Q3pJN3RETDlQX210SmxZUWVsT1hZek5YRHlvUGdicGUyZVFZckkwOS1HdTluLVVHWEE?oc=5",
-      "date": "Thu, 24 Dec 2026 20:02:00 GMT"
-    },
-    {
-      "title": "12月29日（火）【熊本県 交通取締情報 午前・午後・夜間】",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YWEs1ZE9OekJ3NWZycEtRcE5XODhTSDlPbGNOUVptY0pVRk1QNUFrcm1CamszclpsWWR1dGszLUZjT0V0NVJqMzF2MEVObTdXcUhlQ2JnNk5kWnVSa3dtTHlnbWRqM2V1bmlGa0FxMNIBdEFVX3lxTE1rNHd6Tk0xOEh0amJDUXZsQXpHa1BvTGZFQXFGTmVLYjFUVWtneG5ZQXlPa1NJdDNtZFMzU1d5TmVRVEpVWWFZYUVHOHFDZHV1T0tnNEk5S2ZLLUNZQUd3R09XUjZ4WEdQcXlVR01xNGl3MENw?oc=5",
-      "date": "Mon, 28 Dec 2026 20:10:02 GMT"
-    }
-  ],
+  "enforcement_news": [],
   "accident_news": [
     {
       "title": "酒気帯び運転疑いで74歳男逮捕 交通事故起こし発覚 福島・いわき（福島民友新聞）",
@@ -102,14 +76,14 @@
       "date": "Sun, 27 Dec 2026 06:33:00 GMT"
     },
     {
-      "title": "福島市の市道で死亡事故 ライトバンと自転車が接触し93歳の男性が死亡：ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jRUJHbkF6dDVJRV8yZFFXSXNyM3ZiV0xhZWx5bU42MmY4N1E1V3dzSS02X3gxYTBWNG54dmFBeHVfUjNIZmllS3ppazJQVGtxc05ubUtaenl3a2FVZnptQlJnOEVSMHY1N3pfX3BMUzRON25EVFU2dExB?oc=5",
-      "date": "Tue, 29 Dec 2026 02:50:00 GMT"
-    },
-    {
       "title": "高速道の交通事故死者５人 今年の福島県内 令和以降で最多 停車中の事故目立つ",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJaEZyZHNmNHVCN24xa01oeUFtek9KMllhVnpJWVVZMlNZeS0td1RCRjBSWlo0WUJleHJwZWpJcnNaRUlHa1c2R3BjWQ?oc=5",
       "date": "Sun, 27 Dec 2026 06:33:00 GMT"
+    },
+    {
+      "title": "福島市の市道で死亡事故 ライトバンと自転車が接触し93歳の男性が死亡：ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jRUJHbkF6dDVJRV8yZFFXSXNyM3ZiV0xhZWx5bU42MmY4N1E1V3dzSS02X3gxYTBWNG54dmFBeHVfUjNIZmllS3ppazJQVGtxc05ubUtaenl3a2FVZnptQlJnOEVSMHY1N3pfX3BMUzRON25EVFU2dExB?oc=5",
+      "date": "Tue, 29 Dec 2026 02:50:00 GMT"
     },
     {
       "title": "「イオンモール伊達」開業1カ月、福島県内外から来店客好調 交通量増で渋滞や事故も:地域ニュース",
