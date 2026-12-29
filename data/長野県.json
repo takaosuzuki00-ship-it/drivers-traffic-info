@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-29T15:03:20.361385",
+  "generated_at": "2026-12-29T18:05:13.440954",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
-  "weather": {},
+  "weather": {
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 2.2,
+    "temp_max": 6.3,
+    "temp_min": -0.1,
+    "precip_prob_max": 100,
+    "precip_sum": 1.0,
+    "wind_speed": 4.1,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 1.2,
+        "weather": "晴れ",
+        "precip_prob": 98
+      },
+      {
+        "time": "03:00",
+        "temp": 0.3,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": 0.1,
+        "weather": "晴れ",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": 2.2,
+        "weather": "快晴",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 5.8,
+        "weather": "快晴",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 5.4,
+        "weather": "快晴",
+        "precip_prob": 80
+      },
+      {
+        "time": "18:00",
+        "temp": 2.2,
+        "weather": "晴れ",
+        "precip_prob": 80
+      },
+      {
+        "time": "21:00",
+        "temp": 0.6,
+        "weather": "弱い霧雨",
+        "precip_prob": 88
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "【生活道路の法定速度・30キロに引き下げ】「オービス・速度違反自動取締装置」設置して長野県警が違反の取り締まり「速度抑止によって交通事故をなくす、これが一番のねらい」",
