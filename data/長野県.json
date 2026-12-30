@@ -1,64 +1,64 @@
 {
-  "generated_at": "2026-12-31T03:02:49.524486",
+  "generated_at": "2026-12-31T06:02:31.919189",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
   "weather": {
     "code": 61,
     "weather": "弱い雨",
-    "temp_now": -0.1,
-    "temp_max": 8.9,
-    "temp_min": -0.8,
+    "temp_now": 0.1,
+    "temp_max": 9.2,
+    "temp_min": -0.5,
     "precip_prob_max": 90,
-    "precip_sum": 6.4,
-    "wind_speed": 5.4,
+    "precip_sum": 4.6,
+    "wind_speed": 2.9,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -0.8,
+        "temp": -0.5,
         "weather": "曇り",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": -0.1,
-        "weather": "晴れ時々曇",
+        "temp": 0.6,
+        "weather": "曇り",
         "precip_prob": 2
       },
       {
         "time": "06:00",
-        "temp": -0.4,
+        "temp": 0.1,
         "weather": "快晴",
         "precip_prob": 4
       },
       {
         "time": "09:00",
-        "temp": 2.1,
+        "temp": 2.3,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 7.8,
-        "weather": "晴れ",
+        "temp": 8.0,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 8.7,
-        "weather": "晴れ",
+        "temp": 9.0,
+        "weather": "晴れ時々曇",
         "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 5.1,
-        "weather": "弱い霧雨",
+        "temp": 5.5,
+        "weather": "霧雨",
         "precip_prob": 49
       },
       {
         "time": "21:00",
-        "temp": 4.4,
-        "weather": "弱い雨",
+        "temp": 4.1,
+        "weather": "強い霧雨",
         "precip_prob": 90
       }
     ]
