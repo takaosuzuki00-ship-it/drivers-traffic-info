@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T09:02:48.861694",
+  "generated_at": "2026-12-30T12:37:25.123181",
   "pref": "山梨県",
   "region": "中部地方",
   "capital": "甲府",
   "weather": {
-    "code": 1,
-    "weather": "晴れ",
-    "temp_now": 2.0,
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 7.2,
     "temp_max": 8.8,
-    "temp_min": -0.4,
-    "precip_prob_max": 4,
+    "temp_min": -0.7,
+    "precip_prob_max": 6,
     "precip_sum": 0,
     "wind_speed": 1.5,
     "hourly": [
@@ -27,19 +27,19 @@
       },
       {
         "time": "06:00",
-        "temp": 0.4,
+        "temp": -0.1,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 2.0,
+        "temp": 1.9,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 6.7,
+        "temp": 6.6,
         "weather": "快晴",
         "precip_prob": 0
       },
@@ -51,15 +51,15 @@
       },
       {
         "time": "18:00",
-        "temp": 5.2,
+        "temp": 5.1,
         "weather": "快晴",
         "precip_prob": 2
       },
       {
         "time": "21:00",
-        "temp": 3.3,
+        "temp": 3.1,
         "weather": "晴れ",
-        "precip_prob": 4
+        "precip_prob": 6
       }
     ]
   },
