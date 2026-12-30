@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-30T06:04:17.557798",
+  "generated_at": "2026-12-30T09:05:08.407694",
   "pref": "大分県",
   "region": "九州・沖縄地方",
   "capital": "大分",
   "weather": {
-    "code": 51,
-    "weather": "弱い霧雨",
-    "temp_now": 4.3,
+    "code": 2,
+    "weather": "晴れ時々曇",
+    "temp_now": 5.1,
     "temp_max": 10.1,
-    "temp_min": 3.8,
-    "precip_prob_max": 59,
-    "precip_sum": 0.1,
-    "wind_speed": 8.9,
+    "temp_min": 3.7,
+    "precip_prob_max": 82,
+    "precip_sum": 0,
+    "wind_speed": 7.6,
     "hourly": [
       {
         "time": "00:00",
@@ -27,13 +27,13 @@
       },
       {
         "time": "06:00",
-        "temp": 4.3,
+        "temp": 4.4,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 5.2,
+        "temp": 5.1,
         "weather": "快晴",
         "precip_prob": 0
       },
@@ -52,33 +52,18 @@
       {
         "time": "18:00",
         "temp": 9.4,
-        "weather": "晴れ時々曇",
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 8.1,
+        "temp": 8.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 31
+        "precip_prob": 45
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "１２月２５日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QeklseXFKOUUtaW04b0xUMU9FU2d2UTZrZDJoalZFSmdEdzg1SVZkeFdYUHB0cFlaYjdHa2hIQk9KdUtDcW1IdUF0ZEdtcDRoMjVOdExOLTVJRkl2ci1sVFZTR1plUGFCd0thR3ZB?oc=5",
-      "date": "Thu, 24 Dec 2026 20:12:19 GMT"
-    },
-    {
-      "title": "１２月２７日（日）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kTVdCSGFDTG9mczN2alVCaTBjS1ZoeWRkUXVEMjZ4VUpBMi1wWl9CNklLNFNFbHR1RTVoLVF5VFRhVHdKWE1obzRpTncwV3ZYcmh0YkZKbnNCcm9taVNVN29UTFEzOUVVR25oSEJOOXRyd9IBd0FVX3lxTE9aN2ZaMlF0dVZSY0xwZDVFakR6RTVNaVRuaWhiY0lNYWxDc3ZJUnZ4Y1RXWDNHQjVRYVBkSDVBTGp6bXhLYlo3VnhMejRyY3ozc2kxWm1UY3VfZ045cWRKalhocFNNTE1TZlFCWkFhcTNyZlNCLUtB?oc=5",
-      "date": "Sat, 26 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "12月21日（月）【岩手県】 日中・夜間の交通取締情報",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EbzdnUldYcVhtNTR4UmNvdHF0UnllcjNQQ21uYXpwWWRzcEZzX3V1eVJLWVlFbm5rd2ZvaHNDSm5Ua3Riek9yZnhtN1FuRFRQcS1Ja2JDM0x6VWxoMG9pT1R1THlEQlhIS1BuaEo0Z9IBdEFVX3lxTE1hY0ozVk9mZFVGc2RZRmRGcE9NdVpiS2l3UzBxWWotckJQZUNVVm9selpzVnNRWDR1cE9IYWZKdmZoTGFhQ0xyTUN2cnltZjBrQnBKWHBvSFJCQ0F0bGxXdFB2RkQxd0FtT0JFVTZjZzVGT0oy?oc=5",
-      "date": "Sun, 20 Dec 2026 20:00:00 GMT"
-    },
     {
       "title": "れいわ・山本太郎代表、大分市の高速道を時速149キロで走行 速度超過で摘発…罰金9万円、90日の運転免許停止処分",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52eE85V0VKZzdYUU5TU1djUll4U2lMY2R6YVV0MC1TSmhVMFdUNVNXRkxYbFAzX0JRTTNPdDJFOE9ETmlFaldqZmNFTEVQVmVmSjFvdjJfTWVjYW95QXdjV19WcEJtRzZKTEhKY2U5MG80d2NyNC00bmtn?oc=5",
@@ -88,33 +73,38 @@
       "title": "県内での摘発ゼロ 生活道路30キロ引き下げから1か月 「出会い頭」事故は多発…安全確認を 大分",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CUnREUWRNcUtEdW94MWZXelMxa200M2lpYVJuRmU0Y3FjMF8wbHYyNXpaM1d6WnNNT1BGaElFdjdvSFN2SG8yRTJDWUk4RHgtb0FNVVhMSl9jZw?oc=5",
       "date": "Wed, 14 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "速度違反摘発で虚偽書類か 神奈川県警、書類送検へ（共同通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxaVFSOHdOMXhRRWtBTXZRRTdSRVJFT3FFSjBNZnRnM3VJVVpSZ1NuMWRkNW5KdUxHLTh3cjRNY2VSYjAyWmkwb2xpR1doOGY3V3ZLdVFSc3pEWXBkQ0VDa01NVEFNekd0dDc1V3RVd0R5bUpQN3c2NTkwY2VWTGs?oc=5",
+      "date": "Sat, 14 Feb 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
-    {
-      "title": "【速報】大分の路上ではねられ男女2人死亡",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRV0NSS3prLW9nczRaRGhLVGYzSXpHcnBSRUxvdGVzLXhDLUU2UG5FN0UxOVJmMmJOdndIQ2FyQ3NfT1BEMHg4R091Yw?oc=5",
-      "date": "Tue, 29 Dec 2026 15:19:45 GMT"
-    },
     {
       "title": "大分の路上ではねられ男女2人死亡（共同通信）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWdndGYTRrWGR1QnBPZVUwOGRMMlR2OTFqNkhIQkd0Y0dpdkZ3c2ZNaUdsVVF2RHkyMFNsUGJRWVlvSlhxM1ZzamlXbnFiU0tqVmcxTmlsSkwxQ3NRY0lUUnlYaU5jajQ1WmRiMXpaTjgxOEVDQW0tYWJtcE1LSG8?oc=5",
       "date": "Tue, 29 Dec 2026 15:23:33 GMT"
     },
     {
+      "title": "【速報】大分の路上ではねられ男女2人死亡",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBRV0NSS3prLW9nczRaRGhLVGYzSXpHcnBSRUxvdGVzLXhDLUU2UG5FN0UxOVJmMmJOdndIQ2FyQ3NfT1BEMHg4R091Yw?oc=5",
+      "date": "Tue, 29 Dec 2026 15:19:45 GMT"
+    },
+    {
+      "title": "交通事故後に別の車にはねられたか 2人死亡 大分 宇佐",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PQkFNa3c4ZFBsUVl5cFBORmlNc3hYczR4VkQxck1YTzVQSnZCM3doU200SWRRZjRDLVlsTmlhSnFmYVlZR1Bkc01RRldCXzJ4ZG1zbWJzeGhrQkVKNFlV?oc=5",
+      "date": "Tue, 29 Dec 2026 21:41:43 GMT"
+    },
+    {
+      "title": "国道ではねられ2人死亡 大分県宇佐市",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42cG1WOHNmZmczSE5KWk5na09TakZqcWtlZkFhRmk4clNQekZpVzdWZm90SUpVamtIVENhZk1CSm1BbkMzZlB0QnpSUHV0QQ?oc=5",
+      "date": "Tue, 29 Dec 2026 16:00:01 GMT"
+    },
+    {
       "title": "日没時の交通事故防止へ、大分県警が「サンセット」活動　車・自転車・歩行者に３項目の注意点",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03LXhmMjdabFdLVzhVTVJHVGJmakFuMWw4MjJoZmdYbGVfQmtESEhiNVdlaXBXRkF4YVd4UVd6WG9zM0ZFSmdIX3NCMklxeVhRUUEtNUNNa1FiQ1ZRV0lpX1MtXzlPcG9oRTJSYng2UlktcnVBZkHSAYIBQVVfeXFMTnAwSElEQ25Fc3g0Q0lpbGhfYjQwZXotVXp1OTd5VXItTEtWMVgzZkFzSF8tU05pLUZ4N1pjeEpKY3NvaEZVQWFxMVkyYjFDeWRKNUdWNU9oSV84MW1Qd3Y4NTRMNERtY2kzXzQxcENYeW10VFNmRDF3S0p0Z1pkSVdDdw?oc=5",
       "date": "Tue, 20 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "今年の交通事故死者33人、年末の事故防止へ 事故ゼロ運動の開始式、取り締まりや啓発を強化",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nNExyUGh0RGtfb3puakNlQ2h5QTNwZ1FhaGZKRVBoY0g3Xzg0YmQ4eDJvdmdNc2hMQnRLaEpQZWdJdU1zWjZZNkhLWXdxYVBQNVh4cFh0ZUtlT2NIT2dlLUJlLS1tYVU?oc=5",
-      "date": "Wed, 09 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "男女2人はねられ死亡 別の事故で路上にいたか 大分・宇佐市の国道 [大分県]",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16MEh3SXNNTnZHUnp4RExhdzhNbVhIZnE2aFBfWlpUbmdBVnRvMEw3REhqcjZ2cUVPd1lRYWp0NlhjRXB1dDNrVThtU3JkMU85WUZMWlJsSVhGMlU1NjlvTlpWZ2RzS1k?oc=5",
-      "date": "Tue, 29 Dec 2026 16:50:00 GMT"
     }
   ],
   "official_links": [
