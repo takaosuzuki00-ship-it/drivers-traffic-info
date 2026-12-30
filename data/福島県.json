@@ -1,11 +1,117 @@
 {
-  "generated_at": "2026-12-30T12:32:07.424805",
+  "generated_at": "2026-12-30T15:01:54.241750",
   "pref": "福島県",
   "region": "東北地方",
   "capital": "福島",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 73,
+    "weather": "雪",
+    "temp_now": 3.1,
+    "temp_max": 3.8,
+    "temp_min": -1.5,
+    "precip_prob_max": 100,
+    "precip_sum": 1.1,
+    "wind_speed": 8.2,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -0.0,
+        "weather": "快晴",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": -0.0,
+        "weather": "雪",
+        "precip_prob": 84
+      },
+      {
+        "time": "06:00",
+        "temp": 0.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 88
+      },
+      {
+        "time": "09:00",
+        "temp": 1.9,
+        "weather": "弱い霧雨",
+        "precip_prob": 31
+      },
+      {
+        "time": "12:00",
+        "temp": 3.7,
+        "weather": "快晴",
+        "precip_prob": 2
+      },
+      {
+        "time": "15:00",
+        "temp": 3.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 1.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": -0.4,
+        "weather": "晴れ",
+        "precip_prob": 0
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "12月29日（火）【岩手県】 日中・夜間の交通取締情報",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12R2dkSjVGYW1fMG11WUppVF8tNkx6d1JhZXE0RU9wcEFDX2NudDc0RjIyZUJNYm00X05iS1VOam8wel9HZ3o4aGZGZktaZ1N4Njd6Q0l4V1FvRkRiRXRDcndUeHp1WEJiakdDb2hhWdIBdEFVX3lxTE11UnB1Q1N4MlFQNG11VmRSV0dHc09XazZ6QlBZenRFNHdMZktaYXQwbG94d1NyMGFQQWwxaU1ENmV5LXhjaFZCWld6a1hrdVc0ZFJ5TF9XQWZVWG5xQnVVVTRHa3BLT0NjSTA3eHBMUFRBbWEz?oc=5",
+      "date": "Mon, 28 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "自転車ルール…漫画に 福島・会津若松署制作、青切符の違反具体例紹介（福島民友新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OZWRKbnd0V0tBdk5fektObzljdFFxSDl1X1dSOGYtRFZfQ3BKOHE4WkpfMmt2UWRGdTk3REwyZDFoRWQ2a1cyMzUtWFRudS1ucUY1SEM3RllnOGpoSzFlLWc4Vm1QcURKcFVnM1BTc0RVZDlTNHlLUFhHWkRxak0?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "朝の交通指導取締中に職務質問で発覚 酒気帯び運転の疑いで会社員の男(32)現行犯逮捕 福島・棚倉町",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwYlRkLVppQ1hHN3ZKVG0xVWJJU2JFSm5iNXRnaHR5WU5PYU5MbjNpSEtZYWZscExBM3haNDF3b0tmMkJZY19ZajhTU3BEOHdZZ2JDVGlkaktTcFk3SHhzcjl3dUdpdjQ?oc=5",
+      "date": "Fri, 06 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "12月25日（金）【熊本県 交通取締情報 午前・午後・夜間】“スピード違反”あり (2026年12月25日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zUW00anBDYldra0xfYWNMZVpZNFo0TXBJMWl4Qll3TWZJWGh1Q3pJN3RETDlQX210SmxZUWVsT1hZek5YRHlvUGdicGUyZVFZckkwOS1HdTluLVVHWEE?oc=5",
+      "date": "Thu, 24 Dec 2026 20:02:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "酒気帯び運転疑いで74歳男逮捕 交通事故起こし発覚 福島・いわき（福島民友新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40M2pNSlY2REstSW9rMndublBqd09wc3ROUmRhNENCZUZqclIzNzRZdy1GYVNPZzlOcGtEZFpLRDlDODBWd2xWMEZKUTdwaHF5UllBSzdCT2xBTlM4Ri1rSnZwTDJISVpNd1dZSGd2elhtb0o3WVh6OUhIRTdVcWc?oc=5",
+      "date": "Tue, 29 Dec 2026 01:58:08 GMT"
+    },
+    {
+      "title": "高速道の交通事故死者５人 今年の福島県内 令和以降で最多 停車中の事故目立つ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE42OUI1Y3JjTDBCVU05N0hTNWRpMGNoTm12RWZGUTNTU2pXRXJjTXFjbG5HeFZJeU9NSmpRUHFyOE54dHAwUWZjQV8wM1hJUVU?oc=5",
+      "date": "Sun, 27 Dec 2026 06:33:00 GMT"
+    },
+    {
+      "title": "高速道の交通事故死者５人 今年の福島県内 令和以降で最多 停車中の事故目立つ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJaEZyZHNmNHVCN24xa01oeUFtek9KMllhVnpJWVVZMlNZeS0td1RCRjBSWlo0WUJleHJwZWpJcnNaRUlHa1c2R3BjWQ?oc=5",
+      "date": "Sun, 27 Dec 2026 06:33:00 GMT"
+    },
+    {
+      "title": "「イオンモール伊達」開業1カ月、福島県内外から来店客好調 交通量増で渋滞や事故も:地域ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TMDFEMUdNVE8yNEpqajlWbnZBeEJDLTRBRWRYbGYweXIwR09KaGlEMXFrZnZzZUdCaWdpYnllWjVpVzBKZ2haUlpYUW1SaHlYOHFVM3JEZHctQ1VrLVY0NmV3eHhUT1A1?oc=5",
+      "date": "Sat, 26 Dec 2026 23:30:00 GMT"
+    },
+    {
+      "title": "福島市で8ｃｍの積雪 交通機関にも乱れ スリップ事故も相次ぐ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sLXVGU2EySmxseDNXWXpkcmFWMVp1OS1QU0NXWWlyUGNNRWFjekVKcUNWQ0NNYTc2amZxZ21LV0RCd19NSFM0YXQ1M2tBNW9yNThReHd3?oc=5",
+      "date": "Fri, 25 Dec 2026 07:03:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "福島県警察 公式サイトを検索",

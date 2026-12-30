@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-30T12:14:07.037969",
+  "generated_at": "2026-12-30T15:01:23.943235",
   "pref": "北海道",
   "region": "北海道地方",
   "capital": "札幌",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 85,
+    "weather": "にわか雪",
+    "temp_now": -6.0,
+    "temp_max": -5.5,
+    "temp_min": -15.0,
+    "precip_prob_max": 61,
+    "precip_sum": 2.2,
+    "wind_speed": 16.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -13.3,
+        "weather": "晴れ",
+        "precip_prob": 8
+      },
+      {
+        "time": "03:00",
+        "temp": -13.8,
+        "weather": "晴れ時々曇",
+        "precip_prob": 35
+      },
+      {
+        "time": "06:00",
+        "temp": -8.5,
+        "weather": "にわか雪",
+        "precip_prob": 61
+      },
+      {
+        "time": "09:00",
+        "temp": -6.6,
+        "weather": "にわか雪",
+        "precip_prob": 18
+      },
+      {
+        "time": "12:00",
+        "temp": -5.6,
+        "weather": "弱い雪",
+        "precip_prob": 59
+      },
+      {
+        "time": "15:00",
+        "temp": -6.0,
+        "weather": "晴れ",
+        "precip_prob": 6
+      },
+      {
+        "time": "18:00",
+        "temp": -8.4,
+        "weather": "弱い雪",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": -12.0,
+        "weather": "霧",
+        "precip_prob": 0
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "社説：交通取り締まり 摘発ありきで目的見失ったか",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HbmEtdnNmZEFaNUxMX0lDZ2VWOF9pZ29ZSzBFWTlwczVTdHdxV3ZzRkdUNW9CY2RSM0dxOUEtdHhxYklYV1l6NVNpVXVEdUR5REFuQUY3ZFAtVUp1Z21vLTBSMDZVYU0?oc=5",
+      "date": "Sat, 21 Feb 2026 08:00:00 GMT"
+    },
+    {
+      "title": "北海道警察 高速道路 速度取締指針",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ua1pkTGgzQVluVlpNX2ZRWG83RHlueXo3VVdxQ280alhXSW5MX0NtcEY5dFRWeHZISkI4LTFCcVJabEMxci1ZeTN3S0p1dWxjX0x3XzhSRTNLMl9WU0s0cVc0QlJDZmM4?oc=5",
+      "date": "Thu, 28 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "GO TO警察はまっぴらごめん! 北海道警の「3密(秘密/隠密/綿密)」な交通取り締まりを回避せよ! 【交通取締情報】",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBmUnBJUFpnQmpXMHFfaXBLSnpScFp2UXdkb3FibXlaZlR2eWxhaUdHcm84dU15QUNfay16NXJiZmE2TGdOSFJtLVFtOEZWQQ?oc=5",
+      "date": "Sun, 01 Oct 2017 07:00:00 GMT"
+    },
+    {
+      "title": "気づいた時にはもう遅い！ 北海道に潜むスカイラインレーザーパトカーの取締りがえげつない",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Pa2E1TXUyZ2ZBNUxHOUdaMDJZYmdqWkpteFBiN2lGRHdYV3BSUkJ3Q2VVNnRlUnZHdVY1VXdHT3Bkc3ZmVzhPMWFlYWduQ2FNVV9ILUV3?oc=5",
+      "date": "Sun, 13 Aug 2023 07:00:00 GMT"
+    },
+    {
+      "title": "年末年始の\"飲酒\"に注意呼びかけ_北海道警察が大型飲酒検問_この日の検挙者は「0」飲んだら運転しない、飲んだ人には運転させない_徹底を呼び掛け〈札幌市〉",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGdElPWEx5ZmxQVmluYzduby1mMUw2VGNhUFREelNqby1telM1TWY0TVFxU0NRTUNqRE14dHBMY3FkaDg1VWJ6ZmFSNXliWXkySm42Q1FMWQ?oc=5",
+      "date": "Sat, 26 Dec 2026 11:02:44 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "高速道路のトンネル内追突事故_5人病院に搬送―80代女性が運転する軽自動車に中国籍の30代女性が運転するレンタカーが突っ込む_軽が停車中の事故車両を発見し停車→後続は凍結路で止まりきれず＿北海道（北海道ニュースUHB）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1Bb05EbEJkX0NWdUxJSTg1c1NZVk5MZ2lXMEN6ajBpendfSXVYTUUyX21CdE41T3NIV21GNGhGWGxFYnp4SzljM1FqV3RqYWdhbU01V1ZGYjlDa0dwZ3hSOXdxRDlVSFpIU0tRMF9NTng2djBGNmRONG8tanZla2M?oc=5",
+      "date": "Mon, 28 Dec 2026 22:35:01 GMT"
+    },
+    {
+      "title": "北海道が交通死亡事故多発警報 3日間で5人死亡受け 22日まで",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DN1R2MF9lenA2WFZTUTdxYU1JVGF0LThoVk0xdG1UZ0tJS09ONmt4RUJqZnVTaTZhY3pxbnI3cnZDYWxfRjFnRjU1MlZaTmhPdTg2X0phcjRrUQ?oc=5",
+      "date": "Mon, 09 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "北海道内の交通事故死者が今年100人に 凍結路面の交差点で乗用車とダンプカーが衝突 北海道鷹栖町",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yMHByOUt5UGtiZkFRY1g0aDZXaWlNeWljbEl0eDZRekJ1dHhBYjNScXQwUnpsREdZQmFua1A3T19jM2l5WHdZUE4zbkdYc05KU0pnMFZvbw?oc=5",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "交通事故データ",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBELVVhVkgwU3V3MkRXWG5ReU5iYzh1c3lBVkoxMXJaaS1PVXJEdmNKcC1QY1duZWhveVVVbXlFUTZQaVJFTEN4d0FOblhpd0RQSlJVVmctUGppcjFQdUUwdjZzcVFmRGxfbkV2aVJGTU54NHFuS3JaLVFXcw?oc=5",
+      "date": "Thu, 02 Jul 2026 05:33:44 GMT"
+    },
+    {
+      "title": "北海道で事故相次ぐ…札幌では50代の女性がはねられ死亡_信号や横断歩道がない交差点を横断中か_乗用車の22歳男を過失運転致傷の疑いで逮捕_千歳市では自転車の女子中学生がはねられケガ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ER1REN3dGWmdER0MtWjlrZGlaWThFNHNUQk9DVVZlLW4xU29pZWNLMHpLZnlRbzgyUGdXRzVJamNXNzdkbzFrQVg2bm4xc3FCbktmRzRqcw?oc=5",
+      "date": "Tue, 20 Oct 2026 07:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "北海道警察 公式サイトを検索",

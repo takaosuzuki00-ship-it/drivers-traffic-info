@@ -1,11 +1,122 @@
 {
-  "generated_at": "2026-12-30T12:35:07.495095",
+  "generated_at": "2026-12-30T15:01:58.604298",
   "pref": "茨城県",
   "region": "関東地方",
   "capital": "水戸",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 1,
+    "weather": "晴れ",
+    "temp_now": 7.8,
+    "temp_max": 7.9,
+    "temp_min": 0.0,
+    "precip_prob_max": 10,
+    "precip_sum": 0,
+    "wind_speed": 5.0,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 2.9,
+        "weather": "快晴",
+        "precip_prob": 2
+      },
+      {
+        "time": "03:00",
+        "temp": 2.3,
+        "weather": "快晴",
+        "precip_prob": 10
+      },
+      {
+        "time": "06:00",
+        "temp": 0.5,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "09:00",
+        "temp": 3.9,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "12:00",
+        "temp": 7.1,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "15:00",
+        "temp": 7.8,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "18:00",
+        "temp": 4.2,
+        "weather": "快晴",
+        "precip_prob": 0
+      },
+      {
+        "time": "21:00",
+        "temp": 2.0,
+        "weather": "晴れ",
+        "precip_prob": 0
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "１２月３０日（水）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoZjdwam16QVpoWWRQZjNldUY4RTNlM3ZnSEl1RDBCWE1YbVFFX3pBcER0MDdtcENmeG9jX2ZTN3cxdWZscFhIV0xzdmlYeEZ4U29UZ2dTVVBKOWVpaThCMkQ3TTA5REcxN0QtLXlvOFlQZ9IBd0FVX3lxTE1PNkVGamF4cFVYWlM3NXl1Z0c3RVpKUEl2bFBWSkd0UUxVSnlXM2M2ZjNPLXJLSVFZdlQ5RTZwU2dESXZZenRiSGlwNUJRUnZKRnFhc0hhaUxMWENESS1GLWotT3NMZGFNbEMxNmhhTnZGMUdvWWlR?oc=5",
+      "date": "Tue, 29 Dec 2026 20:29:08 GMT"
+    },
+    {
+      "title": "12月30日（水）【熊本県 交通取締情報 午前・午後・夜間】",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lT0dXeC1XY0RSSVFMQ3NDVDJ2S0NFZDVYc0NlLVNEWFJxeWdzcmJhVUNfVDZvN192eUc5cDJRSUlsa3FtZzc2R182em9Yc0hRMFFlWXVnUk5fN1FGSHBRX3dNdFF4U3FBbTBTaG14NNIBdEFVX3lxTFB4OTAxLWR1UlVMV0p6M0xvSGZMQkp2V3VSalZmRFJVN1g1djFDY2VhcDl1dDZFT2N5WjdUNkp0QWhFZlc1RnFiUWhsWVpwSmZwWEwxRDJiUjlhSkxwc0dSSDhJSG12ZXpNR2xMb253dl9yeHc0?oc=5",
+      "date": "Tue, 29 Dec 2026 20:12:39 GMT"
+    },
+    {
+      "title": "年末の飲酒運転、許さない 銚子大橋で合同検問",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1pTGN0WWhaSE1SQ3dkbHBfbEc2dXN1Y3paMHFfbU5FcW9JanFtMS1rQU5qYXU2SnlwZWtwdkJwcDloMHlTNjJlU2tIWQ?oc=5",
+      "date": "Sun, 22 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "年末の飲酒運転、許さない 銚子大橋で合同検問",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4YUhoT0hBbzhSLVllZWFuVUw4amxiNXdaMzBheldVX0wxcHRyRzFNRW5VZ01TeV9kVm9DSFIyNVRYUndjYm16RWs1M2hkNW1QRk5lenloMy0?oc=5",
+      "date": "Sun, 22 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "銚子大橋で「合同飲酒検問」 銚子・神栖両警察署が県境で連携",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JSlFCS0JLYlpNc0hCeUdzQ0Q0VVlUOGxKNlBUNHhJd3gwSG5BUmUyWk1IdG1SZnpJVFYtNzhON1NUOGZob3dpblVEdVFzVEFOZ0Fvay1MSy1uQ2FpdkZScTlLUEVXVkFqNmlpbGhn?oc=5",
+      "date": "Fri, 27 Nov 2026 08:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "交差点左折の車が自転車巻き込み60歳男性死亡 茨城・牛久市",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1EU29TUlc1X3VYRUN3S1pRUVBIcmFIM0Naa0NCXzlyVTNaaTdJbkVrVUlrenRUVUJlaDRmMGx6OHpGeklFRkdVdVZPYUg1al9CbEpfYTlUODNVNWZucEd1T3BZZ0ZDRDRLNl9ka3A4aFBhdw?oc=5",
+      "date": "Mon, 28 Dec 2026 08:16:54 GMT"
+    },
+    {
+      "title": "茨城県内の交通事故死者100人超える 2019年以来",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE40LWNzSzJRXzNoZkRWajFwbUJETTlyaWV2ZllGYV93ME85VVA4aWNJNVdHbU45eVVlM0ozcHNtc0V6SFFwcGs0RVlaNWFmdVAxUWJ5TkNmNWxGUjlxYWNn?oc=5",
+      "date": "Fri, 25 Dec 2026 05:12:00 GMT"
+    },
+    {
+      "title": "注意！交通死亡事故が多発しています",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYVJWZHVKdFo3WlJSV1o5Y0RaN2VkVkczM2pOM3BseTJPdkVUdjNfbk9mdmhvbjJCM1BQekY5a2RIdXJlV2tURWVtSnhMVXpOdDFUNEplUk16TUlVTjhvQWpxcThPRkVERWItdEluV2laak54bmpQUWJ6NkZMVG0zRjVoQVVLbDMwOU1NVXR2bTJwQTdINElubW9xbjNWODBSemRj?oc=5",
+      "date": "Wed, 11 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "横断歩道における交通事故防止",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVamRYemMwbnAwWERWSG8xUmxveUV6R2dGUTR5cjZqaFJQQkdJdEJ6aVpENy1vQVdjRDJQSjNTV0ZaV2V3YkpuOFR3eERSWlR2M3EzMUI4OWNsbHg2QzdHT1BQWFJDc3JxSGMzQkpxcDhlMGZoLVBqNWRvWQ?oc=5",
+      "date": "Fri, 17 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title": "茨城・土浦市の国道125号で5台が絡む事故 逆走車に乗っていた49歳の男性死亡 病死の可能性含め捜査 茨城県警",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zbFI3ZUdRczdqQU9Edi01a0xqMFdLa29VUFNFUEFLeWlzdEJTY3BPdUkwMUt1dWhTa0pjb1J3QUlfdjZDd2hvYy1qZFhEMVptNG5wdVFRYjhmX2gxNldwR2RRZ1dSSVNIRzhwWUtEVldsRWREV2JfNk8taHpYUEE?oc=5",
+      "date": "Fri, 25 Dec 2026 00:26:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "茨城県警察 公式サイトを検索",

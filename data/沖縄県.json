@@ -1,9 +1,68 @@
 {
-  "generated_at": "2026-12-30T12:40:05.232287",
+  "generated_at": "2026-12-30T15:05:04.497113",
   "pref": "沖縄県",
   "region": "九州・沖縄地方",
   "capital": "那覇",
-  "weather": {},
+  "weather": {
+    "code": 95,
+    "weather": "雷雨",
+    "temp_now": 20.8,
+    "temp_max": 23.7,
+    "temp_min": 16.5,
+    "precip_prob_max": 100,
+    "precip_sum": 15.6,
+    "wind_speed": 26.6,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": 16.5,
+        "weather": "曇り",
+        "precip_prob": 45
+      },
+      {
+        "time": "03:00",
+        "temp": 17.6,
+        "weather": "曇り",
+        "precip_prob": 43
+      },
+      {
+        "time": "06:00",
+        "temp": 17.4,
+        "weather": "弱い霧雨",
+        "precip_prob": 94
+      },
+      {
+        "time": "09:00",
+        "temp": 18.4,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "12:00",
+        "temp": 19.5,
+        "weather": "霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "15:00",
+        "temp": 20.8,
+        "weather": "弱い霧雨",
+        "precip_prob": 96
+      },
+      {
+        "time": "18:00",
+        "temp": 21.8,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
+        "time": "21:00",
+        "temp": 22.5,
+        "weather": "にわか雨",
+        "precip_prob": 100
+      }
+    ]
+  },
   "enforcement_news": [
     {
       "title": "12月29日（火）【熊本県 交通取締情報 午前・午後・夜間】",
@@ -21,9 +80,9 @@
       "date": "Fri, 14 Aug 2026 07:00:00 GMT"
     },
     {
-      "title": "検問通過した車を追跡、職務質問すると… 酒気帯び運転の疑いで49歳の女逮捕 沖縄署",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BQmFRemNub1VGNkluVndXQ004S2hZNjQ4dnpxSm0wX1FmVUppQW9ndTB2Rml5dzFPcmlJNnpNdWl0OHY5aUdkaEdleWtPYnVxOUFFTjFLemNRbC1mbWc?oc=5",
-      "date": "Thu, 24 Dec 2026 23:57:00 GMT"
+      "title": "県内14カ所で一斉検問 4時間で飲酒運転4人を摘発 運転代行員も逮捕",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xazRIZnoyTjBOVlhQMy1BX1lZaE1BRVZ4UzBpblBqejZORzZqVWtvZTJuMDRXR2xPMVJIRzQtTGkwWFFzOVJyTlVLOUY0WlA3eW4wbzFTZHBPVnVYeWc?oc=5",
+      "date": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "検問通過した車を追跡、職務質問すると… 酒気帯び運転の疑いで49歳の女逮捕 沖縄署 (沖縄タイムス)",

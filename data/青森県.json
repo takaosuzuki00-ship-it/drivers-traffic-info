@@ -1,11 +1,112 @@
 {
-  "generated_at": "2026-12-30T12:17:07.083398",
+  "generated_at": "2026-12-30T15:01:29.217030",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
-  "weather": {},
-  "enforcement_news": [],
-  "accident_news": [],
+  "weather": {
+    "code": 75,
+    "weather": "強い雪",
+    "temp_now": -2.4,
+    "temp_max": -2.0,
+    "temp_min": -4.5,
+    "precip_prob_max": 100,
+    "precip_sum": 18.6,
+    "wind_speed": 9.4,
+    "hourly": [
+      {
+        "time": "00:00",
+        "temp": -2.5,
+        "weather": "雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "03:00",
+        "temp": -3.3,
+        "weather": "強い雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "06:00",
+        "temp": -3.6,
+        "weather": "強い雪",
+        "precip_prob": 100
+      },
+      {
+        "time": "09:00",
+        "temp": -3.2,
+        "weather": "弱い雪",
+        "precip_prob": 96
+      },
+      {
+        "time": "12:00",
+        "temp": -2.4,
+        "weather": "弱い雪",
+        "precip_prob": 98
+      },
+      {
+        "time": "15:00",
+        "temp": -2.4,
+        "weather": "弱い雪",
+        "precip_prob": 73
+      },
+      {
+        "time": "18:00",
+        "temp": -3.1,
+        "weather": "晴れ時々曇",
+        "precip_prob": 31
+      },
+      {
+        "time": "21:00",
+        "temp": -3.8,
+        "weather": "晴れ",
+        "precip_prob": 22
+      }
+    ]
+  },
+  "enforcement_news": [
+    {
+      "title": "沖縄の米海兵隊員を暴行容疑で現行犯逮捕、基地外の駐車場で面識ない男性の胸押す…行動規制にも違反か",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KTGRpS1FwQmZOdm45Q3hvUm5GbkRtcmJ2XzJha0RzRU9DTVpIenZ1aVUwOTZac3RmSlVSMS1OT3pZOXUxN3g4cDNTQWZ1dngwRU1TNkFTYlhnek1nM3BrZEFNZVl6cU5HdmkyRnRn?oc=5",
+      "date": "Fri, 25 Dec 2026 23:54:00 GMT"
+    },
+    {
+      "title": "【青森・八戸市】死亡ひき逃げ事件の重要参考人　51歳の男　道交法違反の罪で起訴",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ldnlOUUpfRE9iWlprcmxnd0NaeDFBeEdEN0l5MGM2Snd3d2tTOFZJMlB6TEd1Rzhwdkoxa3ZBN1FEdVMtaFl3YjB4WkZxenMwRThwMG14aEo5aE5KY2FoR25CVE85MUN6cW1OWENlTlg3dFpYMmfSAXtBVV95cUxPTnNWdHcxUUFLNmpMUDZDN0p3R0tmTWRHVF80QzJJZlJ6di00ZDdIMEVJR1hTZDU3aVhWTktIMllqWlhVT3lZQmE0dG5mTS1sd2dsdE0zQjB2LUNhZ3ZmMnlRMWlGdFc5cmlvQm9HUUtSdFZjOGIzeXM1ZzQ?oc=5",
+      "date": "Mon, 21 Dec 2026 09:45:00 GMT"
+    },
+    {
+      "title": "七戸町長と町議を公職選挙法違反の疑いで書類送検 去年の町長選挙巡り事前運動などの疑い",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaGZFWmdnVmhxakJpdFlYN19DTGw4TVJ1RFotUnM4azY2eU1oTGxJWFFmQ3dHeml1LUlsSXZnSFN1eWFEdW1oeUJzNzV5WWNkRnhiVXFqS1Ryc3d2WFEwdHQ5QjVCSTNsOVJqOFNwb1BCdm9aSk51ZldveXliZDZyamlINmhDVGha?oc=5",
+      "date": "Mon, 07 Sep 2026 07:00:00 GMT"
+    }
+  ],
+  "accident_news": [
+    {
+      "title": "青森：記者ノート 事故目撃恐ろしさ実感 ：地域ニュース",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5ek0wZ2JzWHNDbmZUd2tpZmRxN0ExTFFJMzVHcDRGblVIZ2lYSk9adDVackVfenpIOGZOci1EZEJicGwzM1BtYUVnLWVRR0NvNGFxbkhhQ1o4WlR2RGh1bExtdVRIQ01HdE04MlNsTVZvUQ?oc=5",
+      "date": "Tue, 29 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "title": "青森県内交通事故相次ぐ 青森市で乗用車とトラックが衝突 つがる市で軽乗用車が川に転落",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjQXhCelNUYkozX0dRM2JwdHU2MWpNalJjMjllLU01eDVMa0Voa25vcERKcHZ6Q1hTR3NGTHRVZlN2OWVwMFJBWjlmYkdtY2NEeGd3VUVBRzQ?oc=5",
+      "date": "Tue, 15 Sep 2026 07:00:00 GMT"
+    },
+    {
+      "title": "【追記あり】三陸沿岸道路で交通事故 八戸JCT～是川ICの上り線が一時通行止め（青森放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51WUhvdTd5VEFFTWc1bzBsaFNGRmg0c3NadDgyRm5BMGlqN1E3a2J6R25BRk9IWU0xWHJOcko2V1F0Y0c3RUhyeXZCU3hmMTdXQ0FqQm1NM3hpa0hJNUtpeC1SWHZkZDJpTGVCN2tGcklvMDNySE00dk81bjRVMnM?oc=5",
+      "date": "Mon, 28 Dec 2026 07:13:02 GMT"
+    },
+    {
+      "title": "青森県内減らぬ自転車事故 2021年以降年30件超｜青森県｜青森ニュース｜Web東奥",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnbW00R0g4OGowcTM4MGRLZExtUVVvc2pDOElsMmVMaXBWTnQzeFFqQkY0RFFQNzdWR2NEMlQ0TUctd0JkR2ZPMkZYUmlOYUpuVUtSM2dkSTU?oc=5",
+      "date": "Tue, 29 Dec 2026 02:00:00 GMT"
+    },
+    {
+      "title": "「高齢者の事故防止を徹底」青森市で交通安全県民大会を開催 今年の死者24人のうち6割超が65歳以上",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUFZSWWR4UjdyN285Y29qVHZWTHdrdU1ZVzVKOFIzTWljN2wxbjUxNmVZdEVyb250UmpUbnRSOUxzSURJVEhJVjBjdkF5YUNSY1FSd01DTTRPWUVtLXFMdUwxNE5vcWhmMGJjSU94c29QVnNHQ1U5d1dFb0hyZzEtSS1pRkFiWjA?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "青森県警察 公式サイトを検索",
