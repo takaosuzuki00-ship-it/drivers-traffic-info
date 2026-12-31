@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-31T06:02:24.280832",
+  "generated_at": "2026-12-31T09:03:53.488568",
   "pref": "福井県",
   "region": "中部地方",
   "capital": "福井",
   "weather": {
     "code": 63,
     "weather": "雨",
-    "temp_now": 2.4,
-    "temp_max": 8.5,
-    "temp_min": 2.2,
+    "temp_now": 5.6,
+    "temp_max": 8.1,
+    "temp_min": 2.4,
     "precip_prob_max": 100,
-    "precip_sum": 14.8,
-    "wind_speed": 4.8,
+    "precip_sum": 12.6,
+    "wind_speed": 5.1,
     "hourly": [
       {
         "time": "00:00",
@@ -21,9 +21,9 @@
       },
       {
         "time": "03:00",
-        "temp": 3.6,
+        "temp": 3.8,
         "weather": "晴れ時々曇",
-        "precip_prob": 4
+        "precip_prob": 6
       },
       {
         "time": "06:00",
@@ -34,32 +34,32 @@
       {
         "time": "09:00",
         "temp": 5.6,
-        "weather": "快晴",
+        "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 8.4,
+        "temp": 8.0,
         "weather": "曇り",
-        "precip_prob": 6
+        "precip_prob": 2
       },
       {
         "time": "15:00",
-        "temp": 7.2,
+        "temp": 7.3,
         "weather": "弱い霧雨",
-        "precip_prob": 65
+        "precip_prob": 63
       },
       {
         "time": "18:00",
-        "temp": 5.6,
-        "weather": "弱い雨",
+        "temp": 5.7,
+        "weather": "霧雨",
         "precip_prob": 98
       },
       {
         "time": "21:00",
-        "temp": 6.4,
+        "temp": 5.9,
         "weather": "雨",
-        "precip_prob": 98
+        "precip_prob": 100
       }
     ]
   },
