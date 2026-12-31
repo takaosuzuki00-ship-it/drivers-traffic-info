@@ -1,85 +1,69 @@
 {
-  "generated_at": "2027-01-01T00:01:46.332046",
+  "generated_at": "2027-01-01T03:01:12.716148",
   "pref": "秋田県",
   "region": "東北地方",
   "capital": "秋田",
   "weather": {
     "code": 73,
     "weather": "雪",
-    "temp_now": 2.5,
-    "temp_max": 6.6,
-    "temp_min": -3.4,
+    "temp_now": 2.7,
+    "temp_max": 5.2,
+    "temp_min": -3.7,
     "precip_prob_max": 100,
-    "precip_sum": 19.4,
-    "wind_speed": 9.0,
+    "precip_sum": 26.0,
+    "wind_speed": 9.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 2.5,
-        "weather": "曇り",
+        "temp": 2.2,
+        "weather": "晴れ時々曇",
         "precip_prob": 69
       },
       {
         "time": "03:00",
-        "temp": 2.5,
-        "weather": "晴れ時々曇",
+        "temp": 2.7,
+        "weather": "晴れ",
         "precip_prob": 98
       },
       {
         "time": "06:00",
-        "temp": 5.2,
+        "temp": 4.0,
         "weather": "雨",
         "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": 4.2,
-        "weather": "弱い霧雨",
+        "temp": 3.8,
+        "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 0.3,
+        "temp": 0.4,
         "weather": "霧雨",
         "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": -1.2,
+        "temp": -1.7,
         "weather": "雪",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": -3.2,
+        "temp": -3.0,
         "weather": "雪",
         "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": -2.7,
+        "temp": -2.8,
         "weather": "弱い雪",
         "precip_prob": 90
       }
     ]
   },
-  "enforcement_news": [
-    {
-      "title": "12月22日（火）【岩手県】 日中・夜間の交通取締情報 | IBC NEWS | IBC岩手放送",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XMlpWcjhtdnFKaUhRSW9ybU1JR2tJOFRId3E5UTRDMTZsbmhBMk1GV005QmJoOEsyd3I5RFZDNTd4VlhReTR6Yk9VR2llMGk2VlhkZ2xzdE11dw?oc=5",
-      "date": "Mon, 21 Dec 2026 20:00:00 GMT"
-    },
-    {
-      "title": "秋田市内で飲酒伴う会合に参加後 警察官 飲酒運転の疑いで摘発",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLbC0wdUE3dmEwS3J3MWlwd1Utd2k1emJXUnBka3d5a0o2LWpXTzUtUjVWSjVsSHJDbDJCRzlCMkUyMjRtYnZieGFhcUxnT2piazJCNEQzVGxzNXA5TUVrWVZXMm1paDgxM1QwMnJ3?oc=5",
-      "date": "Thu, 24 Dec 2026 07:05:00 GMT"
-    },
-    {
-      "title": "秋田地検、麻薬取締法違反で３人を起訴 ２人は不起訴に",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE01M205SjJpbUl4WThneF95NWhVMWNRQjlGcjJ2UkMwSnNBWnF4VFBHZS1IYU92YWxlcDRSWW1MRXF3cXBhbG12dWtLRQ?oc=5",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT"
-    }
-  ],
+  "enforcement_news": [],
   "accident_news": [
     {
       "title": "一晩で積雪増加 雪による交通事故なども相次ぐ ／秋田（秋田朝日放送）",
@@ -97,14 +81,14 @@
       "date": "Mon, 28 Dec 2026 03:10:00 GMT"
     },
     {
-      "title": "交通死亡事故ゼロ、八郎潟町が２千日達成 秋田県と県警が表彰",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Panp4VWJSTVRRM0sxZFhmMUg1cV96bnJ0djBoMk9lNFdvUUZyQWZOVEdkUmRNQ2Y5SXVpOGlGYW95Qi1tTmVHbm9pOA?oc=5",
-      "date": "Mon, 28 Dec 2026 03:10:00 GMT"
-    },
-    {
       "title": "秋田道で交通事故､通行止め",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jeUJ1LXFjN3RfNHF1Tm5mVDkydkt3VG0xaFlrTkZaMVdRQU1QaThGM0FhOTRoOV9ORVpOWE9sUkF1TU0weENnRzA3c0xYcjhxMGs0Q1RDOXpkeV9UY3hIeHh3?oc=5",
       "date": "Sun, 20 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "秋田大病院で医療死亡事故、アラームを誤報と捉え消音…看護師ら「アラーム疲労」で注意力低下か",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1ajhBalBZMkt6ZS1Bdk55M1BialNHLVdTb3pER0lSXzZ1Zll5MXp2aXNxbHMxZVpNMHdhLW9GRzZiMWJZdUszc2JaOC1OMEN3N1lYY2ZPTVVyMDRQSnlkNjhmZW9CS2hucjhNaHowRlJuQQ?oc=5",
+      "date": "Wed, 30 Dec 2026 07:44:00 GMT"
     }
   ],
   "official_links": [
