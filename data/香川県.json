@@ -1,74 +1,69 @@
 {
-  "generated_at": "2026-12-31T21:04:11.728291",
+  "generated_at": "2027-01-01T00:04:09.864494",
   "pref": "香川県",
   "region": "四国地方",
   "capital": "高松",
   "weather": {
-    "code": 63,
-    "weather": "雨",
-    "temp_now": 8.4,
-    "temp_max": 9.4,
-    "temp_min": 5.8,
-    "precip_prob_max": 100,
-    "precip_sum": 17.0,
-    "wind_speed": 5.1,
+    "code": 51,
+    "weather": "弱い霧雨",
+    "temp_now": 8.6,
+    "temp_max": 10.5,
+    "temp_min": 2.6,
+    "precip_prob_max": 80,
+    "precip_sum": 0.3,
+    "wind_speed": 13.3,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.9,
-        "weather": "曇り",
-        "precip_prob": 12
-      },
-      {
-        "time": "03:00",
-        "temp": 6.6,
-        "weather": "霧雨",
-        "precip_prob": 96
-      },
-      {
-        "time": "06:00",
-        "temp": 5.9,
-        "weather": "霧雨",
-        "precip_prob": 100
-      },
-      {
-        "time": "09:00",
-        "temp": 7.9,
-        "weather": "弱い霧雨",
+        "temp": 8.6,
+        "weather": "晴れ時々曇",
         "precip_prob": 80
       },
       {
+        "time": "03:00",
+        "temp": 10.4,
+        "weather": "晴れ時々曇",
+        "precip_prob": 2
+      },
+      {
+        "time": "06:00",
+        "temp": 10.3,
+        "weather": "晴れ時々曇",
+        "precip_prob": 71
+      },
+      {
+        "time": "09:00",
+        "temp": 5.2,
+        "weather": "晴れ時々曇",
+        "precip_prob": 20
+      },
+      {
         "time": "12:00",
-        "temp": 8.8,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 3.5,
+        "weather": "晴れ",
+        "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 8.9,
-        "weather": "弱い雨",
-        "precip_prob": 100
+        "temp": 3.6,
+        "weather": "晴れ",
+        "precip_prob": 4
       },
       {
         "time": "18:00",
-        "temp": 8.7,
-        "weather": "雨",
-        "precip_prob": 100
+        "temp": 2.9,
+        "weather": "晴れ",
+        "precip_prob": 2
       },
       {
         "time": "21:00",
-        "temp": 8.4,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 2.6,
+        "weather": "晴れ",
+        "precip_prob": 6
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "12月31日（木）【熊本県 交通取締情報 午前・午後・夜間】",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5tbDZTeFB3akxZalVsVkhSTW5RVUVYZ1Rid0wySGxwQzNWZmlhYW5uUTZnVC0takNWR21MRlRGaVViNHBSZ29zTV8zTFkwQzdLZzRpNFVKbXV3MWlBSkhLRXlnMGR2LXR6NjBJVVJ6Y9IBdEFVX3lxTE9Ud3BCNGxsd2JiTVNKcC1WbmpMSzk4SXMyczBNWkZzdjZaVW9TSXZBRm14MERscHQ2OTRuOEE3S0IwRWFJZXE5R0wybjhXUXNsd0picGt4QUpxM1lWRkdFUjM0TVB4S1RwbThSTDUxOWMzMDVD?oc=5",
-      "date": "Wed, 30 Dec 2026 20:02:00 GMT"
-    },
     {
       "title": "都道府県警格付けバトル!! 香川県警の「移動オービスによる公開取り締まり情報」が、なぜか太っ腹な件！【交通取締情報】",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5aN0l0Y3hyTnNnTFd0Q0dmM0VnbnVZQlA5LUFUSUtTajNzcHE2RG5yVnlQTk9QSkpuWk5KcGNPTGJPMFJKSjhUck5QOUtuUQ?oc=5",
@@ -78,6 +73,11 @@
       "title": "１２月２５日（金）【高知県 交通取締情報】午前・午後 各警察署別一覧",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QeklseXFKOUUtaW04b0xUMU9FU2d2UTZrZDJoalZFSmdEdzg1SVZkeFdYUHB0cFlaYjdHa2hIQk9KdUtDcW1IdUF0ZEdtcDRoMjVOdExOLTVJRkl2ci1sVFZTR1plUGFCd0thR3ZB?oc=5",
       "date": "Thu, 24 Dec 2026 20:12:19 GMT"
+    },
+    {
+      "title": "１２月２３日（水）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9EZDdrOVlpVmx0MTZ0bExla1duZkl4dVYtU1p1UUlBUFdreml2RUZNeWZLTG5uUHhoeVRJOGFyQlYzVDhsNFYyY1A3QnVzTkFiWGJsRk5BbHI0U1lKYnhtcWZOM01NTGlLU09BOXJxcVhBUdIBd0FVX3lxTFB5LXNnY0pCWk1VMnZZWlI3c0JUcTJyMUFsc2FJU0kyZ296RTltV2pvR3pWNlNsaWRwVEk1QmVZdjB0amlSYjZoQTF0WXpyOFhsNnVrbUlIdDRZMkdUNXFxNDJoNkZSZnV5WGtwVjlVeFBiOWQxTFEw?oc=5",
+      "date": "Tue, 22 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "香川県警が一斉検問で交通安全呼びかけ 危険運転の数値基準導入受け [香川県]",

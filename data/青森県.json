@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-31T21:01:17.510412",
+  "generated_at": "2027-01-01T00:01:32.377295",
   "pref": "青森県",
   "region": "東北地方",
   "capital": "青森",
   "weather": {
-    "code": 73,
-    "weather": "雪",
-    "temp_now": 3.5,
-    "temp_max": 4.2,
-    "temp_min": -4.4,
+    "code": 75,
+    "weather": "強い雪",
+    "temp_now": 3.9,
+    "temp_max": 4.0,
+    "temp_min": -5.7,
     "precip_prob_max": 100,
-    "precip_sum": 3.4,
-    "wind_speed": 6.3,
+    "precip_sum": 17.0,
+    "wind_speed": 6.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -4.2,
-        "weather": "快晴",
-        "precip_prob": 8
+        "temp": 3.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 43
       },
       {
         "time": "03:00",
-        "temp": -3.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 3.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "06:00",
-        "temp": -3.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 78
+        "temp": 3.8,
+        "weather": "強い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "09:00",
-        "temp": -1.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 65
+        "temp": 2.5,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": 0.7,
-        "weather": "弱い霧雨",
-        "precip_prob": 86
+        "temp": -0.5,
+        "weather": "雪",
+        "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 4.2,
-        "weather": "弱い霧雨",
+        "temp": -4.0,
+        "weather": "雪",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 3.8,
-        "weather": "弱い霧雨",
+        "temp": -5.7,
+        "weather": "雪",
         "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": 3.5,
-        "weather": "弱い霧雨",
-        "precip_prob": 96
+        "temp": -5.5,
+        "weather": "雪",
+        "precip_prob": 100
       }
     ]
   },

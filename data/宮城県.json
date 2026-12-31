@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-31T21:01:27.439058",
+  "generated_at": "2027-01-01T00:01:42.017015",
   "pref": "宮城県",
   "region": "東北地方",
   "capital": "仙台",
   "weather": {
-    "code": 3,
-    "weather": "曇り",
-    "temp_now": 3.3,
-    "temp_max": 6.8,
-    "temp_min": -2.3,
-    "precip_prob_max": 20,
-    "precip_sum": 0,
+    "code": 53,
+    "weather": "霧雨",
+    "temp_now": 2.2,
+    "temp_max": 7.2,
+    "temp_min": -1.9,
+    "precip_prob_max": 100,
+    "precip_sum": 0.7,
     "wind_speed": 1.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -1.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 2.2,
+        "weather": "晴れ",
+        "precip_prob": 35
       },
       {
         "time": "03:00",
-        "temp": -1.6,
-        "weather": "晴れ時々曇",
-        "precip_prob": 14
+        "temp": 1.6,
+        "weather": "晴れ",
+        "precip_prob": 4
       },
       {
         "time": "06:00",
-        "temp": -2.0,
+        "temp": 1.8,
         "weather": "晴れ",
-        "precip_prob": 2
+        "precip_prob": 24
       },
       {
         "time": "09:00",
-        "temp": 0.8,
-        "weather": "晴れ",
-        "precip_prob": 0
-      },
-      {
-        "time": "12:00",
-        "temp": 6.1,
+        "temp": 3.5,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
+        "time": "12:00",
+        "temp": 6.3,
+        "weather": "弱い霧雨",
+        "precip_prob": 100
+      },
+      {
         "time": "15:00",
-        "temp": 6.7,
-        "weather": "晴れ時々曇",
-        "precip_prob": 0
+        "temp": 2.1,
+        "weather": "快晴",
+        "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 4.2,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": -0.8,
+        "weather": "快晴",
+        "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": 3.3,
-        "weather": "晴れ時々曇",
-        "precip_prob": 2
+        "temp": -1.8,
+        "weather": "晴れ",
+        "precip_prob": 84
       }
     ]
   },
@@ -90,7 +90,33 @@
       "date": "Fri, 22 May 2026 07:00:00 GMT"
     }
   ],
-  "accident_news": [],
+  "accident_news": [
+    {
+      "title": "生活道路の交通事故 法定速度引き下げから３カ月 宮城県では前年に比べ増加",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00enZOTm1UdmwzVXVPaG92VUQtV0FWT3NnN09zSmVXbnE2LW4wNEl2Z2VrWTRZSWlIMm96UGRZTm9tcVJiaDE0dE1ITHJ2cWM?oc=5",
+      "date": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "宮城野区の国道45号で車同士が衝突 2人けが 救助活動＜宮城・仙台市＞（ミヤギテレビ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9WUXo3Nk9LRUMtRV9Ub19BWS13NUlXS3NvNmQ5dzhsQ3ozSUhvZE9uTkl2bEVxRXFkZFJRbHBQMGRkZ3NZTDkyMmVkQ1FWZlByaXU3RW9XNFIxVXpKTWdBNjBRWGJYTC1TWXl3MElOckFESjk5Q0d3d2daYWlJRkk?oc=5",
+      "date": "Wed, 30 Dec 2026 06:33:02 GMT"
+    },
+    {
+      "title": "夕暮れ時の交通事故防止を呼びかけ 宮城県警気仙沼署が街頭キャンペーン",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5SDhlZk1wUWlPRDlpN0JOcEozdDRPc01MTXJVVXVTUzB5Y2ZmMEVNUE41R1pCUG16MUh2TjYtLTY1bjN3ZzB2OWUzUnZEM3pmcmhZRGNiT1czcTA?oc=5",
+      "date": "Thu, 17 Dec 2026 13:15:00 GMT"
+    },
+    {
+      "title": "「事故防止に役立てて」JU宮城 集めた募金計110万円を寄付 | 宮城のニュース│tbc NEWS│tbc東北放送 (1ページ)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FOS1mZEcxeXV2eUYyTWlJeTFsZFc4LTdkWlhyajZRT0VNOHhmdFhrY1pVZWt4SFlEZ1dKQVhXall5ZVBFMTNYRmVkbXp3TG5mcnlROGRkSTJRMFVsM1VMWTliYzRtZWc?oc=5",
+      "date": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "作業員の転落死亡事故を受け宮城県などが女川原発に立ち入り調査",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55WlZmNXpocU1ZZW4wUUk2bzVVTEJkRTBBRi0tV3VZcWFCZUxaMTRCanNPR2dyM2JhZGIwM2d0Vzg5cWhDVUh1bnBKbDhJbk0?oc=5",
+      "date": "Thu, 24 Dec 2026 23:59:00 GMT"
+    }
+  ],
   "official_links": [
     {
       "label": "宮城県警察 公式サイトを検索",

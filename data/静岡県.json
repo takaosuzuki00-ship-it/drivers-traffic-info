@@ -1,65 +1,65 @@
 {
-  "generated_at": "2026-12-31T21:03:02.371814",
+  "generated_at": "2027-01-01T00:03:02.724087",
   "pref": "静岡県",
   "region": "中部地方",
   "capital": "静岡",
   "weather": {
-    "code": 61,
-    "weather": "弱い雨",
-    "temp_now": 7.8,
-    "temp_max": 9.8,
-    "temp_min": 5.3,
-    "precip_prob_max": 100,
-    "precip_sum": 8.1,
-    "wind_speed": 3.3,
+    "code": 3,
+    "weather": "曇り",
+    "temp_now": 8.0,
+    "temp_max": 11.3,
+    "temp_min": 2.4,
+    "precip_prob_max": 59,
+    "precip_sum": 0,
+    "wind_speed": 4.2,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 6.1,
-        "weather": "曇り",
-        "precip_prob": 0
+        "temp": 8.0,
+        "weather": "晴れ時々曇",
+        "precip_prob": 59
       },
       {
         "time": "03:00",
-        "temp": 6.3,
+        "temp": 7.9,
         "weather": "晴れ",
-        "precip_prob": 0
+        "precip_prob": 18
       },
       {
         "time": "06:00",
-        "temp": 5.5,
-        "weather": "晴れ",
-        "precip_prob": 0
+        "temp": 8.5,
+        "weather": "快晴",
+        "precip_prob": 10
       },
       {
         "time": "09:00",
-        "temp": 7.5,
-        "weather": "晴れ時々曇",
+        "temp": 11.1,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 9.8,
-        "weather": "曇り",
+        "temp": 10.6,
+        "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 9.6,
-        "weather": "弱い雨",
-        "precip_prob": 29
+        "temp": 8.1,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "18:00",
-        "temp": 7.7,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 5.7,
+        "weather": "快晴",
+        "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 7.8,
-        "weather": "霧雨",
-        "precip_prob": 100
+        "temp": 3.6,
+        "weather": "快晴",
+        "precip_prob": 0
       }
     ]
   },
