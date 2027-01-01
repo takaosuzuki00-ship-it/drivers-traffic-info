@@ -1,33 +1,33 @@
 {
-  "generated_at": "2027-01-02T00:02:43.963104",
+  "generated_at": "2027-01-02T03:02:40.960868",
   "pref": "富山県",
   "region": "中部地方",
   "capital": "富山",
   "weather": {
-    "code": 73,
-    "weather": "雪",
-    "temp_now": -0.3,
+    "code": 75,
+    "weather": "強い雪",
+    "temp_now": -0.7,
     "temp_max": 5.1,
-    "temp_min": -0.8,
+    "temp_min": -1.0,
     "precip_prob_max": 100,
-    "precip_sum": 17.2,
-    "wind_speed": 7.3,
+    "precip_sum": 16.9,
+    "wind_speed": 10.1,
     "hourly": [
       {
         "time": "00:00",
-        "temp": -0.3,
-        "weather": "晴れ時々曇",
+        "temp": -0.6,
+        "weather": "晴れ",
         "precip_prob": 82
       },
       {
         "time": "03:00",
-        "temp": -0.3,
+        "temp": -0.7,
         "weather": "弱い雪",
         "precip_prob": 96
       },
       {
         "time": "06:00",
-        "temp": 2.0,
+        "temp": 1.8,
         "weather": "霧雨",
         "precip_prob": 98
       },
@@ -39,26 +39,26 @@
       },
       {
         "time": "12:00",
-        "temp": 5.0,
+        "temp": 4.9,
         "weather": "晴れ時々曇",
         "precip_prob": 100
       },
       {
         "time": "15:00",
-        "temp": 3.5,
-        "weather": "霧雨",
+        "temp": 2.4,
+        "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "18:00",
-        "temp": 2.1,
-        "weather": "霧雨",
+        "temp": 1.8,
+        "weather": "弱い雨",
         "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": 1.4,
-        "weather": "強い霧雨",
+        "temp": 1.7,
+        "weather": "霧雨",
         "precip_prob": 100
       }
     ]
