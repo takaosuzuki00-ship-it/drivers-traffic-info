@@ -1,74 +1,69 @@
 {
-  "generated_at": "2027-01-01T06:02:36.825580",
+  "generated_at": "2027-01-01T09:02:27.160612",
   "pref": "岐阜県",
   "region": "中部地方",
   "capital": "岐阜",
   "weather": {
     "code": 53,
     "weather": "霧雨",
-    "temp_now": 4.7,
-    "temp_max": 8.3,
-    "temp_min": 0.6,
+    "temp_now": 8.3,
+    "temp_max": 8.7,
+    "temp_min": 0.5,
     "precip_prob_max": 100,
-    "precip_sum": 1.1,
-    "wind_speed": 4.1,
+    "precip_sum": 1.4,
+    "wind_speed": 14.4,
     "hourly": [
       {
         "time": "00:00",
         "temp": 4.9,
         "weather": "弱い霧雨",
-        "precip_prob": 94
+        "precip_prob": 100
       },
       {
         "time": "03:00",
-        "temp": 4.9,
-        "weather": "晴れ時々曇",
-        "precip_prob": 73
+        "temp": 5.1,
+        "weather": "曇り",
+        "precip_prob": 88
       },
       {
         "time": "06:00",
-        "temp": 4.7,
+        "temp": 5.7,
         "weather": "晴れ",
         "precip_prob": 2
       },
       {
         "time": "09:00",
-        "temp": 8.0,
+        "temp": 8.3,
         "weather": "晴れ",
-        "precip_prob": 14
+        "precip_prob": 2
       },
       {
         "time": "12:00",
         "temp": 6.8,
         "weather": "快晴",
-        "precip_prob": 71
+        "precip_prob": 61
       },
       {
         "time": "15:00",
-        "temp": 4.6,
+        "temp": 4.3,
         "weather": "弱い霧雨",
-        "precip_prob": 100
+        "precip_prob": 98
       },
       {
         "time": "18:00",
         "temp": 2.4,
         "weather": "快晴",
-        "precip_prob": 78
+        "precip_prob": 96
       },
       {
         "time": "21:00",
-        "temp": 1.4,
+        "temp": 1.3,
         "weather": "快晴",
-        "precip_prob": 45
+        "precip_prob": 47
       }
     ]
   },
   "enforcement_news": [
-    {
-      "title": "麻薬取締法違反被疑者の逮捕",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xWTY2S0dxU3JQc2VOOUhwMFJ1RVlMZE42d1o4LVV4bDFWOXhKNXZveGdjMkNqQ01WaDY0TXlabVVNYS1qbWNTZ2ZKeENkdV9Pd1E2NjdzSXBKb0lpSlY5cWdFWQ?oc=5",
-      "date": "Mon, 16 Mar 2026 00:55:26 GMT"
-    },
     {
       "title": "県下一斉飲酒取締りの実施",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LNEk5ZUU5eDJvNzdxVXcyYlB1Y0JCdnZqd3JwekZud3hPeWpyUk10c1h4TmJ5LXMwMTZ2blh1SWVUeVZVU0tIUzlGLVhteU1GSzZRSWRib1ptek9TUVQxYnRFQjRVZU85?oc=5",
@@ -88,6 +83,11 @@
       "title": "岐阜県警、標識不備３６０８カ所 信号機ない横断歩道で不適正摘発が複数",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SZEhHdUtwMGNRRFU4T1hQM0RsQjk2TnBVaG1BNUk0OEo3Z3RlOXUxeE9NZndqQ09US2MzZGNrbnNlelVGQldVNjhNNHpyVjhjUzVvQzVn?oc=5",
       "date": "Tue, 17 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "「偽基地局」で通信妨害 電波法違反疑い 中国籍の男摘発",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1EV1otR1YyemEyblNUUnpUb2dsR0Q4MTZ0bDY3TExFT2pBNG9IQ3paSlNFRndFNVh5dFRyc1BXWl9mVHpSMVlzcVBYRWF5Z09EeGpEN0dR?oc=5",
+      "date": "Tue, 10 Nov 2026 08:00:00 GMT"
     }
   ],
   "accident_news": [
