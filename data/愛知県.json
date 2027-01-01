@@ -1,69 +1,74 @@
 {
-  "generated_at": "2027-01-02T03:03:19.959935",
+  "generated_at": "2027-01-02T06:02:46.559121",
   "pref": "愛知県",
   "region": "中部地方",
   "capital": "名古屋",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 0.5,
-    "temp_max": 6.5,
-    "temp_min": 0.4,
+    "temp_now": 0.9,
+    "temp_max": 6.1,
+    "temp_min": 0.1,
     "precip_prob_max": 61,
-    "precip_sum": 0.7,
-    "wind_speed": 1.6,
+    "precip_sum": 0.3,
+    "wind_speed": 3.6,
     "hourly": [
       {
         "time": "00:00",
-        "temp": 1.6,
+        "temp": 1.3,
         "weather": "晴れ",
         "precip_prob": 0
       },
       {
         "time": "03:00",
-        "temp": 0.5,
+        "temp": 0.1,
         "weather": "弱い霧雨",
         "precip_prob": 61
       },
       {
         "time": "06:00",
-        "temp": 1.0,
+        "temp": 0.9,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "09:00",
-        "temp": 2.7,
+        "temp": 2.6,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "12:00",
-        "temp": 5.5,
+        "temp": 5.1,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "15:00",
-        "temp": 6.4,
+        "temp": 5.6,
         "weather": "快晴",
         "precip_prob": 2
       },
       {
         "time": "18:00",
-        "temp": 4.1,
+        "temp": 3.8,
         "weather": "快晴",
         "precip_prob": 0
       },
       {
         "time": "21:00",
-        "temp": 3.4,
+        "temp": 3.2,
         "weather": "快晴",
         "precip_prob": 0
       }
     ]
   },
   "enforcement_news": [
+    {
+      "title": "自転車「青切符」開始1カ月が経過 名古屋で集中取り締まり 違反が絡む事故は全体の約8割",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zb0NLYkgya09tWDE2ZFF3cEJ4RXBVZmJiSjQyQnhBYVQ4NWs4MUh3RElaWmNtR1UtNmRGQ1I4Um5pcDJnTURuaVE0SVlMcjFPM196NmJNWVNndw?oc=5",
+      "date": "Tue, 19 May 2026 07:00:00 GMT"
+    },
     {
       "title": "「暴走行為は許しません！！」 愛知県警の“大検問予告”に「やれやれ！」「他県も」",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sT1gwb25yN2loLUNFMEZ1VzJ2ODRkcnFveXFRZmM2a2FTSWhJWC02akR4S05mbEJLdlRTRENORTd0VHAzNlhfUEI4bVRlYk1lem9kb1ZDQU03bXVZVUp0T2FIRHQwZ2pscHFoaFd3?oc=5",
@@ -87,11 +92,6 @@
   ],
   "accident_news": [
     {
-      "title": "信号交差点で乗用車が自転車に衝突 自転車の男性は意識不明の重体 愛知・春日井市",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2xteVlOZ3luNnBDM2trcmkxZklLMVRBM3VqNU8tZ0FBSC1Hbi1FN1N1MHFJOVdzT245ZGxQbnNJXzV4emZtS1Q3c2NfSWF0c3JhRTJteHpYeTg5SDlnaWlmMGpxLUoyUmc5ZndxZG04LW53c1RRZ05yU0JvZVp0RThIMzlzSDg?oc=5",
-      "date": "Thu, 31 Dec 2026 21:00:00 GMT"
-    },
-    {
       "title": "「Oh！NINJA」訪日客の事故防止へ トヨタレンタリース愛知「忍者」で啓発：ニュース",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoZ2czMEI0aDFRVTBWUVV3ZGNOWTRkanp6RUVZNE9SQlJvaVFtMUF2ejJ1cW9zVndIOTRDbGhSV0RlSXJIOEhzUFU2RVlDeDlvU0ZnaDFlRE5iTDlmNFE0?oc=5",
       "date": "Fri, 01 Jan 2027 02:11:06 GMT"
@@ -102,14 +102,19 @@
       "date": "Fri, 11 Dec 2026 08:18:23 GMT"
     },
     {
+      "title": "信号交差点で乗用車が自転車に衝突 自転車の男性は意識不明の重体 愛知・春日井市",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc2xteVlOZ3luNnBDM2trcmkxZklLMVRBM3VqNU8tZ0FBSC1Hbi1FN1N1MHFJOVdzT245ZGxQbnNJXzV4emZtS1Q3c2NfSWF0c3JhRTJteHpYeTg5SDlnaWlmMGpxLUoyUmc5ZndxZG04LW53c1RRZ05yU0JvZVp0RThIMzlzSDg?oc=5",
+      "date": "Thu, 31 Dec 2026 21:00:00 GMT"
+    },
+    {
+      "title": "自転車で道路を横断中の男性が車にはねられる 意識不明の重体 愛知・犬山市（中京テレビＮＥＷＳ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5URndFNXdzV0d6YTNxUnpnSVE3WV9sVmduRkZwX0l1VVVWZzRaQWNRS0s5NUhDSlMxd0w4c0E4NW1XTGJDYmd6SHB2cGNEZW9PTVZ5aWR4ZVZKMDcwcWFlUTd2cHVrZVhZWDFwQl9aaXNPWVVZOEpFRjJXaXZUVzA?oc=5",
+      "date": "Wed, 30 Dec 2026 14:50:03 GMT"
+    },
+    {
       "title": "【交通事故死者2026】愛知県で計130件132人 3年ぶり前年比増",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2MzAtREJ0b2F6UDRlU1hMR3VtWW93T0JEWjR2NWJhenY2T0lickhkamxXZnppZ1Zid3VVakRaUFh2OUw2VmxoQWdBX3c2ZU1IcjBCdm5wVkNvRWYyanJv?oc=5",
       "date": "Fri, 01 Jan 2027 01:00:00 GMT"
-    },
-    {
-      "title": "道路横断中の女性（84）が車にはねられ意識不明の重体 愛知・一宮市（メ〜テレ（名古屋テレビ））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nUElWMTFPTjBDVWcxX3VxZjhGWUpZRExRZ3ZOWkpkRFlRbmlQOE95bXloSWpuTlNIVUJ4aFU1dHJUX2ExSEVHSnZWMjY3MkN2TEZPQnpSelQ1ZDJWamMtckdqVkxMbEk0RWV5RVN4cnRxOUZyalplS1Z3aGNubVE?oc=5",
-      "date": "Mon, 28 Dec 2026 15:29:02 GMT"
     }
   ],
   "official_links": [
