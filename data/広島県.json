@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-01T09:03:24.108650",
+  "generated_at": "2027-01-01T12:03:52.205705",
   "pref": "広島県",
   "region": "中国地方",
   "capital": "広島",
   "weather": {
     "code": 3,
     "weather": "曇り",
-    "temp_now": 1.7,
+    "temp_now": 1.3,
     "temp_max": 8.1,
     "temp_min": 0.8,
     "precip_prob_max": 100,
     "precip_sum": 0,
-    "wind_speed": 16.3,
+    "wind_speed": 14.2,
     "hourly": [
       {
         "time": "00:00",
@@ -27,33 +27,33 @@
       },
       {
         "time": "06:00",
-        "temp": 7.1,
-        "weather": "晴れ時々曇",
-        "precip_prob": 100
+        "temp": 6.9,
+        "weather": "曇り",
+        "precip_prob": 98
       },
       {
         "time": "09:00",
-        "temp": 1.7,
-        "weather": "晴れ",
-        "precip_prob": 76
+        "temp": 2.7,
+        "weather": "晴れ時々曇",
+        "precip_prob": 98
       },
       {
         "time": "12:00",
-        "temp": 1.1,
+        "temp": 1.3,
         "weather": "晴れ時々曇",
-        "precip_prob": 88
+        "precip_prob": 80
       },
       {
         "time": "15:00",
-        "temp": 1.5,
+        "temp": 1.6,
         "weather": "晴れ時々曇",
-        "precip_prob": 24
+        "precip_prob": 35
       },
       {
         "time": "18:00",
-        "temp": 0.9,
+        "temp": 1.0,
         "weather": "晴れ時々曇",
-        "precip_prob": 20
+        "precip_prob": 18
       },
       {
         "time": "21:00",
@@ -65,6 +65,11 @@
   },
   "enforcement_news": [
     {
+      "title": "1月1日（金）【熊本県 交通取締情報 午前・午後・夜間】",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MNlM2MDhpZGxNbTVGSEcxalVNaGU2My1XZlpoMGY5aFlhUjkzellHR0VScFM4VnlwNWVHWFlHSTdheHFjM3R4RzhpUnp4aEVMeVlJX2JPcVR0RlJCaktiV1BESTQ2VF8yRXFuMXk5ONIBdEFVX3lxTE5tSFFIOXBWMWxkMnhDV1JJLU9SQ3FOdm1SWDYxbVN2SWZCcXNqdGlFS3Z1ME1oWWNQQ3pqWjdRTE1NXzFSYzR5R3NtMTJ6X0R0MHNXcFVDYU5ibVByU3lnajZmQTlid2dwQzFHcVZUcnBWTTVq?oc=5",
+      "date": "Thu, 31 Dec 2026 20:09:07 GMT"
+    },
+    {
       "title": "竹原警察署 令和８年３月中の速度違反取締り計画",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPM21CTkJjLVI2OGdYanNSTmg4UUFJNy1BQjJFWV9wZzZWMzEwVlpNNGdhWHhQLWx5YzBJWUYyaWF1bWg1UlE5eG4waUR2X1RuT1lsNGw3LWFxbnkxVDJ0bVVfWmQtaGxxY3cwTE5XSTlndUcwd21GdndwOGM2bWhENEZBNA?oc=5",
       "date": "Mon, 02 Mar 2026 08:00:00 GMT"
@@ -75,19 +80,14 @@
       "date": "Sun, 27 Dec 2026 20:11:25 GMT"
     },
     {
-      "title": "１２月２６日（土）【高知県 交通取締情報】午前・午後　各警察署別一覧",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KT3JwNzg3VEx5YWw4cTY3MWt5N2lqX1BBR1RNcVRWZ2pnbVhNMlV6Y0VaUDR0bWduZTgzdm5YRi1BWU1pLXVoRDdtYUd1YmFBNnFHUm1aSktqdWxFbzRxUTRFR3YyNlM4cUlMOWNEcEVRUdIBd0FVX3lxTE01NXJrNXBkdHBTY1k3ZW9mSjRNZkxtdGlsRndyNlI1QTNSS1VLTENjc2FudExIb1NINkJ5ZkFlQ3h6M3ZvTEV5ZmtmZWlXQXo4bkQweTFJOFBmQ3hjckc1REd6bXZjU1NlOWk5U2I2UUk0aF9UZlUw?oc=5",
-      "date": "Fri, 25 Dec 2026 20:00:00 GMT"
+      "title": "１月１日（金）【高知県 交通取締情報】午前・午後　各警察署別一覧",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5SZGVFRW5nX211N2twcjAzNXl0M25tRlJ3T1JYN004MGwtRy1LU05EUWpvUk9TRlpLNDVpZmhncFNOY0lCSmRxTmMxN2FyWmt2bGNsTjl4S1ljX1RtcWs5MnRUdF9uMzk0YzUyVFFzQWpIQdIBd0FVX3lxTE1oWWR3bk93cTY2T3lqVzNYdjFFcHZaWkcta3QzSlFGRkFCNTVrQ2RSYVktVjJ1anpHV1NIUU5DUVNFbVdEZlJtNXd5SUhRck9xRXJQUzEtZW5wM2ZjUi1MVklwdkx5NkN2bDlGcnJaM3lielJqWm1z?oc=5",
+      "date": "Thu, 31 Dec 2026 20:00:00 GMT"
     },
     {
       "title": "車の暴走運転で問題の廿日市の峠道、広島県警などが検問で反則切符 米軍関係者に整備命令も",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fODdMcHBWMzNrYy1VWEhCNFc1eEhTd25SSUZrOFdOdWV3VlZFYzFVMjM5TVRmT0IyejlYa0R3UVV4Zmk4WHdPR2JhT0xWM2w5clFUMEJxYUd5dw?oc=5",
       "date": "Mon, 03 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "title": "広島市内で爆音バイクの110番増加、摘発しても減らず 広島県警の対策室発足2年、五日市港などで検問強化",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JbU9LNVd5WUg1ZHdXR1RYRi1jb1Q2WFhRN3hIZnNSWDByTGw4WDI5N29NMl9KNVVyb0p2THZaTnBIaEl5dE8wTVlTZjAyTm1HSnFTZFlYaEFUQQ?oc=5",
-      "date": "Sat, 01 Aug 2026 07:00:00 GMT"
     }
   ],
   "accident_news": [
