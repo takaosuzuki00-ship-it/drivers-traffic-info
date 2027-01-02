@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-02T09:04:34.589892",
+  "generated_at": "2027-01-02T12:04:13.385963",
   "pref": "広島県",
   "region": "中国地方",
   "capital": "広島",
   "weather": {
     "code": 51,
     "weather": "弱い霧雨",
-    "temp_now": 1.8,
+    "temp_now": 4.7,
     "temp_max": 4.8,
     "temp_min": 1.7,
     "precip_prob_max": 90,
-    "precip_sum": 0.2,
-    "wind_speed": 3.9,
+    "precip_sum": 0.3,
+    "wind_speed": 14.2,
     "hourly": [
       {
         "time": "00:00",
@@ -27,39 +27,39 @@
       },
       {
         "time": "06:00",
-        "temp": 1.7,
+        "temp": 1.9,
         "weather": "曇り",
-        "precip_prob": 71
+        "precip_prob": 41
       },
       {
         "time": "09:00",
-        "temp": 1.8,
+        "temp": 2.0,
         "weather": "弱い霧雨",
-        "precip_prob": 63
+        "precip_prob": 55
       },
       {
         "time": "12:00",
-        "temp": 4.8,
-        "weather": "晴れ時々曇",
+        "temp": 4.7,
+        "weather": "晴れ",
         "precip_prob": 90
       },
       {
         "time": "15:00",
-        "temp": 4.5,
+        "temp": 4.3,
+        "weather": "晴れ",
+        "precip_prob": 33
+      },
+      {
+        "time": "18:00",
+        "temp": 2.9,
         "weather": "晴れ時々曇",
         "precip_prob": 25
       },
       {
-        "time": "18:00",
-        "temp": 3.5,
-        "weather": "晴れ時々曇",
-        "precip_prob": 31
-      },
-      {
         "time": "21:00",
-        "temp": 2.4,
-        "weather": "晴れ",
-        "precip_prob": 82
+        "temp": 1.9,
+        "weather": "晴れ時々曇",
+        "precip_prob": 75
       }
     ]
   },
