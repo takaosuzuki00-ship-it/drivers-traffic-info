@@ -1,17 +1,17 @@
 {
-  "generated_at": "2027-01-02T12:03:09.450789",
+  "generated_at": "2027-01-02T15:02:56.334780",
   "pref": "長野県",
   "region": "中部地方",
   "capital": "長野",
   "weather": {
     "code": 75,
     "weather": "強い雪",
-    "temp_now": -0.4,
-    "temp_max": 1.9,
+    "temp_now": 1.1,
+    "temp_max": 1.8,
     "temp_min": -5.9,
     "precip_prob_max": 100,
-    "precip_sum": 8.7,
-    "wind_speed": 3.7,
+    "precip_sum": 7.9,
+    "wind_speed": 5.6,
     "hourly": [
       {
         "time": "00:00",
@@ -33,31 +33,31 @@
       },
       {
         "time": "09:00",
-        "temp": -3.2,
+        "temp": -3.0,
         "weather": "強い雪",
         "precip_prob": 100
       },
       {
         "time": "12:00",
-        "temp": -0.4,
-        "weather": "雪",
+        "temp": 0.2,
+        "weather": "弱い霧雨",
         "precip_prob": 98
       },
       {
         "time": "15:00",
-        "temp": 0.4,
+        "temp": 1.1,
         "weather": "弱い霧雨",
         "precip_prob": 98
       },
       {
         "time": "18:00",
-        "temp": -0.8,
-        "weather": "弱い雪",
+        "temp": -0.7,
+        "weather": "雪",
         "precip_prob": 100
       },
       {
         "time": "21:00",
-        "temp": -1.7,
+        "temp": -1.6,
         "weather": "雪",
         "precip_prob": 98
       }
@@ -92,11 +92,6 @@
   ],
   "accident_news": [
     {
-      "title": "車同士が正面衝突 2人重軽傷 現場は片側1車線の直線道路 長野市の県道（NBS長野放送）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE01c3hERi1zSk54U0dqN2hOY1NlNEIxTnpQTFZRSC1XNGpxbTZKTmpOZWx2VGw2VVQxQnFsTVBXbVUyazAxOVpST1IyczZlWlpvU1RIcVB5UjVVOV9uOThCaXNlQ0laSWtwWTdlc2pDbjhCSGpTa19MaUZuZEdBTU0?oc=5",
-      "date": "Thu, 31 Dec 2026 06:57:01 GMT"
-    },
-    {
       "title": "【長野県の交通事故】近接で5件発生は3地点 25年の全人身事故をマップ化、交通安全にご活用ください",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByczFuMUZZbFBYX1JOeXBqdEpzTVNBbndLZnRNVF9KMllzRjZvSGdoQVF6clhDWmdMbEI2UUJRMGtmNjFyZEdMYWFkaUp3Q3pBeXlrSE5SbGtkemZyN0RINlhwT3hwN29EVnBISlN4azA?oc=5",
       "date": "Mon, 14 Dec 2026 08:00:00 GMT"
@@ -107,14 +102,19 @@
       "date": "Wed, 18 Nov 2026 08:00:00 GMT"
     },
     {
+      "title": "車同士が正面衝突 2人重軽傷 現場は片側1車線の直線道路 長野市の県道",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE84T0tabVBGZV81cW94T3UzdWxteTBvMjVibnZYODVvcEdnWFQ2aVlGM2pNdFFvSzJCSVpUQ2l4ZURFNW1FTVFraHhaSFhYZw?oc=5",
+      "date": "Thu, 31 Dec 2026 06:56:00 GMT"
+    },
+    {
       "title": "年末の交通事故防止運動(12月1日～31日)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10d2RpYW1ZVjFRQTBNNE8talJmRUlTVUdVV2JCalVhV3AtQi1wT2hST0NuX09Yal9GRmJYZVJ4OThqRW1lc1BNdGtjVEtydUlaaDRWLVJleDNMLUJfWTFFT2tfUEl0amRkM29B?oc=5",
       "date": "Wed, 25 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "「交通死亡事故多発警報」が発令されています！",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Uajh5N3JjZ01fZ2ZEZzNua2tpby0zQVIwZEZheE5oOUtYTTFWTEJWdF9IOHZUei1maFJSRlRvejA0ajNraDhVc1hhQmR2OFlDU09RY0NuN3NHTFN3ZWFUdldHYTJ4U0tETTdF?oc=5",
-      "date": "Wed, 23 Dec 2026 09:51:06 GMT"
+      "title": "陸自隊員「私的訓練」死亡事件 「士気高く仕事を進めている。事案の真相を解明していく」 長野県警本部長が取材に応じる",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUTEdLaXY3UGFQOHQyU1l2OGRQOWRmV0lSQmlGcGg0TFFtcUpfT3pIWjlVT0NHZ3VrVE1MQ2ZmZ1JjZzhPdXBoeUNGYU1sb3RTTjZFelhRTmhVeUhQVTRLS3JoNmhTaWFUNFF3aGw5Um9iazZ2ZXJ1OE16QTR5bjg?oc=5",
+      "date": "Sat, 02 Jan 2027 03:54:15 GMT"
     }
   ],
   "official_links": [
